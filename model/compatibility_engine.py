@@ -103,6 +103,16 @@ def _get_user_gpu_score(user_gpu_tier: int) -> int:
     return _get_tier_representative_score(_gpu_tiers, user_gpu_tier)
 
 
+def measured_tier_score(component: str, letter: str) -> Optional[int]:
+    """Return the catalog median only when a measured tier exists."""
+    _ensure_data()
+    data = _gpu_tiers if component == "gpu" else _cpu_tiers
+    for number, name in _INT_TO_LETTER.items():
+        if name == letter and data.get(name):
+            return _get_tier_representative_score(data, number)
+    return None
+
+
 def _get_user_cpu_score(user_cpu_name: Optional[str]) -> Optional[int]:
     """Look up user's CPU benchmark score from name (fuzzy matching via cpu_tier_engine)."""
     if not user_cpu_name:
@@ -128,22 +138,8 @@ WEIGHT_STORAGE = 0.15
 # STEP 1 — GPU EVALUATION
 # ─────────────────────────────────────────────────────────────────────────────
 
-def evaluate_gpu(user_gpu_tier: int, game_min_gpu: int,
-                 game_rec_gpu: Optional[int] = None,
-                 user_gpu_score: Optional[int] = None) -> dict:
-    """
-    Compare user GPU tier vs game requirements.
-    Both are integers 1-5 (mapping to D/C/B/A/S).
-    """
-    _ensure_data()
-
-    if user_gpu_score is not None:
-        user_score = user_gpu_score
-    else:
-        user_score = _get_tier_representative_score(_gpu_tiers, user_gpu_tier)
-    min_score = _get_tier_representative_score(_gpu_tiers, game_min_gpu)
-    rec_score = _get_tier_representative_score(_gpu_tiers, game_rec_gpu) if game_rec_gpu else min_score
-
+def evaluate_benchmark(user_score, min_score, rec_score):
+    """Compare known benchmark scores on the same component scale."""
     if user_score >= rec_score:
         status = "PASS"
         label = "Excellent"
@@ -169,6 +165,27 @@ def evaluate_gpu(user_gpu_tier: int, game_min_gpu: int,
         "status": status,
         "label": label,
         "sub_score": round(sub_score, 1),
+    }
+
+
+def evaluate_gpu(user_gpu_tier: int, game_min_gpu: int,
+                 game_rec_gpu: Optional[int] = None,
+                 user_gpu_score: Optional[int] = None) -> dict:
+    """
+    Compare user GPU tier vs game requirements.
+    Both are integers 1-5 (mapping to D/C/B/A/S).
+    """
+    _ensure_data()
+
+    if user_gpu_score is not None:
+        user_score = user_gpu_score
+    else:
+        user_score = _get_tier_representative_score(_gpu_tiers, user_gpu_tier)
+    min_score = _get_tier_representative_score(_gpu_tiers, game_min_gpu)
+    rec_score = _get_tier_representative_score(_gpu_tiers, game_rec_gpu) if game_rec_gpu else min_score
+
+    return {
+        **evaluate_benchmark(user_score, min_score, rec_score),
         "detail": f"GPU Tier {user_gpu_tier} vs required Tier {game_min_gpu}"
                   + (f" (recommended Tier {game_rec_gpu})" if game_rec_gpu else ""),
     }
@@ -215,29 +232,8 @@ def evaluate_cpu(user_cpu_name: Optional[str], game_min_cpu: int,
     min_score = _get_tier_representative_score(_cpu_tiers, game_min_cpu)
     rec_score = _get_tier_representative_score(_cpu_tiers, game_rec_cpu) if game_rec_cpu else min_score
 
-    if user_score >= rec_score:
-        status = "PASS"
-        label = "Excellent"
-        sub_score = 100.0
-    elif user_score >= min_score:
-        status = "BELOW_RECOMMENDED"
-        label = "Meets Minimum"
-        range_val = max(rec_score - min_score, 1)
-        ratio = (user_score - min_score) / range_val
-        sub_score = 60.0 + ratio * 30.0
-    else:
-        status = "BELOW_MINIMUM"
-        label = "Below Minimum"
-        if min_score > 0:
-            ratio = min(user_score / min_score, 1.0)
-            sub_score = ratio * 50.0
-        else:
-            sub_score = 0.0
-
     return {
-        "status": status,
-        "label": label,
-        "sub_score": round(sub_score, 1),
+        **evaluate_benchmark(user_score, min_score, rec_score),
         "detail": f"CPU '{user_cpu_name}' (score: {user_score}) vs required Tier {game_min_cpu}"
                   + (f" (recommended Tier {game_rec_cpu})" if game_rec_cpu else ""),
     }

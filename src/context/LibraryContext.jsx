@@ -10,6 +10,7 @@ const LibraryContext = createContext(null);
 export function LibraryProvider({ children, isLoggedIn, onRequireLogin }) {
   // Map of appid -> { is_favourite, want_to_play, already_played, rating, review, ... }
   const [libraryMap, setLibraryMap] = useState({});
+  const [activityRevision, setActivityRevision] = useState(0);
   // List of enriched game objects currently in the user's library
   const [libraryGames, setLibraryGames] = useState([]);
   const [isLoading, setIsLoading] = useState(false);
@@ -132,6 +133,7 @@ export function LibraryProvider({ children, isLoggedIn, onRequireLogin }) {
           ...prev,
           [appid]: { ...prev[appid], ...serverState },
         }));
+        setActivityRevision(n => n + 1);
         return true;
       } catch (err) {
         console.error("Failed to update status on server:", err);
@@ -149,6 +151,7 @@ export function LibraryProvider({ children, isLoggedIn, onRequireLogin }) {
 
   // Directly set full state or rating/review (useful for reviews in Stage 2C)
   const setLocalStatus = useCallback((appid, statusUpdate) => {
+    setActivityRevision(n => n + 1);
     setLibraryMap((prev) => ({
       ...prev,
       [appid]: { ...(prev[appid] || { appid }), ...statusUpdate },
@@ -168,6 +171,7 @@ export function LibraryProvider({ children, isLoggedIn, onRequireLogin }) {
     <LibraryContext.Provider
       value={{
         libraryMap,
+        activityRevision,
         libraryGames,
         isLoading,
         getGameStatus,

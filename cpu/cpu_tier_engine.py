@@ -95,7 +95,7 @@ def _normalize_for_search(raw: str) -> str:
     return name.lower()
 
 
-def _fuzzy_match(query: str) -> Optional[str]:
+def _fuzzy_match(query: str, *, exact_only: bool = False) -> Optional[str]:
     """
     Try to match a user-provided CPU name against the lookup database.
     Returns the original (un-normalised) key from cpu_lookup, or None.
@@ -118,6 +118,8 @@ def _fuzzy_match(query: str) -> Optional[str]:
     normalised_query_search = _normalize_for_search(query)
     if normalised_query_search in _normalised_keys:
         return _normalised_keys[normalised_query_search]
+    if exact_only:
+        return None
 
     # 3. Substring match — check if query is contained in any key or vice versa with word boundaries
     for key, original in _normalised_keys.items():
@@ -171,7 +173,7 @@ def getCpuScore(cpu_name: str) -> Optional[int]:
     return None
 
 
-def validateCpu(cpu_name: str) -> dict:
+def validateCpu(cpu_name: str, *, exact_only: bool = False) -> dict:
     """
     Full validation result for a given CPU name.
 
@@ -188,7 +190,7 @@ def validateCpu(cpu_name: str) -> dict:
     if not _cpu_lookup:
         _load_data()
 
-    matched = _fuzzy_match(cpu_name)
+    matched = _fuzzy_match(cpu_name, exact_only=exact_only)
     if matched is None or matched not in _cpu_lookup:
         return {
             "matched_name": None,

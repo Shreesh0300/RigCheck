@@ -40,7 +40,7 @@ def verify_csrf_token(request: Request) -> bool:
     Bearer token requests are inherently immune to browser CSRF and pass.
     """
     auth_header = request.headers.get("Authorization", "")
-    if auth_header.startswith("Bearer "):
+    if auth_header.startswith("Bearer ") and not request.cookies.get(SESSION_COOKIE_NAME):
         return True
 
     # If the user has a session cookie, enforce matching CSRF token

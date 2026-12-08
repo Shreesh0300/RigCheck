@@ -1,5 +1,5 @@
 import React, { useState, useRef, useEffect, useCallback } from "react";
-import { User, Settings, LogOut, ChevronDown, ShieldCheck, Gamepad2, Compass } from "lucide-react";
+import { User, Settings, LogOut, ChevronDown, ShieldCheck, Gamepad2, Compass, Monitor } from "lucide-react";
 
 /**
  * ProfileDropdown — Cyberpunk-styled account avatar and dropdown menu.
@@ -11,7 +11,7 @@ import { User, Settings, LogOut, ChevronDown, ShieldCheck, Gamepad2, Compass } f
  *  4. Settings -> Opens SettingsModal
  *  5. Logout   -> Ends session and redirects to Sign In
  */
-export default function ProfileDropdown({ currentUser, onOpenProfile, onOpenSettings, onLogout, onOpenMyGames, onOpenForYou }) {
+export default function ProfileDropdown({ currentUser, onOpenProfile, onOpenSettings, onLogout, onOpenMyGames, onOpenForYou, onOpenMyRigs }) {
   const [isOpen, setIsOpen] = useState(false);
   const dropdownRef = useRef(null);
   const triggerRef = useRef(null);
@@ -144,6 +144,10 @@ export default function ProfileDropdown({ currentUser, onOpenProfile, onOpenSett
           </div>
 
           {/* Primary Option: For You */}
+          <button type="button" role="menuitem" onClick={() => { closeDropdown(); onOpenMyRigs(); }}
+            className="flex w-full items-center gap-2.5 rounded-xl px-3 py-2 text-xs font-medium text-slate-200 hover:bg-cyan-500/15">
+            <Monitor className="h-4 w-4 text-cyan-400" /> My Rigs
+          </button>
           {onOpenForYou && (
             <button
               type="button"

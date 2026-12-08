@@ -16,6 +16,7 @@ from bson import ObjectId
 from pymongo import ReturnDocument
 from pymongo.errors import DuplicateKeyError
 
+from hardware_profiles import active_profile, profile_state
 from auth import AuthenticatedUser
 from db import get_database, get_activity_collection, get_ai_history_collection
 from model.steam_database import get_game_by_appid
@@ -478,6 +479,8 @@ def sanitize_preference_tags(tags: Optional[list[str]], max_count: int = 20) -> 
     return cleaned
 
 
+
+
 async def get_user_preferences(user: AuthenticatedUser) -> dict:
     """Retrieves stored genre and interest preferences for the authenticated user."""
     if not isinstance(user, AuthenticatedUser) or not isinstance(user.id, ObjectId):
@@ -487,6 +490,7 @@ async def get_user_preferences(user: AuthenticatedUser) -> dict:
     if not user_doc:
         raise ValueError("User not found")
     return {
+        **({"active_rig": active_profile(profile_state(user_doc))} if user_doc.get("hardware_profiles") else {}),
         "preferred_genres": user_doc.get("preferred_genres", []),
         "interests": user_doc.get("interests", []),
         "onboarding_completed": bool(user_doc.get("onboarding_completed", False)),

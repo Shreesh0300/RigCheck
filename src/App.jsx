@@ -12,6 +12,8 @@ import ProfileDropdown from "./ProfileDropdown.jsx";
 import ProfileModal from "./ProfileModal.jsx";
 import SettingsModal from "./SettingsModal.jsx";
 import MyGamesPage from "./MyGamesPage.jsx";
+import MyRigsPage from "./MyRigsPage.jsx";
+import { RigProvider } from "./context/RigContext.jsx";
 import ForYouPage from "./ForYouPage.jsx";
 import { LibraryProvider } from "./context/LibraryContext.jsx";
 import { Gamepad2, User, X } from "lucide-react";
@@ -19,6 +21,7 @@ import { Gamepad2, User, X } from "lucide-react";
 function getInitialView() {
   if (typeof window !== "undefined") {
     const path = window.location.pathname;
+    if (path.replace(/\/$/, "") === "/my-rigs") return "my-rigs";
     if (path === "/for-you" || path.startsWith("/for-you")) return "for-you";
     if (path === "/my-games" || path.startsWith("/my-games")) return "my-games";
   }
@@ -116,14 +119,7 @@ export default function App() {
   // Browser back/forward button synchronization
   useEffect(() => {
     const onPopState = () => {
-      const path = window.location.pathname;
-      if (path === "/for-you" || path.startsWith("/for-you")) {
-        setCurrentView("for-you");
-      } else if (path === "/my-games" || path.startsWith("/my-games")) {
-        setCurrentView("my-games");
-      } else {
-        setCurrentView("home");
-      }
+      setCurrentView(getInitialView());
     };
     window.addEventListener("popstate", onPopState);
     return () => window.removeEventListener("popstate", onPopState);
@@ -142,6 +138,8 @@ export default function App() {
       // Ignore network errors on logout
     }
     setCurrentUser(null);
+    setSelectedGame(null);
+    setShowDiagnostic(false);
     setIsLoggedIn(false);
     setGuestMode(false);
     navigateTo("home");
@@ -188,6 +186,7 @@ export default function App() {
   }
 
   return (
+    <RigProvider key={currentUser?.id || "guest"} owner={currentUser?.id}>
     <LibraryProvider isLoggedIn={isLoggedIn} onRequireLogin={() => setAuthPromptOpen(true)}>
       <main className="min-h-screen font-['Inter',ui-sans-serif,system-ui,sans-serif] text-slate-100">
         {/* ── Background Video Layer ── */}
@@ -200,7 +199,10 @@ export default function App() {
             isLoggedIn={isLoggedIn}
             onRequireLogin={() => setAuthPromptOpen(true)}
             currentUser={currentUser}
+            onOpenRigs={() => navigateTo("my-rigs")}
           />
+        ) : currentView === "my-rigs" ? (
+          <MyRigsPage isLoggedIn={isLoggedIn} onSignIn={() => setGuestMode(false)} onBack={() => navigateTo("home")} />
         ) : currentView === "my-games" ? (
           <MyGamesPage
             onBack={() => navigateTo("home")}
@@ -242,7 +244,7 @@ export default function App() {
         )}
 
         {/* "My Games" Navigation Button */}
-        <div className="fixed right-28 top-6 z-50">
+        <div className="fixed right-24 top-6 z-50 sm:right-28">
           <button
             type="button"
             onClick={() => {
@@ -272,6 +274,7 @@ export default function App() {
               onOpenSettings={openSettings}
               onLogout={handleLogout}
               onOpenMyGames={() => navigateTo("my-games")}
+              onOpenMyRigs={() => navigateTo("my-rigs")}
               onOpenForYou={() => navigateTo("for-you")}
             />
           ) : (
@@ -352,5 +355,6 @@ export default function App() {
         />
       </main>
     </LibraryProvider>
+    </RigProvider>
   );
 }

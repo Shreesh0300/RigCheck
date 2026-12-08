@@ -76,7 +76,7 @@ def _normalize_for_search(raw: str) -> str:
     return name.lower()
 
 
-def _fuzzy_match(query: str) -> Optional[str]:
+def _fuzzy_match(query: str, *, exact_only: bool = False) -> Optional[str]:
     """
     Try to match a user-provided GPU name against the lookup database.
     Returns the original (un-normalised) key from gpu_lookup, or None.
@@ -89,6 +89,8 @@ def _fuzzy_match(query: str) -> Optional[str]:
     # 1. Exact match
     if normalised_query in _normalised_keys:
         return _normalised_keys[normalised_query]
+    if exact_only:
+        return None
 
     # 2. Substring match — check if query is contained in any key or vice versa with word boundaries
     for key, original in _normalised_keys.items():
@@ -142,7 +144,7 @@ def getGpuScore(gpu_name: str) -> Optional[int]:
     return None
 
 
-def validateGpu(gpu_name: str) -> dict:
+def validateGpu(gpu_name: str, *, exact_only: bool = False) -> dict:
     """
     Full validation result for a given GPU name.
 
@@ -156,7 +158,7 @@ def validateGpu(gpu_name: str) -> dict:
     if not _gpu_lookup:
         _load_data()
 
-    matched = _fuzzy_match(gpu_name)
+    matched = _fuzzy_match(gpu_name, exact_only=exact_only)
     if matched is None or matched not in _gpu_lookup:
         return {
             "matched_name": None,

@@ -14,6 +14,8 @@ Key Requirements:
 8. Sensible discovery recommendations for new users with little or no history.
 9. Fast and efficient computation over catalog Steam App IDs.
 """
+from functools import lru_cache
+from model.rig_feed import rank_candidates, sections, compatibility
 from collections import Counter
 import random
 from typing import Any, Optional
@@ -42,11 +44,16 @@ def extract_game_concepts_from_meta(game: dict[str, Any]) -> list[str]:
                 cat_items.append(c)
     cats_str = ", ".join(cat_items)
 
+    return _catalog_concepts(genres_str, cats_str, game.get("name", ""), game.get("short_description", ""))
+
+
+@lru_cache(maxsize=4096)
+def _catalog_concepts(genres_str, cats_str, title, description):
     row = {
         "Genres": genres_str,
         "Categories": cats_str,
-        "Title": game.get("name", ""),
-        "Description": game.get("short_description", ""),
+        "Title": title,
+        "Description": description,
         "Tags": "",
     }
     return extract_game_concepts(row)
@@ -335,6 +342,10 @@ async def generate_personalized_feed(
     # Sort descending by raw_score
     scored_candidates.sort(key=lambda x: x["raw_score"], reverse=True)
 
+    rig = prefs.get("active_rig")
+    if rig:
+        scored_candidates = rank_candidates(scored_candidates, rig, limit)
+
     # 4. Diversity Enforcement (Avoid excessive repetition of the same primary genre)
     selected_recs: list[dict[str, Any]] = []
     genre_distribution: Counter[str] = Counter()
@@ -363,6 +374,7 @@ async def generate_personalized_feed(
     for idx, r in enumerate(selected_recs):
         item_copy = dict(r)
         item_copy.pop("raw_score", None)
+        item_copy.pop("hardware_score", None)
         # Normalize match confidence score for UI display (75 - 98)
         item_copy["confidence"] = max(70, min(99, 98 - idx))
         cleaned_recs.append(item_copy)
@@ -401,7 +413,14 @@ async def generate_personalized_feed(
             "explanation": exp,
         })
 
+    hardware = {}
+    if rig:
+        key = rig["profile_id"] + "/" + rig["updated_at"]
+        hardware = {"rig_key": key, "sections": sections(scored_candidates, selected_recs, is_cold_start)}
+        for item in already_played_section:
+            item.update(rig_key=key, rig_fit=compatibility(rig, get_game_by_appid(item["appid"])))
     return {
+        **hardware,
         "success": True,
         "feed_revision": feed_revision,
         "is_cold_start": is_cold_start,

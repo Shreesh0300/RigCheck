@@ -12,6 +12,8 @@ from model.rigcheck_engine import recommend_game
 from model.personalized_engine import generate_personalized_feed
 from model.steam_database import get_all_games, get_game_by_appid, search_games, get_database_stats
 from db import init_db
+from hardware_profiles import active_profile, lookup_model, read_state, router as rig_router
+from model.rig_feed import compatibility
 from auth import (
     UserAuthRequest,
     register_user,
@@ -54,6 +56,7 @@ from user_activity import (
 # This keeps the API thin and makes the core recommendation engine easy to test and reuse.
 
 app = FastAPI()
+app.include_router(rig_router)
 
 @app.on_event("startup")
 async def startup_event():
@@ -69,6 +72,7 @@ app.add_middleware(
 
 # Request format
 class UserInput(BaseModel):
+    saved_rig_search: bool = False
     description: str = Field(..., min_length=1)
     budget: int = Field(..., ge=0)
     gpu_name: str = Field(..., min_length=1)
@@ -80,6 +84,7 @@ class UserInput(BaseModel):
 @app.get("/")
 @app.get("/for-you")
 @app.get("/my-games")
+@app.get("/my-rigs")
 async def home():
     return FileResponse(os.path.join(os.path.dirname(__file__), "index.html"))
 
@@ -87,14 +92,34 @@ async def home():
 @app.post("/recommend")
 async def recommend(data: UserInput, user=Depends(optional_session_user)):
     try:
-        rec = recommend_game(
-            user_input=data.description,
-            budget=data.budget,
-            gpu_name=data.gpu_name,
-            ram=data.ram,
-            cpu_name=data.cpu_name,
-            storage_gb=data.storage_gb,
-        )
+        unknown_saved_hw = data.saved_rig_search and not all((
+            lookup_model("cpu", data.cpu_name or ""),
+            lookup_model("gpu", data.gpu_name),
+        ))
+        try:
+            rec = recommend_game(
+                user_input=data.description,
+                budget=data.budget,
+                gpu_name=data.gpu_name,
+                ram=data.ram,
+                cpu_name=data.cpu_name,
+                storage_gb=data.storage_gb,
+            )
+        except ValueError:
+            if not unknown_saved_hw:
+                raise
+            rec = recommend_game(
+                user_input=data.description,
+                budget=data.budget,
+                gpu_name="1",
+                ram=data.ram,
+                cpu_name=None,
+                storage_gb=data.storage_gb,
+            )
+        if unknown_saved_hw:
+            rec = {**rec, "compatibility": None, "hardware_advice": None, "compatibility_unknown": True,
+                   "alternative_games": [{**g, "compatibility": None, "compatibility_unknown": True}
+                                         for g in rec.get("alternative_games", [])]}
         if user and user.get("id"):
             try:
                 rec_appid = rec.get("appid")
@@ -549,6 +574,7 @@ async def get_preferences_endpoint(
 ):
     try:
         prefs = await get_user_preferences(user)
+        prefs.pop("active_rig", None)
         return {"success": True, "preferences": prefs}
     except ValueError as e:
         raise HTTPException(status_code=404, detail=str(e))
@@ -617,6 +643,14 @@ async def log_ai_interaction_endpoint(
 
 # --- Personalized Recommendation Feed Endpoints (Phase 4) ---
 
+@app.get("/api/rigs/{profile_id}/games/{appid}")
+async def get_active_game_fit(profile_id: str, appid: int, user=Depends(require_authenticated_user)):
+    rig = active_profile(await read_state(user))
+    game = get_game_by_appid(appid)
+    if not rig or rig["profile_id"] != profile_id or game is None:
+        raise HTTPException(404, "Active rig or game unavailable")
+    return {"rig_key": profile_id + "/" + rig["updated_at"], "rig_fit": compatibility(rig, game)}
+
 @app.get("/api/recommendations/personalized")
 async def get_personalized_recommendations_endpoint(
     limit: int = Query(20, ge=1, le=50),
@@ -626,5 +660,5 @@ async def get_personalized_recommendations_endpoint(
     try:
         feed = await generate_personalized_feed(user=user, limit=limit, refresh=refresh)
         return feed
-    except Exception as e:
-        raise HTTPException(status_code=500, detail=str(e))
+    except Exception as exc:
+        raise HTTPException(status_code=500, detail="Unable to load personalized recommendations") from exc

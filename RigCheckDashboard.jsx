@@ -1,4 +1,7 @@
 import React, { useState, useCallback, useEffect } from "react";
+import { useRigs } from "./src/context/RigContext.jsx";
+import RigSelector, { RigError } from "./src/RigSelector.jsx";
+import { hardwareInputs, rigKey } from "./src/services/rigService.js";
 import {
   Cpu,
   Gamepad2,
@@ -92,15 +95,6 @@ function getSteamHeaderImage(appid) {
 }
 
 
-/** Derive a UI-friendly FPS label from the confidence score. */
-function estimateFps(confidence) {
-  if (confidence >= 85) return "90+ FPS";
-  if (confidence >= 70) return "60–90 FPS";
-  if (confidence >= 55) return "45–60 FPS";
-  if (confidence >= 40) return "30–45 FPS";
-  return "30 FPS cap";
-}
-
 /** Parse the hardware_advice string from the backend into a tier label + description. */
 function parseHardwareAdvice(raw) {
   if (!raw) return { tier: "N/A", detail: "No hardware advice available." };
@@ -127,12 +121,7 @@ function formatGamePrice(priceInr) {
 
 /* ─── Sub-Components ───────────────────────────────────────────────── */
 
-/* ─── Persisted Input State ───────────────────────────────────────────
- * Module-level singleton — survives component unmount/remount.
- * Ensures "Re-Run PC Diagnostic" always restores the user's last-entered
- * values instead of resetting to demo defaults.
- * ─────────────────────────────────────────────────────────────────── */
-let _persistedInputs = {
+const emptyInputs = {
   vibeQuery: "",
   maxBudget: "",
   gpuModel: "",
@@ -262,6 +251,12 @@ function ErrorState({ message }) {
 /* ─── Main Dashboard ───────────────────────────────────────────────── */
 
 export default function RigCheckDashboard({ onGameClick }) {
+  const { active, loading, draft } = useRigs();
+  if (loading) return <p className="p-8 text-slate-300" role="status">Loading your rig…</p>;
+  return <DiagnosticForm key={rigKey(active)} onGameClick={onGameClick} active={active} draft={draft} />;
+}
+
+function DiagnosticForm({ onGameClick, active, draft }) {
   let library = null;
   try {
     library = useLibrary();
@@ -271,19 +266,19 @@ export default function RigCheckDashboard({ onGameClick }) {
 
   /* ── Input State — initialised from persisted values so reopening the
      diagnostic always restores what the user last typed. ── */
-  const [vibeQuery, setVibeQuery] = useState(_persistedInputs.vibeQuery);
-  const [maxBudget, setMaxBudget] = useState(_persistedInputs.maxBudget);
-  const [gpuModel, setGpuModel] = useState(_persistedInputs.gpuModel);
-  const [ramSize, setRamSize] = useState(_persistedInputs.ramSize);
-  const [cpuModel, setCpuModel] = useState(_persistedInputs.cpuModel);
-  const [freeStorage, setFreeStorage] = useState(_persistedInputs.freeStorage);
+  const initial = { ...emptyInputs, ...draft.current, ...(active ? hardwareInputs(active) : {}) };
+  const [vibeQuery, setVibeQuery] = useState(initial.vibeQuery);
+  const [maxBudget, setMaxBudget] = useState(initial.maxBudget);
+  const [gpuModel, setGpuModel] = useState(initial.gpuModel);
+  const [ramSize, setRamSize] = useState(initial.ramSize);
+  const [cpuModel, setCpuModel] = useState(initial.cpuModel);
+  const [freeStorage, setFreeStorage] = useState(initial.freeStorage);
   const [isLoading, setIsLoading] = useState(false);
 
-  /* ── Persist inputs to module-level state on every change.
-     This survives DiagnosticModal open/close cycles (component unmount). ── */
   useEffect(() => {
-    _persistedInputs = { vibeQuery, maxBudget, gpuModel, ramSize, cpuModel, freeStorage };
-  }, [vibeQuery, maxBudget, gpuModel, ramSize, cpuModel, freeStorage]);
+    draft.current = { ...draft.current, vibeQuery, maxBudget };
+    if (!active) Object.assign(draft.current, { gpuModel, ramSize, cpuModel, freeStorage });
+  }, [draft, active, vibeQuery, maxBudget, gpuModel, ramSize, cpuModel, freeStorage]);
 
   /* ── Result State (populated from the backend response) ── */
   const [result, setResult] = useState(null);    // full API response object
@@ -298,8 +293,14 @@ export default function RigCheckDashboard({ onGameClick }) {
     setError(null);
     setResult(null);
 
+    const usingSavedHardware = Boolean(
+      active &&
+      gpuModel.trim() === active.gpu &&
+      cpuModel.trim() === active.cpu
+    );
     const payload = {
       description: vibeQuery.trim(),
+      ...(usingSavedHardware ? { saved_rig_search: true } : {}),
       // Coerce empty-string fields to safe numeric defaults.
       // Empty budget = no budget ceiling (send a high value).
       // Empty RAM / storage = 0 (backend treats 0 as "not evaluated").
@@ -343,11 +344,10 @@ export default function RigCheckDashboard({ onGameClick }) {
         }
       }, 100);
     }
-  }, [vibeQuery, maxBudget, gpuModel, ramSize, cpuModel, freeStorage]);
+  }, [vibeQuery, maxBudget, gpuModel, ramSize, cpuModel, freeStorage, active]);
 
   /* ── Derived values from the result ── */
   const confidence = result?.confidence ?? 0;
-  const fpsLabel = result ? estimateFps(confidence) : "";
   const advice = result ? parseHardwareAdvice(result.hardware_advice) : null;
   const heroImage = result?.header_image || getSteamHeaderImage(result?.store_url?.match(/\/app\/(\d+)/)?.[1]);
   const alternatives = result?.alternative_games ?? [];
@@ -417,6 +417,14 @@ export default function RigCheckDashboard({ onGameClick }) {
             </div>
 
             {/* GPU Model */}
+            <RigError />
+            {active && <div className="space-y-2">
+              <RigSelector />
+              <button type="button" className="text-xs font-semibold text-cyan-300 underline" onClick={() => {
+                setGpuModel(active.gpu); setCpuModel(active.cpu); setRamSize(active.ram_gb); setFreeStorage(active.free_storage_gb);
+              }}>Restore saved specifications</button>
+              {active.warnings.map(w => <p key={w} className="text-xs text-amber-300">{w}</p>)}
+            </div>}
             <div className="space-y-2">
               <label className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-wider text-slate-300">
                 <Gauge className="h-3.5 w-3.5 text-cyan-400" />
@@ -579,7 +587,7 @@ export default function RigCheckDashboard({ onGameClick }) {
                     </span>
                     <div className="flex items-center gap-2">
                       <span className="rounded-md bg-slate-900/70 px-2 py-1 text-[10px] font-bold text-cyan-300 backdrop-blur-sm">
-                        {result.compatibility ? `${result.compatibility.estimated_fps} FPS` : fpsLabel}
+                        {result.compatibility ? `${result.compatibility.estimated_fps} FPS` : "Compatibility Unknown"}
                       </span>
                       <span className="rounded-md bg-black/70 px-2.5 py-1.5 text-xs font-black text-white backdrop-blur-sm">
                         {formatGamePrice(result.price_inr)}
@@ -869,6 +877,7 @@ export default function RigCheckDashboard({ onGameClick }) {
                           </div>
 
                           {/* Compatibility Block */}
+                          {game.compatibility_unknown && <p className="text-xs text-slate-400">Compatibility Unknown</p>}
                           {game.compatibility && (
                             <div className="px-3 pb-3 pt-2 border-t border-slate-900 bg-slate-900/10 space-y-2 text-[11px]">
                               <div className="flex justify-between items-center">

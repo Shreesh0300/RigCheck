@@ -17,6 +17,10 @@ import {
   CheckCircle2,
 } from "lucide-react";
 import GameCard from "./GameCard.jsx";
+import RigSelector, { RigError } from "./RigSelector.jsx";
+import { useRigs } from "./context/RigContext.jsx";
+import { useLibrary } from "./context/LibraryContext.jsx";
+import { rigKey } from "./services/rigService.js";
 import {
   fetchPersonalizedRecommendations,
   fetchUserPreferences,
@@ -54,14 +58,21 @@ const INTEREST_OPTIONS = [
   "Fantasy",
 ];
 
-function ForYouPage({ onBack, onGameClick, isLoggedIn, onRequireLogin, currentUser }) {
+function ForYouPage({ onBack, onGameClick, isLoggedIn, onRequireLogin, currentUser, onOpenRigs }) {
+  const { active, loading: rigsLoading, reload, error: rigError } = useRigs();
+  const { activityRevision } = useLibrary();
+  const key = rigKey(active);
+  const request = React.useRef(0);
+  const [loadedKey, setLoadedKey] = useState(null);
+  const [sections, setSections] = useState([]);
   const [recommendations, setRecommendations] = useState([]);
   const [alreadyPlayed, setAlreadyPlayed] = useState([]);
   const [isColdStart, setIsColdStart] = useState(false);
   const [feedRevision, setFeedRevision] = useState(1);
-  const [loading, setLoading] = useState(true);
+  const [fetching, setLoading] = useState(true);
   const [refreshing, setRefreshing] = useState(false);
   const [error, setError] = useState(null);
+  const loading = fetching || rigsLoading || (!error && key !== loadedKey);
 
   // Preferences & Onboarding State
   const [showPreferencesModal, setShowPreferencesModal] = useState(false);
@@ -76,24 +87,37 @@ function ForYouPage({ onBack, onGameClick, isLoggedIn, onRequireLogin, currentUs
 
   // Fetch recommendations
   const loadFeed = useCallback(async (isRefresh = false) => {
+    const sequence = ++request.current;
     if (isRefresh) setRefreshing(true);
     else setLoading(true);
     setError(null);
 
     try {
       const data = await fetchPersonalizedRecommendations({ limit: 24, refresh: isRefresh });
+      if (sequence !== request.current) return;
+      if (isLoggedIn && data.authenticated === false) {
+        throw new Error("Your session has expired. Please sign in again.");
+      }
+      if ((data.rig_key || "") !== key) {
+        await reload();
+        throw new Error("Your active rig changed. Refresh the feed to use the latest selection.");
+      }
+      setLoadedKey(key);
+      setSections(data.sections || []);
       setRecommendations(data.recommendations || []);
       setAlreadyPlayed(data.already_played_recommendations || []);
       setIsColdStart(Boolean(data.is_cold_start));
       setFeedRevision(data.feed_revision || 1);
     } catch (err) {
       console.error("Failed to load FYP recommendations:", err);
+      if (sequence !== request.current) return;
       setError(err.message || "Failed to load personalized recommendations");
     } finally {
+      if (sequence !== request.current) return;
       setLoading(false);
       setRefreshing(false);
     }
-  }, []);
+  }, [key, reload, isLoggedIn]);
 
   // Fetch preferences
   const loadPreferences = useCallback(async () => {
@@ -113,9 +137,10 @@ function ForYouPage({ onBack, onGameClick, isLoggedIn, onRequireLogin, currentUs
 
   // Initial mount
   useEffect(() => {
-    loadFeed();
-    loadPreferences();
-  }, [loadFeed, loadPreferences]);
+    if (!rigsLoading) loadFeed();
+    return () => { request.current++; };
+  }, [loadFeed, rigsLoading, activityRevision]);
+  useEffect(() => { loadPreferences(); }, [loadPreferences]);
 
   // Handle preference toggle
   const toggleGenre = (genre) => {
@@ -287,6 +312,11 @@ function ForYouPage({ onBack, onGameClick, isLoggedIn, onRequireLogin, currentUs
         )}
 
         {/* ── Hero Info & Active Signals ── */}
+        {isLoggedIn && <div className="mb-6 space-y-2">
+          <RigError /><RigSelector />
+          {active ? <p className="text-xs text-slate-300">{active.cpu} · {active.gpu} · {active.ram_gb} GB RAM · {active.free_storage_gb} GB free</p>
+            : !rigsLoading && !rigError && <button onClick={onOpenRigs} className="text-sm text-cyan-300 underline">Add your PC to see which games it can run</button>}
+        </div>}
         <section className="mb-8">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div>
@@ -364,7 +394,7 @@ function ForYouPage({ onBack, onGameClick, isLoggedIn, onRequireLogin, currentUs
         {!loading && !error && recommendations.length > 0 && (
           <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6">
             {recommendations.map((game) => (
-              <GameCard
+              <GameCard showRig
                 key={game.appid}
                 game={game}
                 onClick={() => onGameClick?.(game)}
@@ -374,6 +404,12 @@ function ForYouPage({ onBack, onGameClick, isLoggedIn, onRequireLogin, currentUs
         )}
 
         {/* ── Already Played Section (Separate Section) ── */}
+        {!loading && !error && sections.map(section => <section key={section.title} className="mt-10">
+          <h3 className="mb-4 text-xl font-black">{section.title}</h3>
+          <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
+            {section.games.map(game => <GameCard showRig key={game.appid} game={game} onClick={() => onGameClick(game)} />)}
+          </div>
+        </section>)}
         {!loading && !error && alreadyPlayed.length > 0 && (
           <section className="mt-16 border-t border-slate-800/80 pt-10">
             <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
@@ -395,7 +431,7 @@ function ForYouPage({ onBack, onGameClick, isLoggedIn, onRequireLogin, currentUs
 
             <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6">
               {alreadyPlayed.map((game) => (
-                <GameCard
+                <GameCard showRig
                   key={`played-${game.appid}`}
                   game={game}
                   onClick={() => onGameClick?.(game)}

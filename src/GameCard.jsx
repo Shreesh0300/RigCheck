@@ -1,3 +1,4 @@
+import RigCompatibility from "./RigCompatibility.jsx";
 import React, { useState, useEffect, useRef, memo } from "react";
 import { motion } from "framer-motion";
 import { Heart, Bookmark, CheckCircle2, Star, Sparkles, VolumeX } from "lucide-react";
@@ -30,7 +31,7 @@ const cardVariants = {
   },
 };
 
-function GameCard({ game, onGenreHover, onClick }) {
+function GameCard({ game, onGenreHover, onClick, showRig = false }) {
   let library = null;
   try {
     library = useLibrary();
@@ -207,7 +208,7 @@ function GameCard({ game, onGenreHover, onClick }) {
         </span>
 
         {/* Recommendation explanation pill (Phase 5) */}
-        {game.explanation && (
+        {game.explanation && !game.rig_fit && (
           <div className="absolute left-3 top-10 z-10 max-w-[80%] rounded-lg border border-cyan-400/35 bg-slate-950/85 px-2 py-1 text-[10px] font-semibold text-cyan-200 backdrop-blur-md shadow-[0_0_12px_rgba(34,211,238,0.2)]">
             <span className="flex items-center gap-1">
               <Sparkles className="h-2.5 w-2.5 text-cyan-400 shrink-0 animate-pulse-glow" />
@@ -303,6 +304,7 @@ function GameCard({ game, onGenreHover, onClick }) {
         </div>
       </div>
 
+      {showRig && game.rig_fit && <RigCompatibility fit={game.rig_fit} explanation={game.explanation} />}
       {/* Hover glow overlay */}
       <div className="pointer-events-none absolute inset-0 rounded-2xl border-2 border-transparent transition-all duration-300 group-hover:border-cyan-400/35 group-hover:shadow-[inset_0_0_30px_rgba(34,211,238,0.08),0_0_40px_rgba(34,211,238,0.15)]" />
     </motion.div>

@@ -1,3 +1,6 @@
+import RigCompatibility from "./RigCompatibility.jsx";
+import { useRigs } from "./context/RigContext.jsx";
+import { requestRigs, rigKey } from "./services/rigService.js";
 import React, { useState, useEffect, useCallback, useMemo, memo } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import {
@@ -119,6 +122,19 @@ function TrailerPlayer({ trailer }) {
 }
 
 function GameDetailModal({ game, onClose, onOpenDiagnostic }) {
+  const { active } = useRigs();
+  const key = rigKey(active);
+  const [updatedFit, setUpdatedFit] = useState(null);
+  const fit = game?.rig_key && game.rig_key === key ? game.rig_fit
+    : updatedFit?.rig_key === key && updatedFit?.appid === game?.appid ? updatedFit?.rig_fit : null;
+  useEffect(() => {
+    if (!active || !game?.rig_key || game.rig_key === key) return;
+    let current = true;
+    requestRigs("GET", "/" + active.profile_id + "/games/" + game.appid)
+      .then(data => { if (current) setUpdatedFit({ ...data, appid: game.appid }); })
+      .catch(() => { if (current) setUpdatedFit(null); });
+    return () => { current = false; };
+  }, [active?.profile_id, key, game]);
   const [detailedGame, setDetailedGame] = useState(null);
   const [isLoading, setIsLoading] = useState(false);
 
@@ -693,7 +709,11 @@ function GameDetailModal({ game, onClose, onOpenDiagnostic }) {
                       <h3 className="font-black text-white">RigCheck Analysis</h3>
                     </div>
 
-                    <div className="mb-6 text-center">
+                    {fit ? <div className="mb-6">
+                      <p className="font-semibold text-cyan-300">{active.name}</p>
+                      <RigCompatibility fit={fit} />
+                      {fit.estimated_fps && <p className="text-xs">Estimated {fit.estimated_fps} FPS at {fit.expected_settings} settings</p>}
+                    </div> : (<div className="mb-6 text-center">
                       <div className="text-sm font-medium text-slate-400">Compatibility Score</div>
                       <div className="mt-1 flex items-baseline justify-center gap-1 font-black text-slate-500">
                         <span className="text-4xl text-white">
@@ -704,8 +724,7 @@ function GameDetailModal({ game, onClose, onOpenDiagnostic }) {
                       <p className="mt-2 text-xs text-slate-400">
                         {detailedGame.compatibility ? "Calculated via active diagnostic" : "Run diagnostic to calculate"}
                       </p>
-                    </div>
-
+                    </div>)}
                     <button
                       type="button"
                       onClick={() => {

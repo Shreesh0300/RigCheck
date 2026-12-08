@@ -1,7 +1,6 @@
 import os
 from dotenv import load_dotenv
 from motor.motor_asyncio import AsyncIOMotorClient
-import certifi
 
 # Load environment variables from .env
 load_dotenv()
@@ -20,10 +19,7 @@ def get_database():
     if db is None:
         if not MONGODB_URI or MONGODB_URI == "your_connection_string_here":
             raise RuntimeError("MONGODB_URI is not configured in .env")
-        try:
-            client = AsyncIOMotorClient(MONGODB_URI, tlsCAFile=certifi.where())
-        except Exception:
-            client = AsyncIOMotorClient(MONGODB_URI)
+        client = AsyncIOMotorClient(MONGODB_URI)
         db = client[DB_NAME]
     return db
 
@@ -55,33 +51,39 @@ async def get_ai_history_collection():
 
 async def init_db():
     """Initialize authentication and activity indexes."""
+    warnings = []
     try:
         database = get_database()
         users_col = database["users"]
         # Use partialFilterExpression so documents with null/absent values are NEVER indexed or conflicted
-        await users_col.create_index(
-            "email",
-            unique=True,
-            partialFilterExpression={"email": {"$type": "string"}}
-        )
-        await users_col.create_index(
-            "google_id",
-            unique=True,
-            partialFilterExpression={"google_id": {"$type": "string"}}
-        )
-        await users_col.create_index(
-            "steam_id",
-            unique=True,
-            partialFilterExpression={"steam_id": {"$type": "string"}}
-        )
+        for field in ("email", "google_id", "steam_id"):
+            try:
+                await users_col.create_index(
+                    field,
+                    unique=True,
+                    partialFilterExpression={field: {"$type": "string"}}
+                )
+            except Exception as e:
+                warnings.append(f"users.{field}: {type(e).__name__}")
 
         sessions_col = database["sessions"]
-        await sessions_col.create_index("token", unique=True)
-        await get_activity_collection()
-        await get_ai_history_collection()
-        print("[MongoDB] Authentication and activity indexes initialized.")
+        try:
+            await sessions_col.create_index("token", unique=True)
+        except Exception as e:
+            warnings.append(f"sessions.token: {type(e).__name__}")
+
+        for label, init_fn in (("activity", get_activity_collection), ("ai_history", get_ai_history_collection)):
+            try:
+                await init_fn()
+            except Exception as e:
+                warnings.append(f"{label}: {type(e).__name__}")
+
+        if warnings:
+            print(f"[MongoDB] Warning: Index initialization incomplete ({', '.join(warnings)}).")
+        else:
+            print("[MongoDB] Authentication and activity indexes initialized.")
     except Exception as e:
-        print(f"[MongoDB] Warning: Failed to initialize indexes: {e}")
+        print(f"[MongoDB] Warning: Failed to initialize indexes ({type(e).__name__}).")
 
 async def close_db():
     """Closes the MongoDB connection."""

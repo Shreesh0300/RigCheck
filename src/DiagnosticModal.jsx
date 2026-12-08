@@ -95,7 +95,7 @@ function DiagnosticModal({ isOpen, onClose, onGameClick }) {
             </button>
 
             {/* Existing RigCheckDashboard — rendered untouched */}
-            <div className="max-h-[85vh] overflow-y-auto">
+            <div className="relative z-0 max-h-[85vh] overflow-y-auto">
               <RigCheckDashboard onGameClick={onGameClick} />
             </div>
           </motion.div>
