@@ -1,0 +1,40 @@
+cpuName,benchmark_score,cores,threads,base_clock_ghz,category
+Intel Core i9-14900HX,43465,24,32,2.2,Laptop
+Intel Core i9-13900HX,41342,24,32,2.2,Laptop
+Intel Core i9-13900H,27089,14,20,2.6,Laptop
+Intel Core i7-14700HX,36296,20,28,2.1,Laptop
+Intel Core i7-14650HX,33225,16,24,2.2,Laptop
+Intel Core i7-13700HX,31514,16,24,2.1,Laptop
+Intel Core i7-13650HX,30825,14,20,2.6,Laptop
+Intel Core i7-13620H,23094,10,16,2.4,Laptop
+Intel Core i5-14500HX,28558,14,20,2.6,Laptop
+Intel Core i5-13500HX,27357,14,20,2.5,Laptop
+Intel Core i5-13450HX,24272,10,16,2.4,Laptop
+Intel Core i5-13420H,16711,8,12,2.1,Laptop
+Intel Core i5-12450HX,17585,8,12,2.4,Laptop
+Intel Core i5-12450H,15820,8,12,2.0,Laptop
+Intel Core Ultra 9 285H,34248,16,16,2.9,Laptop
+Intel Core Ultra 7 255H,30753,16,16,2.0,Laptop
+Intel Core Ultra 5 225H,28122,14,14,1.7,Laptop
+Intel Core Ultra 7 265,48303,20,20,2.4,Desktop
+Intel Core Ultra 7 258V,18888,8,8,2.2,Laptop
+Intel Core Ultra 5 226V,17947,8,8,2.1,Laptop
+Intel Core Ultra 9 185H,28910,16,22,2.3,Laptop
+Intel Core Ultra 7 155H,24391,16,22,1.4,Laptop
+Intel Core Ultra 5 125H,19860,14,18,1.2,Laptop
+AMD Ryzen 9 9950X3D,70098,16,32,4.3,Desktop
+AMD Ryzen 7 9800X3D,50692,8,16,4.7,Desktop
+AMD Ryzen 5 7500F,26487,6,12,3.7,Desktop
+AMD Ryzen 7 8700G,31000,8,16,4.2,Desktop
+AMD Ryzen 5 8600G,25150,6,12,4.3,Desktop
+AMD Ryzen AI 9 HX 370,34900,12,24,2.0,Laptop
+AMD Ryzen AI 9 365,30300,10,20,2.0,Laptop
+AMD Ryzen 9 8945HS,29100,8,16,4.0,Laptop
+AMD Ryzen 7 8845HS,28250,8,16,3.8,Laptop
+AMD Ryzen 5 8645HS,22706,6,12,4.3,Laptop
+AMD Ryzen 7 7435HS,22631,8,16,3.1,Laptop
+AMD Ryzen 7 7735HS,22195,8,16,3.2,Laptop
+AMD Ryzen 7 7735U,20030,8,16,2.7,Laptop
+AMD Ryzen 7 5800H,20400,8,16,3.2,Laptop
+AMD Ryzen 5 5500U,12600,6,12,2.1,Laptop
+AMD Ryzen 5 7520U,8900,4,8,2.8,Laptop

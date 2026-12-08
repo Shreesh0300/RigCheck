@@ -1,22 +1,31 @@
 # RigCheck GPU Dataset Merge Report
 
-Generated: 2026-06-25 21:03:21
+Generated: 2026-12-09 00:11:25
 
 ## Summary
 
 | Metric | Count |
 |--------|-------|
 | Baseline GPUs (GPU_benchmarks_v7.csv) | 2317 |
-| Supplement GPUs (GPU_benchmarks_supplement.csv) | 74 |
-| **GPUs Added** | **73** |
-| **GPUs Updated** | **0** |
+| Supplement GPUs (GPU_benchmarks_supplement.csv) | 90 |
+| **GPUs Added** | **88** |
+| **GPUs Updated** | **1** |
 | Intra-baseline duplicates resolved | 10 |
-| **Final GPU Count** | **2385** |
+| **Final GPU Count** | **2400** |
 
 ## GPUs Added (New Modern GPUs)
 
 | GPU Name | G3Dmark Score |
 |----------|--------------|
+| Radeon 680M | 4,750 |
+| Radeon 760M | 5,561 |
+| Radeon 780M | 7,033 |
+| Radeon 880M | 7,595 |
+| Radeon 890M | 8,053 |
+| Intel Arc 130T | 6,048 |
+| Intel Arc 130V | 4,515 |
+| Intel Arc 140T | 6,570 |
+| Intel Arc 140V | 5,147 |
 | Intel Arc A350M | 6,500 |
 | Intel Arc A370M | 8,200 |
 | Intel Arc A380 | 8,700 |
@@ -34,6 +43,7 @@ Generated: 2026-06-25 21:03:21
 | Radeon PRO W7700 | 27,500 |
 | Radeon PRO W7800 | 34,000 |
 | Radeon PRO W7900 | 41,000 |
+| GeForce RTX 3050 6GB | 10,736 |
 | RTX 4000 Ada | 27,500 |
 | GeForce RTX 4050 | 16,100 |
 | GeForce RTX 4050 Laptop GPU | 12,400 |
@@ -55,9 +65,12 @@ Generated: 2026-06-25 21:03:21
 | GeForce RTX 4090 Laptop GPU | 26,500 |
 | RTX 4500 Ada | 31,000 |
 | RTX 5000 Ada | 39,800 |
+| GeForce RTX 5050 | 16,667 |
+| GeForce RTX 5050 Laptop GPU | 13,970 |
 | GeForce RTX 5060 | 22,000 |
 | GeForce RTX 5060 Laptop GPU | 17,000 |
 | GeForce RTX 5060 Ti | 30,000 |
+| GeForce RTX 5060 Ti 16GB | 22,638 |
 | GeForce RTX 5070 | 40,000 |
 | GeForce RTX 5070 Laptop GPU | 24,000 |
 | GeForce RTX 5070 Ti | 46,000 |
@@ -71,6 +84,8 @@ Generated: 2026-06-25 21:03:21
 | RTX A4000 Ada | 30,500 |
 | RTX A5000 Ada | 42,000 |
 | RTX A6000 Ada | 49,500 |
+| Radeon RX 6650 XT | 17,093 |
+| Radeon RX 6750 XT | 20,707 |
 | Radeon RX 7500 XT | 14,500 |
 | Radeon RX 7600 | 17,900 |
 | Radeon RX 7600 XT | 19,700 |
@@ -93,7 +108,9 @@ Generated: 2026-06-25 21:03:21
 
 ## GPUs Updated (Score Changed)
 
-_No score changes for overlapping GPUs._
+| GPU Name | Old Score | New Score | Delta |
+|----------|-----------|-----------|-------|
+| GeForce RTX 2050 | 8,007 | 7,732 | -275 |
 
 ## Intra-Baseline Duplicates Resolved
 

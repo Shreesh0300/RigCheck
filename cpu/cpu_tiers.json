@@ -5,6 +5,18 @@
       "benchmark_score": 108822
     },
     {
+      "cpu_name": "AMD Threadripper 7980X",
+      "benchmark_score": 108540
+    },
+    {
+      "cpu_name": "AMD Threadripper PRO 5995WX",
+      "benchmark_score": 90230
+    },
+    {
+      "cpu_name": "AMD Threadripper 7970X",
+      "benchmark_score": 90200
+    },
+    {
       "cpu_name": "AMD EPYC 7763",
       "benchmark_score": 88338
     },
@@ -25,12 +37,20 @@
       "benchmark_score": 81568
     },
     {
+      "cpu_name": "AMD Threadripper 3990X",
+      "benchmark_score": 81444
+    },
+    {
       "cpu_name": "AMD Ryzen Threadripper PRO 5975WX",
       "benchmark_score": 80842
     },
     {
       "cpu_name": "AMD EPYC 7B13",
       "benchmark_score": 77460
+    },
+    {
+      "cpu_name": "AMD Threadripper 7960X",
+      "benchmark_score": 77340
     },
     {
       "cpu_name": "AMD EPYC 7643",
@@ -43,6 +63,10 @@
     {
       "cpu_name": "AMD EPYC 7662",
       "benchmark_score": 71576
+    },
+    {
+      "cpu_name": "AMD Ryzen 9 9950X3D",
+      "benchmark_score": 70098
     },
     {
       "cpu_name": "AMD EPYC 7742",
@@ -65,6 +89,10 @@
       "benchmark_score": 67144
     },
     {
+      "cpu_name": "AMD Ryzen 9 9950X",
+      "benchmark_score": 65123
+    },
+    {
       "cpu_name": "AMD EPYC 7R32",
       "benchmark_score": 64727
     },
@@ -75,6 +103,22 @@
     {
       "cpu_name": "AMD Ryzen Threadripper PRO 3975WX",
       "benchmark_score": 63495
+    },
+    {
+      "cpu_name": "AMD Ryzen 9 7950X",
+      "benchmark_score": 63489
+    },
+    {
+      "cpu_name": "AMD Threadripper PRO 5975WX",
+      "benchmark_score": 62750
+    },
+    {
+      "cpu_name": "AMD Ryzen 9 7950X3D",
+      "benchmark_score": 62710
+    },
+    {
+      "cpu_name": "Intel Core i9-14900KS",
+      "benchmark_score": 62340
     },
     {
       "cpu_name": "Intel Xeon Platinum 8380",
@@ -89,12 +133,36 @@
       "benchmark_score": 60948
     },
     {
+      "cpu_name": "Intel Core i9-13900KS",
+      "benchmark_score": 60120
+    },
+    {
       "cpu_name": "AMD EPYC 7513",
       "benchmark_score": 59732
     },
     {
+      "cpu_name": "Intel Core i9-14900K",
+      "benchmark_score": 59180
+    },
+    {
+      "cpu_name": "Intel Core i9-13900K",
+      "benchmark_score": 58942
+    },
+    {
+      "cpu_name": "Intel Core i9-14900KF",
+      "benchmark_score": 58920
+    },
+    {
+      "cpu_name": "Intel Core i9-13900KF",
+      "benchmark_score": 58620
+    },
+    {
       "cpu_name": "AMD EPYC 7443P",
       "benchmark_score": 57666
+    },
+    {
+      "cpu_name": "AMD Ryzen 9 9900X",
+      "benchmark_score": 56842
     },
     {
       "cpu_name": "AMD EPYC 7542",
@@ -103,6 +171,14 @@
     {
       "cpu_name": "AMD EPYC 7543",
       "benchmark_score": 56562
+    },
+    {
+      "cpu_name": "AMD Threadripper 3970X",
+      "benchmark_score": 56420
+    },
+    {
+      "cpu_name": "Intel Core Ultra 9 285K",
+      "benchmark_score": 55840
     },
     {
       "cpu_name": "AMD EPYC 7532",
@@ -121,8 +197,24 @@
       "benchmark_score": 53511
     },
     {
+      "cpu_name": "Apple M2 Ultra",
+      "benchmark_score": 53480
+    },
+    {
       "cpu_name": "Intel Xeon Gold 6348",
       "benchmark_score": 53112
+    },
+    {
+      "cpu_name": "AMD Ryzen 9 7900X",
+      "benchmark_score": 52543
+    },
+    {
+      "cpu_name": "Intel Core i7-14700K",
+      "benchmark_score": 52480
+    },
+    {
+      "cpu_name": "Intel Core i7-14700KF",
+      "benchmark_score": 52120
     },
     {
       "cpu_name": "Intel Xeon Platinum 8375C",
@@ -137,8 +229,32 @@
       "benchmark_score": 51368
     },
     {
+      "cpu_name": "AMD Ryzen 9 7945HX",
+      "benchmark_score": 51280
+    },
+    {
+      "cpu_name": "Intel Core i9-14900",
+      "benchmark_score": 51250
+    },
+    {
+      "cpu_name": "AMD Ryzen 9 7900X3D",
+      "benchmark_score": 51230
+    },
+    {
+      "cpu_name": "Intel Core i9-14900F",
+      "benchmark_score": 50980
+    },
+    {
+      "cpu_name": "AMD Ryzen 7 9800X3D",
+      "benchmark_score": 50692
+    },
+    {
       "cpu_name": "Intel Xeon Platinum 8347C",
       "benchmark_score": 49386
+    },
+    {
+      "cpu_name": "Intel Core i9-13900",
+      "benchmark_score": 49210
     },
     {
       "cpu_name": "AMD EPYC 7502",
@@ -149,8 +265,32 @@
       "benchmark_score": 48995
     },
     {
+      "cpu_name": "Intel Core i9-13900F",
+      "benchmark_score": 48890
+    },
+    {
       "cpu_name": "Intel Xeon Gold 6342",
       "benchmark_score": 48330
+    },
+    {
+      "cpu_name": "Intel Core Ultra 7 265",
+      "benchmark_score": 48303
+    },
+    {
+      "cpu_name": "AMD Ryzen 9 7900",
+      "benchmark_score": 46890
+    },
+    {
+      "cpu_name": "AMD Threadripper 3960X",
+      "benchmark_score": 46810
+    },
+    {
+      "cpu_name": "Intel Core i7-13700K",
+      "benchmark_score": 46352
+    },
+    {
+      "cpu_name": "Apple M1 Ultra",
+      "benchmark_score": 46312
     },
     {
       "cpu_name": "AMD EPYC 7413",
@@ -163,6 +303,10 @@
     {
       "cpu_name": "AMD EPYC 73F3",
       "benchmark_score": 46085
+    },
+    {
+      "cpu_name": "Intel Core i7-13700KF",
+      "benchmark_score": 46010
     },
     {
       "cpu_name": "AMD EPYC 7343",
@@ -185,8 +329,24 @@
       "benchmark_score": 43745
     },
     {
+      "cpu_name": "Intel Core i9-14900HX",
+      "benchmark_score": 43465
+    },
+    {
+      "cpu_name": "Intel Core i7-14700",
+      "benchmark_score": 43280
+    },
+    {
       "cpu_name": "Intel Xeon Gold 6330",
       "benchmark_score": 43056
+    },
+    {
+      "cpu_name": "Intel Core i7-14700F",
+      "benchmark_score": 42960
+    },
+    {
+      "cpu_name": "Intel Core Ultra 7 265K",
+      "benchmark_score": 42680
     },
     {
       "cpu_name": "AMD EPYC 7601",
@@ -211,6 +371,10 @@
     {
       "cpu_name": "Apple M1 Ultra 20 Core",
       "benchmark_score": 41360
+    },
+    {
+      "cpu_name": "Intel Core i9-13900HX",
+      "benchmark_score": 41342
     },
     {
       "cpu_name": "Intel Core i9-12900KF",
@@ -249,8 +413,16 @@
       "benchmark_score": 40225
     },
     {
+      "cpu_name": "Intel Core i7-13700",
+      "benchmark_score": 39870
+    },
+    {
       "cpu_name": "Intel Xeon W-3265M",
       "benchmark_score": 39620
+    },
+    {
+      "cpu_name": "Intel Core i7-13700F",
+      "benchmark_score": 39540
     },
     {
       "cpu_name": "AMD Ryzen 9 5900X",
@@ -265,6 +437,10 @@
       "benchmark_score": 38944
     },
     {
+      "cpu_name": "Intel Core i5-13600K",
+      "benchmark_score": 38614
+    },
+    {
       "cpu_name": "Intel Xeon Gold 6248R",
       "benchmark_score": 38604
     },
@@ -273,8 +449,20 @@
       "benchmark_score": 38281
     },
     {
+      "cpu_name": "Intel Core i5-13600KF",
+      "benchmark_score": 38280
+    },
+    {
+      "cpu_name": "Intel Core i5-14600K",
+      "benchmark_score": 38240
+    },
+    {
       "cpu_name": "ARM Neoverse-N1 80 Core 3000 MHz",
       "benchmark_score": 38122
+    },
+    {
+      "cpu_name": "Intel Core i5-14600KF",
+      "benchmark_score": 37920
     },
     {
       "cpu_name": "ARM Neoverse-N1 80 Core 0 MHz",
@@ -301,6 +489,22 @@
       "benchmark_score": 37167
     },
     {
+      "cpu_name": "AMD Ryzen 7 9700X",
+      "benchmark_score": 36740
+    },
+    {
+      "cpu_name": "Apple M4 Max",
+      "benchmark_score": 36560
+    },
+    {
+      "cpu_name": "Intel Core i7-14700HX",
+      "benchmark_score": 36296
+    },
+    {
+      "cpu_name": "AMD Ryzen 7 7700X",
+      "benchmark_score": 36190
+    },
+    {
       "cpu_name": "Intel Core i9-12900F",
       "benchmark_score": 35726
     },
@@ -317,8 +521,20 @@
       "benchmark_score": 34999
     },
     {
+      "cpu_name": "AMD Ryzen AI 9 HX 370",
+      "benchmark_score": 34900
+    },
+    {
+      "cpu_name": "AMD Ryzen 7 7800X3D",
+      "benchmark_score": 34825
+    },
+    {
       "cpu_name": "AMD Ryzen 9 5900",
       "benchmark_score": 34721
+    },
+    {
+      "cpu_name": "Intel Core Ultra 9 285H",
+      "benchmark_score": 34248
     },
     {
       "cpu_name": "Intel Core i7-12700K",
@@ -349,6 +565,10 @@
       "benchmark_score": 33370
     },
     {
+      "cpu_name": "Intel Core i7-14650HX",
+      "benchmark_score": 33225
+    },
+    {
       "cpu_name": "AMD EPYC 7302",
       "benchmark_score": 33015
     },
@@ -371,6 +591,10 @@
     {
       "cpu_name": "AMD Ryzen Threadripper 2990WX",
       "benchmark_score": 32475
+    },
+    {
+      "cpu_name": "AMD Ryzen 7 7700",
+      "benchmark_score": 32450
     },
     {
       "cpu_name": "Intel Xeon Gold 6252",
@@ -401,8 +625,16 @@
       "benchmark_score": 31631
     },
     {
+      "cpu_name": "Intel Core i7-13700HX",
+      "benchmark_score": 31514
+    },
+    {
       "cpu_name": "Intel Xeon Platinum 8259CL",
       "benchmark_score": 31500
+    },
+    {
+      "cpu_name": "Apple M3 Max",
+      "benchmark_score": 31420
     },
     {
       "cpu_name": "AMD Ryzen 9 PRO 3900",
@@ -411,6 +643,22 @@
     {
       "cpu_name": "AMD EPYC 7371",
       "benchmark_score": 31094
+    },
+    {
+      "cpu_name": "AMD Ryzen 7 8700G",
+      "benchmark_score": 31000
+    },
+    {
+      "cpu_name": "Intel Core i5-14600",
+      "benchmark_score": 30850
+    },
+    {
+      "cpu_name": "Intel Core i7-13650HX",
+      "benchmark_score": 30825
+    },
+    {
+      "cpu_name": "Intel Core Ultra 7 255H",
+      "benchmark_score": 30753
     },
     {
       "cpu_name": "AMD Ryzen 9 3900",
@@ -437,6 +685,14 @@
       "benchmark_score": 30313
     },
     {
+      "cpu_name": "AMD Ryzen AI 9 365",
+      "benchmark_score": 30300
+    },
+    {
+      "cpu_name": "Intel Core Ultra 5 245K",
+      "benchmark_score": 30250
+    },
+    {
       "cpu_name": "Intel Xeon Gold 6246R",
       "benchmark_score": 30220
     },
@@ -447,6 +703,10 @@
     {
       "cpu_name": "Intel Core i9-9990XE",
       "benchmark_score": 30162
+    },
+    {
+      "cpu_name": "Intel Core i5-13600",
+      "benchmark_score": 30120
     },
     {
       "cpu_name": "Intel Xeon W-3265",
@@ -477,6 +737,10 @@
       "benchmark_score": 29356
     },
     {
+      "cpu_name": "AMD Ryzen 9 8945HS",
+      "benchmark_score": 29100
+    },
+    {
       "cpu_name": "Intel Xeon W-2191B",
       "benchmark_score": 29049
     },
@@ -489,8 +753,20 @@
       "benchmark_score": 28915
     },
     {
+      "cpu_name": "Intel Core Ultra 9 185H",
+      "benchmark_score": 28910
+    },
+    {
       "cpu_name": "Intel Xeon Gold 6154",
       "benchmark_score": 28848
+    },
+    {
+      "cpu_name": "AMD Ryzen 5 7600X",
+      "benchmark_score": 28648
+    },
+    {
+      "cpu_name": "Apple M2 Max",
+      "benchmark_score": 28620
     },
     {
       "cpu_name": "Intel Core i9-10940X",
@@ -501,6 +777,10 @@
       "benchmark_score": 28580
     },
     {
+      "cpu_name": "Intel Core i5-14500HX",
+      "benchmark_score": 28558
+    },
+    {
       "cpu_name": "Intel Core i9-9940X",
       "benchmark_score": 28411
     },
@@ -509,8 +789,24 @@
       "benchmark_score": 28368
     },
     {
+      "cpu_name": "AMD Ryzen 7 7840HS",
+      "benchmark_score": 28320
+    },
+    {
       "cpu_name": "AMD EPYC 7401P",
       "benchmark_score": 28271
+    },
+    {
+      "cpu_name": "AMD Ryzen 7 8845HS",
+      "benchmark_score": 28250
+    },
+    {
+      "cpu_name": "AMD Ryzen 5 9600X",
+      "benchmark_score": 28150
+    },
+    {
+      "cpu_name": "Intel Core Ultra 5 225H",
+      "benchmark_score": 28122
     },
     {
       "cpu_name": "ARM Neoverse-N1 64 Core 0 MHz",
@@ -549,6 +845,10 @@
       "benchmark_score": 27377
     },
     {
+      "cpu_name": "Intel Core i5-13500HX",
+      "benchmark_score": 27357
+    },
+    {
       "cpu_name": "Intel Xeon W-2195",
       "benchmark_score": 27325
     },
@@ -561,12 +861,20 @@
       "benchmark_score": 27186
     },
     {
+      "cpu_name": "Intel Core i9-13900H",
+      "benchmark_score": 27089
+    },
+    {
       "cpu_name": "AMD Ryzen 7 5700X",
       "benchmark_score": 27065
     },
     {
       "cpu_name": "Intel Xeon Gold 6208U",
       "benchmark_score": 26901
+    },
+    {
+      "cpu_name": "Apple M4 Pro",
+      "benchmark_score": 26890
     },
     {
       "cpu_name": "Intel Core i9-7960X",
@@ -589,8 +897,16 @@
       "benchmark_score": 26508
     },
     {
+      "cpu_name": "AMD Ryzen 5 7500F",
+      "benchmark_score": 26487
+    },
+    {
       "cpu_name": "Intel Xeon Platinum 8160",
       "benchmark_score": 26485
+    },
+    {
+      "cpu_name": "Intel Core i5-14400",
+      "benchmark_score": 26480
     },
     {
       "cpu_name": "AMD Ryzen Threadripper 2990X",
@@ -607,6 +923,14 @@
     {
       "cpu_name": "Intel Xeon Gold 6242",
       "benchmark_score": 26288
+    },
+    {
+      "cpu_name": "AMD Ryzen 5 7600",
+      "benchmark_score": 26270
+    },
+    {
+      "cpu_name": "Intel Core i5-14400F",
+      "benchmark_score": 26180
     },
     {
       "cpu_name": "Intel Xeon W-1390P",
@@ -631,6 +955,10 @@
     {
       "cpu_name": "AMD Ryzen 7 5800",
       "benchmark_score": 25644
+    },
+    {
+      "cpu_name": "Intel Core i5-13400",
+      "benchmark_score": 25640
     },
     {
       "cpu_name": "Intel Core i9-11900K",
@@ -661,6 +989,10 @@
       "benchmark_score": 25390
     },
     {
+      "cpu_name": "Intel Core i5-13400F",
+      "benchmark_score": 25360
+    },
+    {
       "cpu_name": "Intel Core i9-9920X",
       "benchmark_score": 25291
     },
@@ -675,6 +1007,14 @@
     {
       "cpu_name": "Intel Xeon Gold 5218R",
       "benchmark_score": 25191
+    },
+    {
+      "cpu_name": "AMD Ryzen 5 8600G",
+      "benchmark_score": 25150
+    },
+    {
+      "cpu_name": "Intel Core i7-13700H",
+      "benchmark_score": 25120
     },
     {
       "cpu_name": "AMD Ryzen 7 PRO 5750G",
@@ -709,6 +1049,10 @@
       "benchmark_score": 24545
     },
     {
+      "cpu_name": "Apple M1 Max",
+      "benchmark_score": 24498
+    },
+    {
       "cpu_name": "Intel Xeon Gold 6150",
       "benchmark_score": 24489
     },
@@ -717,12 +1061,20 @@
       "benchmark_score": 24446
     },
     {
+      "cpu_name": "Intel Core Ultra 7 155H",
+      "benchmark_score": 24391
+    },
+    {
       "cpu_name": "AMD Ryzen 9 6900HS",
       "benchmark_score": 24390
     },
     {
       "cpu_name": "AMD Ryzen 7 PRO 6850U",
       "benchmark_score": 24352
+    },
+    {
+      "cpu_name": "Intel Core i5-13450HX",
+      "benchmark_score": 24272
     },
     {
       "cpu_name": "Intel Xeon Gold 6248",
@@ -833,6 +1185,10 @@
       "benchmark_score": 23117
     },
     {
+      "cpu_name": "Intel Core i7-13620H",
+      "benchmark_score": 23094
+    },
+    {
       "cpu_name": "Intel Core i9-10850K",
       "benchmark_score": 23055
     },
@@ -853,6 +1209,10 @@
       "benchmark_score": 22851
     },
     {
+      "cpu_name": "Apple M3 Pro",
+      "benchmark_score": 22810
+    },
+    {
       "cpu_name": "AMD Ryzen 7 PRO 3700",
       "benchmark_score": 22800
     },
@@ -869,6 +1229,10 @@
       "benchmark_score": 22716
     },
     {
+      "cpu_name": "AMD Ryzen 5 8645HS",
+      "benchmark_score": 22706
+    },
+    {
       "cpu_name": "Intel Core i7-12700T",
       "benchmark_score": 22688
     },
@@ -877,15 +1241,19 @@
       "benchmark_score": 22683
     },
     {
+      "cpu_name": "AMD Ryzen 7 7435HS",
+      "benchmark_score": 22631
+    },
+    {
       "cpu_name": "Intel Core i9-11950H",
       "benchmark_score": 22570
     },
     {
-      "cpu_name": "AMD Ryzen 7 5700GE",
+      "cpu_name": "Apple M1 Max 10 Core 3200 MHz",
       "benchmark_score": 22566
     },
     {
-      "cpu_name": "Apple M1 Max 10 Core 3200 MHz",
+      "cpu_name": "AMD Ryzen 7 5700GE",
       "benchmark_score": 22566
     },
     {
@@ -917,6 +1285,10 @@
       "benchmark_score": 22215
     },
     {
+      "cpu_name": "AMD Ryzen 7 7735HS",
+      "benchmark_score": 22195
+    },
+    {
       "cpu_name": "Intel Xeon Gold 6334",
       "benchmark_score": 22160
     },
@@ -929,11 +1301,11 @@
       "benchmark_score": 22088
     },
     {
-      "cpu_name": "Intel Xeon W-1290E",
+      "cpu_name": "AMD Ryzen Threadripper 1920",
       "benchmark_score": 22066
     },
     {
-      "cpu_name": "AMD Ryzen Threadripper 1920",
+      "cpu_name": "Intel Xeon W-1290E",
       "benchmark_score": 22066
     },
     {
@@ -961,6 +1333,10 @@
       "benchmark_score": 21755
     },
     {
+      "cpu_name": "Apple M2 Pro",
+      "benchmark_score": 21710
+    },
+    {
       "cpu_name": "Intel Xeon E5-2697 v4",
       "benchmark_score": 21545
     },
@@ -971,6 +1347,10 @@
     {
       "cpu_name": "AMD Ryzen 7 5800H",
       "benchmark_score": 21469
+    },
+    {
+      "cpu_name": "Apple M1 Pro",
+      "benchmark_score": 21448
     },
     {
       "cpu_name": "Intel Core i7-11700F",
@@ -1039,6 +1419,10 @@
     {
       "cpu_name": "Intel Core i9-10900F",
       "benchmark_score": 20881
+    },
+    {
+      "cpu_name": "Intel Core i5-13500H",
+      "benchmark_score": 20850
     },
     {
       "cpu_name": "AMD Ryzen 7 PRO 4700G",
@@ -1133,12 +1517,20 @@
       "benchmark_score": 20079
     },
     {
+      "cpu_name": "AMD Ryzen 7 7735U",
+      "benchmark_score": 20030
+    },
+    {
       "cpu_name": "AMD Ryzen 5 5500",
       "benchmark_score": 19949
     },
     {
       "cpu_name": "Intel Xeon W-1350P",
       "benchmark_score": 19935
+    },
+    {
+      "cpu_name": "Intel Core Ultra 5 125H",
+      "benchmark_score": 19860
     },
     {
       "cpu_name": "AMD Ryzen 5 5600G",
@@ -1183,7 +1575,9 @@
     {
       "cpu_name": "Intel Core i9-9900KS",
       "benchmark_score": 19518
-    },
+    }
+  ],
+  "A": [
     {
       "cpu_name": "Intel Xeon Silver 4216",
       "benchmark_score": 19451
@@ -1249,8 +1643,16 @@
       "benchmark_score": 18963
     },
     {
+      "cpu_name": "AMD Ryzen 5 7535HS",
+      "benchmark_score": 18950
+    },
+    {
       "cpu_name": "Intel Xeon W-1350",
       "benchmark_score": 18940
+    },
+    {
+      "cpu_name": "Intel Core Ultra 7 258V",
+      "benchmark_score": 18888
     },
     {
       "cpu_name": "AMD Ryzen 5 5600GE",
@@ -1353,6 +1755,14 @@
       "benchmark_score": 18240
     },
     {
+      "cpu_name": "Apple M4",
+      "benchmark_score": 18240
+    },
+    {
+      "cpu_name": "AMD Ryzen 5 6600H",
+      "benchmark_score": 18240
+    },
+    {
       "cpu_name": "Intel Xeon W-2145",
       "benchmark_score": 18225
     },
@@ -1387,6 +1797,10 @@
     {
       "cpu_name": "AMD Ryzen Embedded V2718",
       "benchmark_score": 17972
+    },
+    {
+      "cpu_name": "Intel Core Ultra 5 226V",
+      "benchmark_score": 17947
     },
     {
       "cpu_name": "AMD Ryzen 5 PRO 3600",
@@ -1431,6 +1845,10 @@
     {
       "cpu_name": "Intel Core i5-11500",
       "benchmark_score": 17626
+    },
+    {
+      "cpu_name": "Intel Core i5-12450HX",
+      "benchmark_score": 17585
     },
     {
       "cpu_name": "AMD Ryzen 7 PRO 5850U",
@@ -1527,12 +1945,14 @@
     {
       "cpu_name": "Intel Core i9-9900",
       "benchmark_score": 16873
-    }
-  ],
-  "A": [
+    },
     {
       "cpu_name": "Intel Xeon E5-2686 v4",
       "benchmark_score": 16745
+    },
+    {
+      "cpu_name": "Intel Core i5-13420H",
+      "benchmark_score": 16711
     },
     {
       "cpu_name": "AMD Ryzen 5 4500",
@@ -1577,6 +1997,10 @@
     {
       "cpu_name": "Intel Core i9-10980HK",
       "benchmark_score": 16271
+    },
+    {
+      "cpu_name": "Apple M3",
+      "benchmark_score": 16258
     },
     {
       "cpu_name": "AMD Ryzen Embedded V2748",
@@ -1645,6 +2069,10 @@
     {
       "cpu_name": "AMD Ryzen 7 PRO 1700X",
       "benchmark_score": 15530
+    },
+    {
+      "cpu_name": "Apple M2",
+      "benchmark_score": 15528
     },
     {
       "cpu_name": "Intel Xeon E5-2680 v3",
@@ -1791,6 +2219,10 @@
       "benchmark_score": 14795
     },
     {
+      "cpu_name": "Apple M1",
+      "benchmark_score": 14762
+    },
+    {
       "cpu_name": "AMD Ryzen 5 4600HS",
       "benchmark_score": 14735
     },
@@ -1827,11 +2259,11 @@
       "benchmark_score": 14575
     },
     {
-      "cpu_name": "Intel Core i7-9700K",
+      "cpu_name": "Intel Core i7-8086K",
       "benchmark_score": 14550
     },
     {
-      "cpu_name": "Intel Core i7-8086K",
+      "cpu_name": "Intel Core i7-9700K",
       "benchmark_score": 14550
     },
     {
@@ -1875,6 +2307,10 @@
       "benchmark_score": 14332
     },
     {
+      "cpu_name": "Intel Core i3-14100",
+      "benchmark_score": 14320
+    },
+    {
       "cpu_name": "Intel Xeon E-2236",
       "benchmark_score": 14307
     },
@@ -1905,6 +2341,10 @@
     {
       "cpu_name": "Intel Xeon E5-2696 v2",
       "benchmark_score": 14206
+    },
+    {
+      "cpu_name": "Intel Core i3-14100F",
+      "benchmark_score": 14150
     },
     {
       "cpu_name": "Intel Xeon E5-1680 v4",
@@ -2063,6 +2503,10 @@
       "benchmark_score": 13189
     },
     {
+      "cpu_name": "Intel Core i3-13100",
+      "benchmark_score": 13180
+    },
+    {
       "cpu_name": "Intel Xeon Silver 4114",
       "benchmark_score": 13169
     },
@@ -2093,6 +2537,10 @@
     {
       "cpu_name": "Intel Core i7-8700",
       "benchmark_score": 13046
+    },
+    {
+      "cpu_name": "Intel Core i3-13100F",
+      "benchmark_score": 12980
     },
     {
       "cpu_name": "Intel Xeon E5-4627 v4",
@@ -2191,11 +2639,11 @@
       "benchmark_score": 12314
     },
     {
-      "cpu_name": "Intel Core i7-8700B",
+      "cpu_name": "Intel Core i7-9700E",
       "benchmark_score": 12239
     },
     {
-      "cpu_name": "Intel Core i7-9700E",
+      "cpu_name": "Intel Core i7-8700B",
       "benchmark_score": 12239
     },
     {
@@ -2375,11 +2823,11 @@
       "benchmark_score": 11137
     },
     {
-      "cpu_name": "Intel Core i5-1235U",
+      "cpu_name": "Intel Xeon E-2226G",
       "benchmark_score": 11119
     },
     {
-      "cpu_name": "Intel Xeon E-2226G",
+      "cpu_name": "Intel Core i5-1235U",
       "benchmark_score": 11119
     },
     {
@@ -2439,11 +2887,11 @@
       "benchmark_score": 10844
     },
     {
-      "cpu_name": "Intel Core i5-9600KF",
+      "cpu_name": "Intel Xeon E5-4650 v3",
       "benchmark_score": 10838
     },
     {
-      "cpu_name": "Intel Xeon E5-4650 v3",
+      "cpu_name": "Intel Core i5-9600KF",
       "benchmark_score": 10838
     },
     {
@@ -2907,6 +3355,10 @@
       "benchmark_score": 8902
     },
     {
+      "cpu_name": "AMD Ryzen 5 7520U",
+      "benchmark_score": 8900
+    },
+    {
       "cpu_name": "Intel Core i5-3170K",
       "benchmark_score": 8882
     },
@@ -3211,6 +3663,10 @@
       "benchmark_score": 7906
     },
     {
+      "cpu_name": "AMD FX-8350",
+      "benchmark_score": 7900
+    },
+    {
       "cpu_name": "Intel Xeon E3-1230 v5",
       "benchmark_score": 7880
     },
@@ -3391,11 +3847,11 @@
       "benchmark_score": 7449
     },
     {
-      "cpu_name": "Intel Xeon D-1531",
+      "cpu_name": "Intel Core i5-8400T",
       "benchmark_score": 7447
     },
     {
-      "cpu_name": "Intel Core i5-8400T",
+      "cpu_name": "Intel Xeon D-1531",
       "benchmark_score": 7447
     },
     {
@@ -3455,11 +3911,11 @@
       "benchmark_score": 7318
     },
     {
-      "cpu_name": "AMD Ryzen 3 3200GE",
+      "cpu_name": "AMD Ryzen 7 3700U",
       "benchmark_score": 7317
     },
     {
-      "cpu_name": "AMD Ryzen 7 3700U",
+      "cpu_name": "AMD Ryzen 3 3200GE",
       "benchmark_score": 7317
     },
     {
@@ -3467,11 +3923,11 @@
       "benchmark_score": 7310
     },
     {
-      "cpu_name": "Intel Core i3-9300",
+      "cpu_name": "AMD Opteron 6281",
       "benchmark_score": 7279
     },
     {
-      "cpu_name": "AMD Opteron 6281",
+      "cpu_name": "Intel Core i3-9300",
       "benchmark_score": 7279
     },
     {
@@ -3527,11 +3983,11 @@
       "benchmark_score": 7175
     },
     {
-      "cpu_name": "Intel Core i7-6770HQ",
+      "cpu_name": "AMD Ryzen 7 3700C",
       "benchmark_score": 7145
     },
     {
-      "cpu_name": "AMD Ryzen 7 3700C",
+      "cpu_name": "Intel Core i7-6770HQ",
       "benchmark_score": 7145
     },
     {
@@ -3679,11 +4135,11 @@
       "benchmark_score": 6927
     },
     {
-      "cpu_name": "AMD Ryzen 3 1300X",
+      "cpu_name": "AMD Opteron 6287 SE",
       "benchmark_score": 6925
     },
     {
-      "cpu_name": "AMD Opteron 6287 SE",
+      "cpu_name": "AMD Ryzen 3 1300X",
       "benchmark_score": 6925
     },
     {
@@ -3715,11 +4171,11 @@
       "benchmark_score": 6895
     },
     {
-      "cpu_name": "Intel Core i5-7600K",
+      "cpu_name": "Intel Xeon E5-2623 v3",
       "benchmark_score": 6869
     },
     {
-      "cpu_name": "Intel Xeon E5-2623 v3",
+      "cpu_name": "Intel Core i5-7600K",
       "benchmark_score": 6869
     },
     {
@@ -3951,11 +4407,11 @@
       "benchmark_score": 6387
     },
     {
-      "cpu_name": "AMD Opteron 6282 SE",
+      "cpu_name": "Qualcomm Technologies, Inc SM8350AC",
       "benchmark_score": 6385
     },
     {
-      "cpu_name": "Qualcomm Technologies, Inc SM8350AC",
+      "cpu_name": "AMD Opteron 6282 SE",
       "benchmark_score": 6385
     },
     {
@@ -3971,11 +4427,11 @@
       "benchmark_score": 6362
     },
     {
-      "cpu_name": "Intel Core i7-8565U",
+      "cpu_name": "Intel Core i7-8650U",
       "benchmark_score": 6358
     },
     {
-      "cpu_name": "Intel Core i7-8650U",
+      "cpu_name": "Intel Core i7-8565U",
       "benchmark_score": 6358
     },
     {
@@ -4119,11 +4575,11 @@
       "benchmark_score": 6125
     },
     {
-      "cpu_name": "Intel Core i5-6600",
+      "cpu_name": "Intel Xeon X5660",
       "benchmark_score": 6107
     },
     {
-      "cpu_name": "Intel Xeon X5660",
+      "cpu_name": "Intel Core i5-6600",
       "benchmark_score": 6107
     },
     {
@@ -4151,11 +4607,11 @@
       "benchmark_score": 6079
     },
     {
-      "cpu_name": "Intel Core i5-7600T",
+      "cpu_name": "Intel Xeon E5-2658",
       "benchmark_score": 6073
     },
     {
-      "cpu_name": "Intel Xeon E5-2658",
+      "cpu_name": "Intel Core i5-7600T",
       "benchmark_score": 6073
     },
     {
@@ -4265,7 +4721,9 @@
     {
       "cpu_name": "AMD Ryzen 3 PRO 2200GE",
       "benchmark_score": 5897
-    },
+    }
+  ],
+  "B": [
     {
       "cpu_name": "AMD Opteron 6378",
       "benchmark_score": 5889
@@ -4323,11 +4781,11 @@
       "benchmark_score": 5762
     },
     {
-      "cpu_name": "Intel Xeon X5650",
+      "cpu_name": "SM8350",
       "benchmark_score": 5761
     },
     {
-      "cpu_name": "SM8350",
+      "cpu_name": "Intel Xeon X5650",
       "benchmark_score": 5761
     },
     {
@@ -4335,11 +4793,11 @@
       "benchmark_score": 5755
     },
     {
-      "cpu_name": "Intel Xeon Bronze 3106",
+      "cpu_name": "Intel Core i7-3820",
       "benchmark_score": 5754
     },
     {
-      "cpu_name": "Intel Core i7-3820",
+      "cpu_name": "Intel Xeon Bronze 3106",
       "benchmark_score": 5754
     },
     {
@@ -4585,9 +5043,7 @@
     {
       "cpu_name": "Intel Pentium Gold 7505",
       "benchmark_score": 5360
-    }
-  ],
-  "B": [
+    },
     {
       "cpu_name": "Intel Xeon E5-2609 v4",
       "benchmark_score": 5351
@@ -4705,11 +5161,11 @@
       "benchmark_score": 5213
     },
     {
-      "cpu_name": "Intel Core i5-4570",
+      "cpu_name": "Microsoft SQ2",
       "benchmark_score": 5199
     },
     {
-      "cpu_name": "Microsoft SQ2",
+      "cpu_name": "Intel Core i5-4570",
       "benchmark_score": 5199
     },
     {
@@ -4785,11 +5241,11 @@
       "benchmark_score": 5100
     },
     {
-      "cpu_name": "Intel Core i7-4702MQ",
+      "cpu_name": "Intel Core i5-4590S",
       "benchmark_score": 5095
     },
     {
-      "cpu_name": "Intel Core i5-4590S",
+      "cpu_name": "Intel Core i7-4702MQ",
       "benchmark_score": 5095
     },
     {
@@ -4934,6 +5390,10 @@
     },
     {
       "cpu_name": "Intel Xeon E5-1603 v4",
+      "benchmark_score": 4812
+    },
+    {
+      "cpu_name": "AMD FX-6300",
       "benchmark_score": 4812
     },
     {
@@ -5109,11 +5569,11 @@
       "benchmark_score": 4575
     },
     {
-      "cpu_name": "AMD Athlon 240GE",
+      "cpu_name": "Intel Xeon X5667",
       "benchmark_score": 4551
     },
     {
-      "cpu_name": "Intel Xeon X5667",
+      "cpu_name": "AMD Athlon 240GE",
       "benchmark_score": 4551
     },
     {
@@ -5121,11 +5581,11 @@
       "benchmark_score": 4551
     },
     {
-      "cpu_name": "AMD Athlon Silver 3050GE",
+      "cpu_name": "Microsoft ARM SQ1",
       "benchmark_score": 4545
     },
     {
-      "cpu_name": "Microsoft ARM SQ1",
+      "cpu_name": "AMD Athlon Silver 3050GE",
       "benchmark_score": 4545
     },
     {
@@ -5177,11 +5637,11 @@
       "benchmark_score": 4463
     },
     {
-      "cpu_name": "AMD FX-6330 Six-Core",
+      "cpu_name": "Intel Xeon X5647",
       "benchmark_score": 4455
     },
     {
-      "cpu_name": "Intel Xeon X5647",
+      "cpu_name": "AMD FX-6330 Six-Core",
       "benchmark_score": 4455
     },
     {
@@ -5197,11 +5657,11 @@
       "benchmark_score": 4442
     },
     {
-      "cpu_name": "Intel Xeon E5-2609 v3",
+      "cpu_name": "Intel Core i7-2960XM",
       "benchmark_score": 4423
     },
     {
-      "cpu_name": "Intel Core i7-2960XM",
+      "cpu_name": "Intel Xeon E5-2609 v3",
       "benchmark_score": 4423
     },
     {
@@ -5229,11 +5689,11 @@
       "benchmark_score": 4386
     },
     {
-      "cpu_name": "AMD Opteron 4386",
+      "cpu_name": "Intel Pentium Gold G6505",
       "benchmark_score": 4378
     },
     {
-      "cpu_name": "Intel Pentium Gold G6505",
+      "cpu_name": "AMD Opteron 4386",
       "benchmark_score": 4378
     },
     {
@@ -5257,11 +5717,11 @@
       "benchmark_score": 4353
     },
     {
-      "cpu_name": "Intel Core i7-2760QM",
+      "cpu_name": "Intel Core i5-3470S",
       "benchmark_score": 4353
     },
     {
-      "cpu_name": "Intel Core i5-3470S",
+      "cpu_name": "Intel Core i7-2760QM",
       "benchmark_score": 4353
     },
     {
@@ -5289,11 +5749,11 @@
       "benchmark_score": 4301
     },
     {
-      "cpu_name": "Intel Pentium Gold G6405",
+      "cpu_name": "MT6877V/ZA",
       "benchmark_score": 4285
     },
     {
-      "cpu_name": "MT6877V/ZA",
+      "cpu_name": "Intel Pentium Gold G6405",
       "benchmark_score": 4285
     },
     {
@@ -5381,11 +5841,11 @@
       "benchmark_score": 4170
     },
     {
-      "cpu_name": "Intel Core i5-4430S",
+      "cpu_name": "Intel Core i5-3570T",
       "benchmark_score": 4168
     },
     {
-      "cpu_name": "Intel Core i5-3570T",
+      "cpu_name": "Intel Core i5-4430S",
       "benchmark_score": 4168
     },
     {
@@ -5419,6 +5879,10 @@
     {
       "cpu_name": "Intel Core i5-7287U",
       "benchmark_score": 4149
+    },
+    {
+      "cpu_name": "AMD A10-7850K",
+      "benchmark_score": 4148
     },
     {
       "cpu_name": "Intel Pentium Gold G6500",
@@ -5457,11 +5921,11 @@
       "benchmark_score": 4105
     },
     {
-      "cpu_name": "Intel Pentium Gold G5620",
+      "cpu_name": "Intel Core i5-3340S",
       "benchmark_score": 4102
     },
     {
-      "cpu_name": "Intel Core i5-3340S",
+      "cpu_name": "Intel Pentium Gold G5620",
       "benchmark_score": 4102
     },
     {
@@ -5525,11 +5989,11 @@
       "benchmark_score": 4007
     },
     {
-      "cpu_name": "Intel Core i3-10110U",
+      "cpu_name": "Intel Pentium Gold G6500T",
       "benchmark_score": 4005
     },
     {
-      "cpu_name": "Intel Pentium Gold G6500T",
+      "cpu_name": "Intel Core i3-10110U",
       "benchmark_score": 4005
     },
     {
@@ -5573,11 +6037,11 @@
       "benchmark_score": 3928
     },
     {
-      "cpu_name": "Intel Core i5-7267U",
+      "cpu_name": "Intel Core i5-6287U",
       "benchmark_score": 3925
     },
     {
-      "cpu_name": "Intel Core i5-6287U",
+      "cpu_name": "Intel Core i5-7267U",
       "benchmark_score": 3925
     },
     {
@@ -5585,11 +6049,11 @@
       "benchmark_score": 3911
     },
     {
-      "cpu_name": "AMD Opteron 4332 HE",
+      "cpu_name": "ARM Cortex-A72 8 Core 0 MHz",
       "benchmark_score": 3906
     },
     {
-      "cpu_name": "ARM Cortex-A72 8 Core 0 MHz",
+      "cpu_name": "AMD Opteron 4332 HE",
       "benchmark_score": 3906
     },
     {
@@ -5605,11 +6069,11 @@
       "benchmark_score": 3885
     },
     {
-      "cpu_name": "AMD PRO A12-9800",
+      "cpu_name": "AMD A8-7500",
       "benchmark_score": 3878
     },
     {
-      "cpu_name": "AMD A8-7500",
+      "cpu_name": "AMD PRO A12-9800",
       "benchmark_score": 3878
     },
     {
@@ -5725,11 +6189,11 @@
       "benchmark_score": 3752
     },
     {
-      "cpu_name": "Intel Xeon E5-2603 v3",
+      "cpu_name": "MediaTek MT6873",
       "benchmark_score": 3752
     },
     {
-      "cpu_name": "MediaTek MT6873",
+      "cpu_name": "Intel Xeon E5-2603 v3",
       "benchmark_score": 3752
     },
     {
@@ -5741,11 +6205,11 @@
       "benchmark_score": 3746
     },
     {
-      "cpu_name": "Intel Xeon E5-1607",
+      "cpu_name": "Qualcomm Technologies, Inc SM8150_Plus",
       "benchmark_score": 3730
     },
     {
-      "cpu_name": "Qualcomm Technologies, Inc SM8150_Plus",
+      "cpu_name": "Intel Xeon E5-1607",
       "benchmark_score": 3730
     },
     {
@@ -5867,6 +6331,10 @@
     {
       "cpu_name": "Intel Core i7-6650U",
       "benchmark_score": 3585
+    },
+    {
+      "cpu_name": "AMD FX-4300",
+      "benchmark_score": 3580
     },
     {
       "cpu_name": "MT6853V/ZA",
@@ -5997,7 +6465,7 @@
       "benchmark_score": 3448
     },
     {
-      "cpu_name": "AMD A12-9800E",
+      "cpu_name": "Intel Xeon X5698",
       "benchmark_score": 3447
     },
     {
@@ -6005,7 +6473,7 @@
       "benchmark_score": 3447
     },
     {
-      "cpu_name": "Intel Xeon X5698",
+      "cpu_name": "AMD A12-9800E",
       "benchmark_score": 3447
     },
     {
@@ -6201,11 +6669,11 @@
       "benchmark_score": 3280
     },
     {
-      "cpu_name": "Intel Core i7-6500U",
+      "cpu_name": "Intel Core i3-10110Y",
       "benchmark_score": 3278
     },
     {
-      "cpu_name": "Intel Core i3-10110Y",
+      "cpu_name": "Intel Core i7-6500U",
       "benchmark_score": 3278
     },
     {
@@ -6545,11 +7013,11 @@
       "benchmark_score": 3064
     },
     {
-      "cpu_name": "AMD Opteron 2435",
+      "cpu_name": "Intel Core i5-24050S",
       "benchmark_score": 3061
     },
     {
-      "cpu_name": "Intel Core i5-24050S",
+      "cpu_name": "AMD Opteron 2435",
       "benchmark_score": 3061
     },
     {
@@ -6641,11 +7109,11 @@
       "benchmark_score": 2986
     },
     {
-      "cpu_name": "Intel Core i3-7130U",
+      "cpu_name": "Qualcomm Technologies, Inc SM7150",
       "benchmark_score": 2983
     },
     {
-      "cpu_name": "Qualcomm Technologies, Inc SM7150",
+      "cpu_name": "Intel Core i3-7130U",
       "benchmark_score": 2983
     },
     {
@@ -6653,11 +7121,11 @@
       "benchmark_score": 2982
     },
     {
-      "cpu_name": "Intel Core i5-2405S",
+      "cpu_name": "Qualcomm Technologies, Inc SDMMAGPIEP",
       "benchmark_score": 2980
     },
     {
-      "cpu_name": "Qualcomm Technologies, Inc SDMMAGPIEP",
+      "cpu_name": "Intel Core i5-2405S",
       "benchmark_score": 2980
     },
     {
@@ -6685,11 +7153,11 @@
       "benchmark_score": 2950
     },
     {
-      "cpu_name": "AMD Phenom II X6 1035T",
+      "cpu_name": "AMD A10-9700E",
       "benchmark_score": 2947
     },
     {
-      "cpu_name": "AMD A10-9700E",
+      "cpu_name": "AMD Phenom II X6 1035T",
       "benchmark_score": 2947
     },
     {
@@ -6713,11 +7181,11 @@
       "benchmark_score": 2937
     },
     {
-      "cpu_name": "AMD Opteron 2431",
+      "cpu_name": "AMD A10-5800K APU",
       "benchmark_score": 2936
     },
     {
-      "cpu_name": "AMD A10-5800K APU",
+      "cpu_name": "AMD Opteron 2431",
       "benchmark_score": 2936
     },
     {
@@ -6737,11 +7205,11 @@
       "benchmark_score": 2920
     },
     {
-      "cpu_name": "Intel Core i5-4210H",
+      "cpu_name": "AMD Athlon Silver 3050e",
       "benchmark_score": 2918
     },
     {
-      "cpu_name": "AMD Athlon Silver 3050e",
+      "cpu_name": "Intel Core i5-4210H",
       "benchmark_score": 2918
     },
     {
@@ -6761,11 +7229,11 @@
       "benchmark_score": 2909
     },
     {
-      "cpu_name": "Intel Core i7-5550U",
+      "cpu_name": "HiSilicon Kirin 970",
       "benchmark_score": 2908
     },
     {
-      "cpu_name": "HiSilicon Kirin 970",
+      "cpu_name": "Intel Core i7-5550U",
       "benchmark_score": 2908
     },
     {
@@ -6789,15 +7257,15 @@
       "benchmark_score": 2898
     },
     {
-      "cpu_name": "AMD FX-670K Quad-Core",
-      "benchmark_score": 2897
-    },
-    {
       "cpu_name": "AMD A10-5800B APU",
       "benchmark_score": 2897
     },
     {
       "cpu_name": "AMD PRO A10-8750B",
+      "benchmark_score": 2897
+    },
+    {
+      "cpu_name": "AMD FX-670K Quad-Core",
       "benchmark_score": 2897
     },
     {
@@ -6865,11 +7333,11 @@
       "benchmark_score": 2826
     },
     {
-      "cpu_name": "Intel Core i5-8210Y",
+      "cpu_name": "AMD Opteron 3350 HE",
       "benchmark_score": 2825
     },
     {
-      "cpu_name": "AMD Opteron 3350 HE",
+      "cpu_name": "Intel Core i5-8210Y",
       "benchmark_score": 2825
     },
     {
@@ -6917,11 +7385,11 @@
       "benchmark_score": 2793
     },
     {
-      "cpu_name": "Intel Core i3-6157U",
+      "cpu_name": "Intel Celeron G5900",
       "benchmark_score": 2790
     },
     {
-      "cpu_name": "Intel Celeron G5900",
+      "cpu_name": "Intel Core i3-6157U",
       "benchmark_score": 2790
     },
     {
@@ -7145,11 +7613,11 @@
       "benchmark_score": 2622
     },
     {
-      "cpu_name": "Intel Core i5-5350U",
+      "cpu_name": "Intel Xeon E5530",
       "benchmark_score": 2614
     },
     {
-      "cpu_name": "Intel Xeon E5530",
+      "cpu_name": "Intel Core i5-5350U",
       "benchmark_score": 2614
     },
     {
@@ -7173,11 +7641,11 @@
       "benchmark_score": 2602
     },
     {
-      "cpu_name": "Intel Pentium G4400",
+      "cpu_name": "Intel Core i5-760",
       "benchmark_score": 2599
     },
     {
-      "cpu_name": "Intel Core i5-760",
+      "cpu_name": "Intel Pentium G4400",
       "benchmark_score": 2599
     },
     {
@@ -7217,11 +7685,11 @@
       "benchmark_score": 2578
     },
     {
-      "cpu_name": "AMD A8-5500 APU",
+      "cpu_name": "Hisilicon Kirin970",
       "benchmark_score": 2577
     },
     {
-      "cpu_name": "Hisilicon Kirin970",
+      "cpu_name": "AMD A8-5500 APU",
       "benchmark_score": 2577
     },
     {
@@ -7289,11 +7757,11 @@
       "benchmark_score": 2521
     },
     {
-      "cpu_name": "Intel Core i5-4258U",
+      "cpu_name": "Intel Pentium G4500T",
       "benchmark_score": 2518
     },
     {
-      "cpu_name": "Intel Pentium G4500T",
+      "cpu_name": "Intel Core i5-4258U",
       "benchmark_score": 2518
     },
     {
@@ -7401,11 +7869,11 @@
       "benchmark_score": 2451
     },
     {
-      "cpu_name": "Intel Core i5-3210M",
+      "cpu_name": "AMD Phenom II X4 B60",
       "benchmark_score": 2449
     },
     {
-      "cpu_name": "AMD Phenom II X4 B60",
+      "cpu_name": "Intel Core i5-3210M",
       "benchmark_score": 2449
     },
     {
@@ -7417,11 +7885,11 @@
       "benchmark_score": 2447
     },
     {
-      "cpu_name": "Intel Core i7-4610Y",
+      "cpu_name": "Intel Xeon X3370",
       "benchmark_score": 2446
     },
     {
-      "cpu_name": "Intel Xeon X3370",
+      "cpu_name": "Intel Core i7-4610Y",
       "benchmark_score": 2446
     },
     {
@@ -7465,11 +7933,11 @@
       "benchmark_score": 2421
     },
     {
-      "cpu_name": "Intel Core i7-3667U",
+      "cpu_name": "MediaTek MT6771V/CT",
       "benchmark_score": 2418
     },
     {
-      "cpu_name": "MediaTek MT6771V/CT",
+      "cpu_name": "Intel Core i7-3667U",
       "benchmark_score": 2418
     },
     {
@@ -7573,11 +8041,11 @@
       "benchmark_score": 2369
     },
     {
-      "cpu_name": "Intel Pentium J4205",
+      "cpu_name": "Intel Celeron N4505",
       "benchmark_score": 2367
     },
     {
-      "cpu_name": "Intel Celeron N4505",
+      "cpu_name": "Intel Pentium J4205",
       "benchmark_score": 2367
     },
     {
@@ -7589,15 +8057,15 @@
       "benchmark_score": 2364
     },
     {
-      "cpu_name": "Intel Pentium 6405U",
-      "benchmark_score": 2363
-    },
-    {
       "cpu_name": "Intel Xeon E5-2403",
       "benchmark_score": 2363
     },
     {
       "cpu_name": "MT6769V/CT",
+      "benchmark_score": 2363
+    },
+    {
+      "cpu_name": "Intel Pentium 6405U",
       "benchmark_score": 2363
     },
     {
@@ -7649,11 +8117,11 @@
       "benchmark_score": 2336
     },
     {
-      "cpu_name": "Intel Core i5-4260U",
+      "cpu_name": "Intel Xeon X5365",
       "benchmark_score": 2331
     },
     {
-      "cpu_name": "Intel Xeon X5365",
+      "cpu_name": "Intel Core i5-4260U",
       "benchmark_score": 2331
     },
     {
@@ -7669,11 +8137,11 @@
       "benchmark_score": 2325
     },
     {
-      "cpu_name": "Hisilicon Kirin710",
+      "cpu_name": "Qualcomm Technologies, Inc SDA660",
       "benchmark_score": 2323
     },
     {
-      "cpu_name": "Qualcomm Technologies, Inc SDA660",
+      "cpu_name": "Hisilicon Kirin710",
       "benchmark_score": 2323
     },
     {
@@ -7693,11 +8161,11 @@
       "benchmark_score": 2311
     },
     {
-      "cpu_name": "Intel Celeron G3920",
+      "cpu_name": "Intel Celeron G5905T",
       "benchmark_score": 2310
     },
     {
-      "cpu_name": "Intel Celeron G5905T",
+      "cpu_name": "Intel Celeron G3920",
       "benchmark_score": 2310
     },
     {
@@ -7913,15 +8381,15 @@
       "benchmark_score": 2222
     },
     {
+      "cpu_name": "Intel Xeon X5472",
+      "benchmark_score": 2218
+    },
+    {
       "cpu_name": "Intel Celeron G3930TE",
       "benchmark_score": 2218
     },
     {
       "cpu_name": "AMD A10-9600P",
-      "benchmark_score": 2218
-    },
-    {
-      "cpu_name": "Intel Xeon X5472",
       "benchmark_score": 2218
     },
     {
@@ -7957,11 +8425,11 @@
       "benchmark_score": 2204
     },
     {
-      "cpu_name": "Intel Core i3-3220",
+      "cpu_name": "Unisoc T700",
       "benchmark_score": 2203
     },
     {
-      "cpu_name": "Unisoc T700",
+      "cpu_name": "Intel Core i3-3220",
       "benchmark_score": 2203
     },
     {
@@ -7985,11 +8453,11 @@
       "benchmark_score": 2193
     },
     {
-      "cpu_name": "Intel Core2 Quad Q9500",
+      "cpu_name": "MediaTek MT6769V/WB",
       "benchmark_score": 2192
     },
     {
-      "cpu_name": "MediaTek MT6769V/WB",
+      "cpu_name": "Intel Core2 Quad Q9500",
       "benchmark_score": 2192
     },
     {
@@ -8125,11 +8593,11 @@
       "benchmark_score": 2125
     },
     {
-      "cpu_name": "AMD Athlon X4 640",
+      "cpu_name": "Hardkernel ODROID-N2Plus",
       "benchmark_score": 2115
     },
     {
-      "cpu_name": "Hardkernel ODROID-N2Plus",
+      "cpu_name": "AMD Athlon X4 640",
       "benchmark_score": 2115
     },
     {
@@ -8137,19 +8605,19 @@
       "benchmark_score": 2112
     },
     {
-      "cpu_name": "Intel Celeron G3930T",
-      "benchmark_score": 2109
-    },
-    {
       "cpu_name": "Intel Core2 Quad Q9450",
       "benchmark_score": 2109
     },
     {
-      "cpu_name": "AMD Phenom II X4 B25",
-      "benchmark_score": 2108
+      "cpu_name": "Intel Celeron G3930T",
+      "benchmark_score": 2109
     },
     {
       "cpu_name": "AMD Athlon II X4 635",
+      "benchmark_score": 2108
+    },
+    {
+      "cpu_name": "AMD Phenom II X4 B25",
       "benchmark_score": 2108
     },
     {
@@ -8193,11 +8661,11 @@
       "benchmark_score": 2094
     },
     {
-      "cpu_name": "AMD Athlon II X4 630",
+      "cpu_name": "Intel Core i3-2125",
       "benchmark_score": 2093
     },
     {
-      "cpu_name": "Intel Core i3-2125",
+      "cpu_name": "AMD Athlon II X4 630",
       "benchmark_score": 2093
     },
     {
@@ -8225,11 +8693,11 @@
       "benchmark_score": 2085
     },
     {
-      "cpu_name": "Intel Pentium 4405U",
+      "cpu_name": "AMD Athlon II X4 631 Quad-Core",
       "benchmark_score": 2085
     },
     {
-      "cpu_name": "AMD Athlon II X4 631 Quad-Core",
+      "cpu_name": "Intel Pentium 4405U",
       "benchmark_score": 2085
     },
     {
@@ -8257,11 +8725,11 @@
       "benchmark_score": 2068
     },
     {
-      "cpu_name": "Intel Core i5-3337U",
+      "cpu_name": "Intel Xeon E5462",
       "benchmark_score": 2067
     },
     {
-      "cpu_name": "Intel Xeon E5462",
+      "cpu_name": "Intel Core i5-3337U",
       "benchmark_score": 2067
     },
     {
@@ -8297,11 +8765,11 @@
       "benchmark_score": 2052
     },
     {
-      "cpu_name": "Intel Xeon L5420",
+      "cpu_name": "Apple A9",
       "benchmark_score": 2051
     },
     {
-      "cpu_name": "Apple A9",
+      "cpu_name": "Intel Xeon L5420",
       "benchmark_score": 2051
     },
     {
@@ -8385,11 +8853,11 @@
       "benchmark_score": 2007
     },
     {
-      "cpu_name": "Intel Core i7-2655LE",
+      "cpu_name": "Intel Core i7-620M",
       "benchmark_score": 1999
     },
     {
-      "cpu_name": "Intel Core i7-620M",
+      "cpu_name": "Intel Core i7-2655LE",
       "benchmark_score": 1999
     },
     {
@@ -8409,7 +8877,7 @@
       "benchmark_score": 1990
     },
     {
-      "cpu_name": "AMD Athlon X4 750 Quad Core",
+      "cpu_name": "Intel Xeon X3320",
       "benchmark_score": 1986
     },
     {
@@ -8417,7 +8885,7 @@
       "benchmark_score": 1986
     },
     {
-      "cpu_name": "Intel Xeon X3320",
+      "cpu_name": "AMD Athlon X4 750 Quad Core",
       "benchmark_score": 1986
     },
     {
@@ -8489,11 +8957,11 @@
       "benchmark_score": 1947
     },
     {
-      "cpu_name": "Intel Xeon E5506",
+      "cpu_name": "AMD Phenom 9850B Quad-Core",
       "benchmark_score": 1946
     },
     {
-      "cpu_name": "AMD Phenom 9850B Quad-Core",
+      "cpu_name": "Intel Xeon E5506",
       "benchmark_score": 1946
     },
     {
@@ -8529,16 +8997,12 @@
       "benchmark_score": 1934
     },
     {
-      "cpu_name": "AMD A6-7480",
-      "benchmark_score": 1931
-    },
-    {
       "cpu_name": "Intel Xeon E5420",
       "benchmark_score": 1931
     },
     {
-      "cpu_name": "Intel Pentium G3250",
-      "benchmark_score": 1928
+      "cpu_name": "AMD A6-7480",
+      "benchmark_score": 1931
     },
     {
       "cpu_name": "Intel Xeon E5507",
@@ -8550,6 +9014,10 @@
     },
     {
       "cpu_name": "Intel Core i7-840QM",
+      "benchmark_score": 1928
+    },
+    {
+      "cpu_name": "Intel Pentium G3250",
       "benchmark_score": 1928
     },
     {
@@ -8565,11 +9033,11 @@
       "benchmark_score": 1924
     },
     {
-      "cpu_name": "AMD Athlon 5370 APU",
+      "cpu_name": "Intel Xeon E5410",
       "benchmark_score": 1923
     },
     {
-      "cpu_name": "Intel Xeon E5410",
+      "cpu_name": "AMD Athlon 5370 APU",
       "benchmark_score": 1923
     },
     {
@@ -8637,11 +9105,11 @@
       "benchmark_score": 1904
     },
     {
-      "cpu_name": "AMD Opteron 2419 EE",
+      "cpu_name": "AMD A10-5750M APU",
       "benchmark_score": 1902
     },
     {
-      "cpu_name": "AMD A10-5750M APU",
+      "cpu_name": "AMD Opteron 2419 EE",
       "benchmark_score": 1902
     },
     {
@@ -8653,11 +9121,11 @@
       "benchmark_score": 1898
     },
     {
-      "cpu_name": "AMD Phenom II X4 905e",
+      "cpu_name": "Intel Pentium G2130",
       "benchmark_score": 1895
     },
     {
-      "cpu_name": "Intel Pentium G2130",
+      "cpu_name": "AMD Phenom II X4 905e",
       "benchmark_score": 1895
     },
     {
@@ -8693,19 +9161,19 @@
       "benchmark_score": 1876
     },
     {
-      "cpu_name": "AMD PRO A6-9500",
-      "benchmark_score": 1875
-    },
-    {
       "cpu_name": "Intel Core i3-4030U",
       "benchmark_score": 1875
     },
     {
-      "cpu_name": "AMD Athlon II X4 610e",
-      "benchmark_score": 1871
+      "cpu_name": "AMD PRO A6-9500",
+      "benchmark_score": 1875
     },
     {
       "cpu_name": "Intel Core i3-2105",
+      "benchmark_score": 1871
+    },
+    {
+      "cpu_name": "AMD Athlon II X4 610e",
       "benchmark_score": 1871
     },
     {
@@ -8713,11 +9181,11 @@
       "benchmark_score": 1870
     },
     {
-      "cpu_name": "AMD A6-9500",
+      "cpu_name": "AMD Opteron 2378",
       "benchmark_score": 1864
     },
     {
-      "cpu_name": "AMD Opteron 2378",
+      "cpu_name": "AMD A6-9500",
       "benchmark_score": 1864
     },
     {
@@ -8733,11 +9201,11 @@
       "benchmark_score": 1853
     },
     {
-      "cpu_name": "Intel Pentium 1403",
+      "cpu_name": "ARM Cortex-A53 6 Core 1896 MHz",
       "benchmark_score": 1851
     },
     {
-      "cpu_name": "ARM Cortex-A53 6 Core 1896 MHz",
+      "cpu_name": "Intel Pentium 1403",
       "benchmark_score": 1851
     },
     {
@@ -8797,11 +9265,11 @@
       "benchmark_score": 1835
     },
     {
-      "cpu_name": "AMD Athlon II X3 455",
+      "cpu_name": "Intel Core i5-560M",
       "benchmark_score": 1832
     },
     {
-      "cpu_name": "Intel Core i5-560M",
+      "cpu_name": "AMD Athlon II X3 455",
       "benchmark_score": 1832
     },
     {
@@ -8829,11 +9297,11 @@
       "benchmark_score": 1822
     },
     {
-      "cpu_name": "Intel Core i3-2100",
+      "cpu_name": "Intel Xeon X3220",
       "benchmark_score": 1819
     },
     {
-      "cpu_name": "Intel Xeon X3220",
+      "cpu_name": "Intel Core i3-2100",
       "benchmark_score": 1819
     },
     {
@@ -8953,11 +9421,11 @@
       "benchmark_score": 1773
     },
     {
-      "cpu_name": "Intel Core i7-820QM",
+      "cpu_name": "AMD Phenom II N830 3+1",
       "benchmark_score": 1768
     },
     {
-      "cpu_name": "AMD Phenom II N830 3+1",
+      "cpu_name": "Intel Core i7-820QM",
       "benchmark_score": 1768
     },
     {
@@ -8975,7 +9443,9 @@
     {
       "cpu_name": "Intel Xeon L5408",
       "benchmark_score": 1761
-    },
+    }
+  ],
+  "C": [
     {
       "cpu_name": "AMD A10-4657M APU",
       "benchmark_score": 1759
@@ -8989,11 +9459,11 @@
       "benchmark_score": 1756
     },
     {
-      "cpu_name": "Intel Pentium G3240T",
+      "cpu_name": "Intel Pentium G3260T",
       "benchmark_score": 1755
     },
     {
-      "cpu_name": "Intel Pentium G3260T",
+      "cpu_name": "Intel Pentium G3240T",
       "benchmark_score": 1755
     },
     {
@@ -9001,11 +9471,11 @@
       "benchmark_score": 1752
     },
     {
-      "cpu_name": "MediaTek MT8768WT",
+      "cpu_name": "MT6765",
       "benchmark_score": 1748
     },
     {
-      "cpu_name": "MT6765",
+      "cpu_name": "MediaTek MT8768WT",
       "benchmark_score": 1748
     },
     {
@@ -9029,19 +9499,19 @@
       "benchmark_score": 1737
     },
     {
-      "cpu_name": "AMD Phenom 9600B Quad-Core",
-      "benchmark_score": 1736
-    },
-    {
       "cpu_name": "AMD A6-7310 APU",
       "benchmark_score": 1736
     },
     {
-      "cpu_name": "AMD GX-424CC SOC",
-      "benchmark_score": 1735
+      "cpu_name": "AMD Phenom 9600B Quad-Core",
+      "benchmark_score": 1736
     },
     {
       "cpu_name": "AArch64 rev 4 (aarch64)",
+      "benchmark_score": 1735
+    },
+    {
+      "cpu_name": "AMD GX-424CC SOC",
       "benchmark_score": 1735
     },
     {
@@ -9073,11 +9543,11 @@
       "benchmark_score": 1722
     },
     {
-      "cpu_name": "AMD Athlon II X3 440",
+      "cpu_name": "Intel Core i3-4158U",
       "benchmark_score": 1718
     },
     {
-      "cpu_name": "Intel Core i3-4158U",
+      "cpu_name": "AMD Athlon II X3 440",
       "benchmark_score": 1718
     },
     {
@@ -9105,11 +9575,11 @@
       "benchmark_score": 1704
     },
     {
-      "cpu_name": "AMD Opteron 1356",
+      "cpu_name": "HiSilicon Kirin 659",
       "benchmark_score": 1703
     },
     {
-      "cpu_name": "HiSilicon Kirin 659",
+      "cpu_name": "AMD Opteron 1356",
       "benchmark_score": 1703
     },
     {
@@ -9117,11 +9587,11 @@
       "benchmark_score": 1702
     },
     {
-      "cpu_name": "AMD Phenom 9650 Quad-Core",
+      "cpu_name": "AMD Phenom FX-5200 Quad-Core",
       "benchmark_score": 1699
     },
     {
-      "cpu_name": "AMD Phenom FX-5200 Quad-Core",
+      "cpu_name": "AMD Phenom 9650 Quad-Core",
       "benchmark_score": 1699
     },
     {
@@ -9149,11 +9619,11 @@
       "benchmark_score": 1691
     },
     {
-      "cpu_name": "Intel Celeron J4025",
+      "cpu_name": "MT6765V/WB",
       "benchmark_score": 1688
     },
     {
-      "cpu_name": "MT6765V/WB",
+      "cpu_name": "Intel Celeron J4025",
       "benchmark_score": 1688
     },
     {
@@ -9171,9 +9641,7 @@
     {
       "cpu_name": "Intel Core i5-520M",
       "benchmark_score": 1683
-    }
-  ],
-  "C": [
+    },
     {
       "cpu_name": "AMD Phenom 9850 Quad-Core",
       "benchmark_score": 1680
@@ -9195,11 +9663,11 @@
       "benchmark_score": 1675
     },
     {
-      "cpu_name": "AMD Athlon II X3 435",
+      "cpu_name": "Intel Celeron G1820",
       "benchmark_score": 1670
     },
     {
-      "cpu_name": "Intel Celeron G1820",
+      "cpu_name": "AMD Athlon II X3 435",
       "benchmark_score": 1670
     },
     {
@@ -9211,12 +9679,16 @@
       "benchmark_score": 1666
     },
     {
+      "cpu_name": "Samsung Exynos 7880",
+      "benchmark_score": 1664
+    },
+    {
       "cpu_name": "Intel Xeon E5405",
       "benchmark_score": 1664
     },
     {
-      "cpu_name": "Samsung Exynos 7880",
-      "benchmark_score": 1664
+      "cpu_name": "Samsung Exynos 7885",
+      "benchmark_score": 1663
     },
     {
       "cpu_name": "AMD A4-7210 APU",
@@ -9224,10 +9696,6 @@
     },
     {
       "cpu_name": "MediaTek MT6765V/CB",
-      "benchmark_score": 1663
-    },
-    {
-      "cpu_name": "Samsung Exynos 7885",
       "benchmark_score": 1663
     },
     {
@@ -9247,19 +9715,19 @@
       "benchmark_score": 1657
     },
     {
-      "cpu_name": "Intel Core i3-4030Y",
-      "benchmark_score": 1654
-    },
-    {
       "cpu_name": "Qualcomm Technologies, Inc MSM8953",
       "benchmark_score": 1654
     },
     {
-      "cpu_name": "AMD A6-5200 APU",
-      "benchmark_score": 1653
+      "cpu_name": "Intel Core i3-4030Y",
+      "benchmark_score": 1654
     },
     {
       "cpu_name": "HiSilicon Kirin 650",
+      "benchmark_score": 1653
+    },
+    {
+      "cpu_name": "AMD A6-5200 APU",
       "benchmark_score": 1653
     },
     {
@@ -9267,11 +9735,11 @@
       "benchmark_score": 1652
     },
     {
-      "cpu_name": "AMD Phenom X4 Quad-Core GP-9600",
+      "cpu_name": "AMD A6-3600 APU",
       "benchmark_score": 1649
     },
     {
-      "cpu_name": "AMD A6-3600 APU",
+      "cpu_name": "AMD Phenom X4 Quad-Core GP-9600",
       "benchmark_score": 1649
     },
     {
@@ -9279,11 +9747,11 @@
       "benchmark_score": 1648
     },
     {
-      "cpu_name": "Intel Core i3-4010U",
+      "cpu_name": "AMD Phenom II N970 Quad-Core",
       "benchmark_score": 1647
     },
     {
-      "cpu_name": "AMD Phenom II N970 Quad-Core",
+      "cpu_name": "Intel Core i3-4010U",
       "benchmark_score": 1647
     },
     {
@@ -9311,19 +9779,19 @@
       "benchmark_score": 1636
     },
     {
-      "cpu_name": "AMD Opteron 2373 EE",
-      "benchmark_score": 1635
-    },
-    {
       "cpu_name": "Nvidia Tegra T210",
       "benchmark_score": 1635
     },
     {
-      "cpu_name": "Intel Core i3-4005U",
-      "benchmark_score": 1634
+      "cpu_name": "AMD Opteron 2373 EE",
+      "benchmark_score": 1635
     },
     {
       "cpu_name": "Intel Core i3-2100T",
+      "benchmark_score": 1634
+    },
+    {
+      "cpu_name": "Intel Core i3-4005U",
       "benchmark_score": 1634
     },
     {
@@ -9347,19 +9815,19 @@
       "benchmark_score": 1620
     },
     {
-      "cpu_name": "AMD Phenom 9600 Quad-Core",
-      "benchmark_score": 1619
-    },
-    {
       "cpu_name": "Intel Core i5 E 520",
       "benchmark_score": 1619
     },
     {
-      "cpu_name": "AMD A6-6400B APU",
-      "benchmark_score": 1616
+      "cpu_name": "AMD Phenom 9600 Quad-Core",
+      "benchmark_score": 1619
     },
     {
       "cpu_name": "MediaTek MT6797",
+      "benchmark_score": 1616
+    },
+    {
+      "cpu_name": "AMD A6-6400B APU",
       "benchmark_score": 1616
     },
     {
@@ -9379,11 +9847,11 @@
       "benchmark_score": 1612
     },
     {
-      "cpu_name": "Intel Celeron N4000C",
+      "cpu_name": "AMD A8-5545M APU",
       "benchmark_score": 1611
     },
     {
-      "cpu_name": "AMD A8-5545M APU",
+      "cpu_name": "Intel Celeron N4000C",
       "benchmark_score": 1611
     },
     {
@@ -9395,11 +9863,11 @@
       "benchmark_score": 1607
     },
     {
-      "cpu_name": "MT6765V/WA",
+      "cpu_name": "Unisoc T310",
       "benchmark_score": 1606
     },
     {
-      "cpu_name": "Unisoc T310",
+      "cpu_name": "MT6765V/WA",
       "benchmark_score": 1606
     },
     {
@@ -9415,11 +9883,11 @@
       "benchmark_score": 1600
     },
     {
-      "cpu_name": "AMD Phenom FX-5000 Quad-Core",
+      "cpu_name": "Intel Xeon X3210",
       "benchmark_score": 1599
     },
     {
-      "cpu_name": "Intel Xeon X3210",
+      "cpu_name": "AMD Phenom FX-5000 Quad-Core",
       "benchmark_score": 1599
     },
     {
@@ -9451,27 +9919,27 @@
       "benchmark_score": 1581
     },
     {
-      "cpu_name": "AMD A8-3550MX APU",
-      "benchmark_score": 1579
-    },
-    {
       "cpu_name": "ARM phytium FT1500a 4 Core 2000 MHz",
       "benchmark_score": 1579
     },
     {
-      "cpu_name": "AMD Athlon II X3 425",
-      "benchmark_score": 1576
+      "cpu_name": "AMD A8-3550MX APU",
+      "benchmark_score": 1579
     },
     {
       "cpu_name": "Intel Celeron G1840T",
       "benchmark_score": 1576
     },
     {
-      "cpu_name": "Intel Celeron N4020",
-      "benchmark_score": 1570
+      "cpu_name": "AMD Athlon II X3 425",
+      "benchmark_score": 1576
     },
     {
       "cpu_name": "AMD A8-3530MX APU",
+      "benchmark_score": 1570
+    },
+    {
+      "cpu_name": "Intel Celeron N4020",
       "benchmark_score": 1570
     },
     {
@@ -9499,11 +9967,11 @@
       "benchmark_score": 1561
     },
     {
-      "cpu_name": "AMD Phenom II X3 B75",
+      "cpu_name": "Intel Celeron G1830",
       "benchmark_score": 1560
     },
     {
-      "cpu_name": "Intel Celeron G1830",
+      "cpu_name": "AMD Phenom II X3 B75",
       "benchmark_score": 1560
     },
     {
@@ -9555,11 +10023,11 @@
       "benchmark_score": 1541
     },
     {
-      "cpu_name": "AMD Phenom II X3 B73",
+      "cpu_name": "AMD A6-6420K APU",
       "benchmark_score": 1538
     },
     {
-      "cpu_name": "AMD A6-6420K APU",
+      "cpu_name": "AMD Phenom II X3 B73",
       "benchmark_score": 1538
     },
     {
@@ -9579,11 +10047,11 @@
       "benchmark_score": 1530
     },
     {
-      "cpu_name": "AMD E2-7110 APU",
+      "cpu_name": "Intel Xeon E5504",
       "benchmark_score": 1529
     },
     {
-      "cpu_name": "Intel Xeon E5504",
+      "cpu_name": "AMD E2-7110 APU",
       "benchmark_score": 1529
     },
     {
@@ -9663,11 +10131,11 @@
       "benchmark_score": 1498
     },
     {
-      "cpu_name": "Intel Pentium G870",
+      "cpu_name": "MT6763V/B",
       "benchmark_score": 1495
     },
     {
-      "cpu_name": "MT6763V/B",
+      "cpu_name": "Intel Pentium G870",
       "benchmark_score": 1495
     },
     {
@@ -9727,12 +10195,16 @@
       "benchmark_score": 1471
     },
     {
+      "cpu_name": "Intel Core i7-640LM",
+      "benchmark_score": 1469
+    },
+    {
       "cpu_name": "Intel Xeon E7320",
       "benchmark_score": 1469
     },
     {
-      "cpu_name": "Intel Core i7-640LM",
-      "benchmark_score": 1469
+      "cpu_name": "Intel Celeron G1620",
+      "benchmark_score": 1466
     },
     {
       "cpu_name": "AMD Phenom II X3 720",
@@ -9740,10 +10212,6 @@
     },
     {
       "cpu_name": "AMD A6-8500P",
-      "benchmark_score": 1466
-    },
-    {
-      "cpu_name": "Intel Celeron G1620",
       "benchmark_score": 1466
     },
     {
@@ -9783,11 +10251,11 @@
       "benchmark_score": 1453
     },
     {
-      "cpu_name": "Intel Xeon E5320",
+      "cpu_name": "Intel Xeon X5272",
       "benchmark_score": 1451
     },
     {
-      "cpu_name": "Intel Xeon X5272",
+      "cpu_name": "Intel Xeon E5320",
       "benchmark_score": 1451
     },
     {
@@ -9823,11 +10291,11 @@
       "benchmark_score": 1441
     },
     {
-      "cpu_name": "AMD Athlon X3 440",
+      "cpu_name": "MediaTek MT6762V/WR",
       "benchmark_score": 1438
     },
     {
-      "cpu_name": "MediaTek MT6762V/WR",
+      "cpu_name": "AMD Athlon X3 440",
       "benchmark_score": 1438
     },
     {
@@ -9887,11 +10355,11 @@
       "benchmark_score": 1415
     },
     {
-      "cpu_name": "AMD Phenom 9150e Quad-Core",
+      "cpu_name": "Intel Celeron 5205U",
       "benchmark_score": 1414
     },
     {
-      "cpu_name": "Intel Celeron 5205U",
+      "cpu_name": "AMD Phenom 9150e Quad-Core",
       "benchmark_score": 1414
     },
     {
@@ -9999,11 +10467,11 @@
       "benchmark_score": 1364
     },
     {
-      "cpu_name": "Intel Core i3-3217UE",
+      "cpu_name": "Intel Core2 Duo E8600",
       "benchmark_score": 1362
     },
     {
-      "cpu_name": "Intel Core2 Duo E8600",
+      "cpu_name": "Intel Core i3-3217UE",
       "benchmark_score": 1362
     },
     {
@@ -10011,12 +10479,16 @@
       "benchmark_score": 1360
     },
     {
+      "cpu_name": "MediaTek MT6762V/WA",
+      "benchmark_score": 1355
+    },
+    {
       "cpu_name": "AMD Athlon II X2 280",
       "benchmark_score": 1355
     },
     {
-      "cpu_name": "MediaTek MT6762V/WA",
-      "benchmark_score": 1355
+      "cpu_name": "Intel Core i3-2332M",
+      "benchmark_score": 1353
     },
     {
       "cpu_name": "Intel Pentium 2030M",
@@ -10027,19 +10499,15 @@
       "benchmark_score": 1353
     },
     {
-      "cpu_name": "Intel Core i3-2332M",
-      "benchmark_score": 1353
-    },
-    {
       "cpu_name": "Intel Core i3-4010Y",
       "benchmark_score": 1350
     },
     {
-      "cpu_name": "AMD A4-5300 APU",
+      "cpu_name": "Intel Atom x7-Z8750",
       "benchmark_score": 1349
     },
     {
-      "cpu_name": "Intel Atom x7-Z8750",
+      "cpu_name": "AMD A4-5300 APU",
       "benchmark_score": 1349
     },
     {
@@ -10063,11 +10531,11 @@
       "benchmark_score": 1341
     },
     {
-      "cpu_name": "Intel Pentium 3825U",
+      "cpu_name": "MediaTek MT6762V/CB",
       "benchmark_score": 1340
     },
     {
-      "cpu_name": "MediaTek MT6762V/CB",
+      "cpu_name": "Intel Pentium 3825U",
       "benchmark_score": 1340
     },
     {
@@ -10075,19 +10543,19 @@
       "benchmark_score": 1338
     },
     {
-      "cpu_name": "Intel Pentium G2020T",
-      "benchmark_score": 1337
-    },
-    {
       "cpu_name": "Intel Xeon L5240",
       "benchmark_score": 1337
     },
     {
-      "cpu_name": "AMD A6-9225",
-      "benchmark_score": 1336
+      "cpu_name": "Intel Pentium G2020T",
+      "benchmark_score": 1337
     },
     {
       "cpu_name": "Intel Core i3-2370M",
+      "benchmark_score": 1336
+    },
+    {
+      "cpu_name": "AMD A6-9225",
       "benchmark_score": 1336
     },
     {
@@ -10103,11 +10571,11 @@
       "benchmark_score": 1330
     },
     {
-      "cpu_name": "AMD A4-5050 APU",
+      "cpu_name": "AMD A4-6300B APU",
       "benchmark_score": 1328
     },
     {
-      "cpu_name": "AMD A4-6300B APU",
+      "cpu_name": "AMD A4-5050 APU",
       "benchmark_score": 1328
     },
     {
@@ -10123,11 +10591,11 @@
       "benchmark_score": 1323
     },
     {
-      "cpu_name": "AMD Athlon II X3 400e",
+      "cpu_name": "Samsung Exynos 7884",
       "benchmark_score": 1320
     },
     {
-      "cpu_name": "Samsung Exynos 7884",
+      "cpu_name": "AMD Athlon II X3 400e",
       "benchmark_score": 1320
     },
     {
@@ -10203,11 +10671,11 @@
       "benchmark_score": 1303
     },
     {
-      "cpu_name": "Qualcomm Technologies, Inc MSM8996",
+      "cpu_name": "Qualcomm Technologies, Inc SDM439",
       "benchmark_score": 1302
     },
     {
-      "cpu_name": "Qualcomm Technologies, Inc SDM439",
+      "cpu_name": "Qualcomm Technologies, Inc MSM8996",
       "benchmark_score": 1302
     },
     {
@@ -10239,7 +10707,7 @@
       "benchmark_score": 1281
     },
     {
-      "cpu_name": "AMD Phenom 9100e Quad-Core",
+      "cpu_name": "AMD A6-9230",
       "benchmark_score": 1279
     },
     {
@@ -10247,7 +10715,7 @@
       "benchmark_score": 1279
     },
     {
-      "cpu_name": "Intel Core i5-460M",
+      "cpu_name": "AMD Phenom 9100e Quad-Core",
       "benchmark_score": 1279
     },
     {
@@ -10255,7 +10723,7 @@
       "benchmark_score": 1279
     },
     {
-      "cpu_name": "AMD A6-9230",
+      "cpu_name": "Intel Core i5-460M",
       "benchmark_score": 1279
     },
     {
@@ -10263,11 +10731,11 @@
       "benchmark_score": 1279
     },
     {
-      "cpu_name": "AMD Sempron 240",
+      "cpu_name": "MT6755",
       "benchmark_score": 1278
     },
     {
-      "cpu_name": "MT6755",
+      "cpu_name": "AMD Sempron 240",
       "benchmark_score": 1278
     },
     {
@@ -10359,11 +10827,11 @@
       "benchmark_score": 1240
     },
     {
-      "cpu_name": "Intel Xeon X5260",
+      "cpu_name": "Intel Core2 Duo E8500",
       "benchmark_score": 1238
     },
     {
-      "cpu_name": "Intel Core2 Duo E8500",
+      "cpu_name": "Intel Xeon X5260",
       "benchmark_score": 1238
     },
     {
@@ -10383,11 +10851,11 @@
       "benchmark_score": 1235
     },
     {
-      "cpu_name": "AMD Athlon II X2 270",
+      "cpu_name": "Snapdragon 898",
       "benchmark_score": 1234
     },
     {
-      "cpu_name": "Snapdragon 898",
+      "cpu_name": "AMD Athlon II X2 270",
       "benchmark_score": 1234
     },
     {
@@ -10407,11 +10875,11 @@
       "benchmark_score": 1230
     },
     {
-      "cpu_name": "Intel Core i3-4012Y",
+      "cpu_name": "MT6755M",
       "benchmark_score": 1229
     },
     {
-      "cpu_name": "MT6755M",
+      "cpu_name": "Intel Core i3-4012Y",
       "benchmark_score": 1229
     },
     {
@@ -10463,11 +10931,11 @@
       "benchmark_score": 1215
     },
     {
-      "cpu_name": "AMD Phenom 8450 Triple-Core",
+      "cpu_name": "AMD Phenom II P860 Triple-Core",
       "benchmark_score": 1214
     },
     {
-      "cpu_name": "AMD Phenom II P860 Triple-Core",
+      "cpu_name": "AMD Phenom 8450 Triple-Core",
       "benchmark_score": 1214
     },
     {
@@ -10499,11 +10967,11 @@
       "benchmark_score": 1204
     },
     {
-      "cpu_name": "Intel Celeron G550",
+      "cpu_name": "Intel Atom x5-Z8550",
       "benchmark_score": 1200
     },
     {
-      "cpu_name": "Intel Atom x5-Z8550",
+      "cpu_name": "Intel Celeron G550",
       "benchmark_score": 1200
     },
     {
@@ -10515,15 +10983,15 @@
       "benchmark_score": 1198
     },
     {
-      "cpu_name": "Intel Celeron N3150",
-      "benchmark_score": 1197
-    },
-    {
       "cpu_name": "Intel Pentium N3530",
       "benchmark_score": 1197
     },
     {
       "cpu_name": "ROC-RK3568-PC HDMI (Android)",
+      "benchmark_score": 1197
+    },
+    {
+      "cpu_name": "Intel Celeron N3150",
       "benchmark_score": 1197
     },
     {
@@ -10547,11 +11015,11 @@
       "benchmark_score": 1189
     },
     {
-      "cpu_name": "AMD Phenom 8750B Triple-Core",
+      "cpu_name": "Intel Core i3-3217U",
       "benchmark_score": 1188
     },
     {
-      "cpu_name": "Intel Core i3-3217U",
+      "cpu_name": "AMD Phenom 8750B Triple-Core",
       "benchmark_score": 1188
     },
     {
@@ -10587,11 +11055,11 @@
       "benchmark_score": 1174
     },
     {
-      "cpu_name": "Intel Xeon Gold 6133",
+      "cpu_name": "MT6755V/CM",
       "benchmark_score": 1172
     },
     {
-      "cpu_name": "MT6755V/CM",
+      "cpu_name": "Intel Xeon Gold 6133",
       "benchmark_score": 1172
     },
     {
@@ -10607,15 +11075,15 @@
       "benchmark_score": 1169
     },
     {
-      "cpu_name": "Intel Pentium E6800",
-      "benchmark_score": 1166
-    },
-    {
       "cpu_name": "Intel Atom Z3795",
       "benchmark_score": 1166
     },
     {
-      "cpu_name": "Intel Pentium E5800",
+      "cpu_name": "Intel Pentium E6800",
+      "benchmark_score": 1166
+    },
+    {
+      "cpu_name": "AMD Phenom II X640 Dual-Core",
       "benchmark_score": 1165
     },
     {
@@ -10623,12 +11091,16 @@
       "benchmark_score": 1165
     },
     {
-      "cpu_name": "AMD Phenom II X640 Dual-Core",
+      "cpu_name": "Intel Pentium E5800",
       "benchmark_score": 1165
     },
     {
       "cpu_name": "Intel Pentium G645T",
       "benchmark_score": 1164
+    },
+    {
+      "cpu_name": "Intel Core2 Duo T9800",
+      "benchmark_score": 1163
     },
     {
       "cpu_name": "AMD Phenom II X2 511",
@@ -10639,23 +11111,19 @@
       "benchmark_score": 1163
     },
     {
-      "cpu_name": "Intel Core2 Duo T9800",
-      "benchmark_score": 1163
+      "cpu_name": "MT6757WH",
+      "benchmark_score": 1161
     },
     {
       "cpu_name": "Intel Core2 Duo E7600",
       "benchmark_score": 1161
     },
     {
-      "cpu_name": "MT6757WH",
-      "benchmark_score": 1161
-    },
-    {
-      "cpu_name": "AMD A6-5350M APU",
+      "cpu_name": "AMD Phenom II P920 Quad-Core",
       "benchmark_score": 1160
     },
     {
-      "cpu_name": "AMD Phenom II P920 Quad-Core",
+      "cpu_name": "AMD A6-5350M APU",
       "benchmark_score": 1160
     },
     {
@@ -10667,11 +11135,11 @@
       "benchmark_score": 1158
     },
     {
-      "cpu_name": "AMD Athlon II X2 250e",
+      "cpu_name": "AMD QC-4000",
       "benchmark_score": 1155
     },
     {
-      "cpu_name": "AMD QC-4000",
+      "cpu_name": "AMD Athlon II X2 250e",
       "benchmark_score": 1155
     },
     {
@@ -10727,15 +11195,15 @@
       "benchmark_score": 1140
     },
     {
+      "cpu_name": "AMD Phenom II N870 Triple-Core",
+      "benchmark_score": 1139
+    },
+    {
       "cpu_name": "Intel Pentium G640T",
       "benchmark_score": 1139
     },
     {
       "cpu_name": "Intel Core2 Extreme X9100",
-      "benchmark_score": 1139
-    },
-    {
-      "cpu_name": "AMD Phenom II N870 Triple-Core",
       "benchmark_score": 1139
     },
     {
@@ -10747,27 +11215,27 @@
       "benchmark_score": 1138
     },
     {
-      "cpu_name": "Intel Celeron J1900",
-      "benchmark_score": 1137
-    },
-    {
       "cpu_name": "AMD Phenom II N830 Triple-Core",
       "benchmark_score": 1137
     },
     {
-      "cpu_name": "Intel Core2 Extreme X9000",
-      "benchmark_score": 1135
+      "cpu_name": "Intel Celeron J1900",
+      "benchmark_score": 1137
     },
     {
       "cpu_name": "AMD A9-9420e",
       "benchmark_score": 1135
     },
     {
-      "cpu_name": "AMD Phenom 8450e Triple-Core",
-      "benchmark_score": 1134
+      "cpu_name": "Intel Core2 Extreme X9000",
+      "benchmark_score": 1135
     },
     {
       "cpu_name": "Intel Pentium N3520",
+      "benchmark_score": 1134
+    },
+    {
+      "cpu_name": "AMD Phenom 8450e Triple-Core",
       "benchmark_score": 1134
     },
     {
@@ -10775,7 +11243,7 @@
       "benchmark_score": 1129
     },
     {
-      "cpu_name": "AMD Phenom II X2 B53",
+      "cpu_name": "Intel Core i3-370M",
       "benchmark_score": 1126
     },
     {
@@ -10783,7 +11251,7 @@
       "benchmark_score": 1126
     },
     {
-      "cpu_name": "Intel Core i3-370M",
+      "cpu_name": "AMD Phenom II X2 B53",
       "benchmark_score": 1126
     },
     {
@@ -10819,11 +11287,11 @@
       "benchmark_score": 1117
     },
     {
-      "cpu_name": "AMD Phenom II P840 Triple-Core",
+      "cpu_name": "MediaTek MT6762G",
       "benchmark_score": 1116
     },
     {
-      "cpu_name": "MediaTek MT6762G",
+      "cpu_name": "AMD Phenom II P840 Triple-Core",
       "benchmark_score": 1116
     },
     {
@@ -10871,11 +11339,11 @@
       "benchmark_score": 1099
     },
     {
-      "cpu_name": "Intel Celeron G530",
+      "cpu_name": "Intel Xeon 3075",
       "benchmark_score": 1096
     },
     {
-      "cpu_name": "Intel Xeon 3075",
+      "cpu_name": "Intel Celeron G530",
       "benchmark_score": 1096
     },
     {
@@ -10891,19 +11359,19 @@
       "benchmark_score": 1093
     },
     {
-      "cpu_name": "Intel Celeron 2002E",
-      "benchmark_score": 1091
-    },
-    {
       "cpu_name": "Intel Pentium B970",
       "benchmark_score": 1091
     },
     {
-      "cpu_name": "Intel Core i7-640UM",
-      "benchmark_score": 1090
+      "cpu_name": "Intel Celeron 2002E",
+      "benchmark_score": 1091
     },
     {
       "cpu_name": "Intel Core2 Duo E7500",
+      "benchmark_score": 1090
+    },
+    {
+      "cpu_name": "Intel Core i7-640UM",
       "benchmark_score": 1090
     },
     {
@@ -10971,11 +11439,11 @@
       "benchmark_score": 1072
     },
     {
-      "cpu_name": "Intel Xeon 3085",
+      "cpu_name": "MT6755BM",
       "benchmark_score": 1070
     },
     {
-      "cpu_name": "MT6755BM",
+      "cpu_name": "Intel Xeon 3085",
       "benchmark_score": 1070
     },
     {
@@ -10995,19 +11463,19 @@
       "benchmark_score": 1066
     },
     {
-      "cpu_name": "AMD GX-412HC",
-      "benchmark_score": 1065
-    },
-    {
       "cpu_name": "Qualcomm MSM 8939 HUAWEI KIW-L24",
       "benchmark_score": 1065
     },
     {
-      "cpu_name": "Intel Pentium B980",
-      "benchmark_score": 1064
+      "cpu_name": "AMD GX-412HC",
+      "benchmark_score": 1065
     },
     {
       "cpu_name": "Intel Core2 Duo E8200",
+      "benchmark_score": 1064
+    },
+    {
+      "cpu_name": "Intel Pentium B980",
       "benchmark_score": 1064
     },
     {
@@ -11083,15 +11551,15 @@
       "benchmark_score": 1037
     },
     {
-      "cpu_name": "AMD Opteron 1220",
-      "benchmark_score": 1036
-    },
-    {
       "cpu_name": "AMD Athlon II X2 B22",
       "benchmark_score": 1036
     },
     {
       "cpu_name": "AMD Opteron 2218",
+      "benchmark_score": 1036
+    },
+    {
+      "cpu_name": "AMD Opteron 1220",
       "benchmark_score": 1036
     },
     {
@@ -11119,11 +11587,11 @@
       "benchmark_score": 1027
     },
     {
-      "cpu_name": "Intel Celeron 1000M",
+      "cpu_name": "AMD A6-4400M APU",
       "benchmark_score": 1026
     },
     {
-      "cpu_name": "AMD A6-4400M APU",
+      "cpu_name": "Intel Celeron 1000M",
       "benchmark_score": 1026
     },
     {
@@ -11131,19 +11599,19 @@
       "benchmark_score": 1025
     },
     {
-      "cpu_name": "AMD Athlon II X2 220",
-      "benchmark_score": 1024
-    },
-    {
       "cpu_name": "AMD Phenom II N660 Dual-Core",
       "benchmark_score": 1024
     },
     {
-      "cpu_name": "AMD Athlon II X2 245",
-      "benchmark_score": 1022
+      "cpu_name": "AMD Athlon II X2 220",
+      "benchmark_score": 1024
     },
     {
       "cpu_name": "ARM Cortex-A57 8 Core 1500 MHz",
+      "benchmark_score": 1022
+    },
+    {
+      "cpu_name": "AMD Athlon II X2 245",
       "benchmark_score": 1022
     },
     {
@@ -11155,12 +11623,16 @@
       "benchmark_score": 1017
     },
     {
+      "cpu_name": "Qualcomm Technologies, Inc MSM8937",
+      "benchmark_score": 1017
+    },
+    {
       "cpu_name": "Intel Pentium E5700",
       "benchmark_score": 1017
     },
     {
-      "cpu_name": "Qualcomm Technologies, Inc MSM8937",
-      "benchmark_score": 1017
+      "cpu_name": "AMD Turion II Ultra Dual-Core Mobile M640",
+      "benchmark_score": 1016
     },
     {
       "cpu_name": "Intel Core2 Duo T9500",
@@ -11168,10 +11640,6 @@
     },
     {
       "cpu_name": "Intel Pentium J2850",
-      "benchmark_score": 1016
-    },
-    {
-      "cpu_name": "AMD Turion II Ultra Dual-Core Mobile M640",
       "benchmark_score": 1016
     },
     {
@@ -11195,11 +11663,11 @@
       "benchmark_score": 1011
     },
     {
-      "cpu_name": "AMD A6-7000",
+      "cpu_name": "Intel Core2 Duo E6750",
       "benchmark_score": 1010
     },
     {
-      "cpu_name": "Intel Core2 Duo E6750",
+      "cpu_name": "AMD A6-7000",
       "benchmark_score": 1010
     },
     {
@@ -11227,11 +11695,11 @@
       "benchmark_score": 1004
     },
     {
-      "cpu_name": "Intel Pentium 3558U",
+      "cpu_name": "AMD A4 Micro-6400T APU",
       "benchmark_score": 1004
     },
     {
-      "cpu_name": "AMD A4 Micro-6400T APU",
+      "cpu_name": "Intel Pentium 3558U",
       "benchmark_score": 1004
     },
     {
@@ -11267,15 +11735,15 @@
       "benchmark_score": 993
     },
     {
-      "cpu_name": "Intel Celeron 2981U",
-      "benchmark_score": 991
-    },
-    {
       "cpu_name": "AMD E2-9010",
       "benchmark_score": 991
     },
     {
-      "cpu_name": "AMD Phenom II N620 Dual-Core",
+      "cpu_name": "Intel Celeron 2981U",
+      "benchmark_score": 991
+    },
+    {
+      "cpu_name": "Nvidia Tegra T132",
       "benchmark_score": 990
     },
     {
@@ -11283,7 +11751,7 @@
       "benchmark_score": 990
     },
     {
-      "cpu_name": "Nvidia Tegra T132",
+      "cpu_name": "AMD Phenom II N620 Dual-Core",
       "benchmark_score": 990
     },
     {
@@ -11295,11 +11763,11 @@
       "benchmark_score": 985
     },
     {
-      "cpu_name": "Intel Pentium B950",
+      "cpu_name": "ARM ARMv7 rev 3 (v7l) 4 Core 2065 MHz",
       "benchmark_score": 984
     },
     {
-      "cpu_name": "ARM ARMv7 rev 3 (v7l) 4 Core 2065 MHz",
+      "cpu_name": "Intel Pentium B950",
       "benchmark_score": 984
     },
     {
@@ -11307,12 +11775,16 @@
       "benchmark_score": 981
     },
     {
+      "cpu_name": "Intel Core2 Duo E7400",
+      "benchmark_score": 980
+    },
+    {
       "cpu_name": "AMD Athlon II X2 240e",
       "benchmark_score": 980
     },
     {
-      "cpu_name": "Intel Core2 Duo E7400",
-      "benchmark_score": 980
+      "cpu_name": "MT8768WD",
+      "benchmark_score": 979
     },
     {
       "cpu_name": "AMD Opteron 1218 HE",
@@ -11323,12 +11795,12 @@
       "benchmark_score": 979
     },
     {
-      "cpu_name": "MT8768WD",
-      "benchmark_score": 979
-    },
-    {
       "cpu_name": "MediaTek MT6750",
       "benchmark_score": 977
+    },
+    {
+      "cpu_name": "Intel Core2 Duo T7800",
+      "benchmark_score": 976
     },
     {
       "cpu_name": "AMD Phenom X3 8550",
@@ -11336,10 +11808,6 @@
     },
     {
       "cpu_name": "Intel Core i3-2340UE",
-      "benchmark_score": 976
-    },
-    {
-      "cpu_name": "Intel Core2 Duo T7800",
       "benchmark_score": 976
     },
     {
@@ -11375,11 +11843,11 @@
       "benchmark_score": 965
     },
     {
-      "cpu_name": "Intel Core i7-620UM",
+      "cpu_name": "Intel Core2 Duo E7300",
       "benchmark_score": 964
     },
     {
-      "cpu_name": "Intel Core2 Duo E7300",
+      "cpu_name": "Intel Core i7-620UM",
       "benchmark_score": 964
     },
     {
@@ -11407,15 +11875,15 @@
       "benchmark_score": 958
     },
     {
+      "cpu_name": "AMD A6-9220e",
+      "benchmark_score": 956
+    },
+    {
       "cpu_name": "AMD Opteron 285",
       "benchmark_score": 956
     },
     {
       "cpu_name": "Intel Core2 Duo P8700",
-      "benchmark_score": 956
-    },
-    {
-      "cpu_name": "AMD A6-9220e",
       "benchmark_score": 956
     },
     {
@@ -11447,11 +11915,11 @@
       "benchmark_score": 948
     },
     {
-      "cpu_name": "Intel Core2 Duo E7200",
+      "cpu_name": "ARM Cortex-A57 4 Core 1479 MHz",
       "benchmark_score": 947
     },
     {
-      "cpu_name": "ARM Cortex-A57 4 Core 1479 MHz",
+      "cpu_name": "Intel Core2 Duo E7200",
       "benchmark_score": 947
     },
     {
@@ -11471,15 +11939,15 @@
       "benchmark_score": 941
     },
     {
+      "cpu_name": "Octa Core",
+      "benchmark_score": 940
+    },
+    {
       "cpu_name": "Intel Core2 Duo P8800",
       "benchmark_score": 940
     },
     {
       "cpu_name": "Intel Core2 Duo T9300",
-      "benchmark_score": 940
-    },
-    {
-      "cpu_name": "Octa Core",
       "benchmark_score": 940
     },
     {
@@ -11499,11 +11967,11 @@
       "benchmark_score": 936
     },
     {
-      "cpu_name": "AMD Athlon II X2 240",
+      "cpu_name": "Intel Celeron E3500",
       "benchmark_score": 935
     },
     {
-      "cpu_name": "Intel Celeron E3500",
+      "cpu_name": "AMD Athlon II X2 240",
       "benchmark_score": 935
     },
     {
@@ -11511,11 +11979,11 @@
       "benchmark_score": 933
     },
     {
-      "cpu_name": "AMD Sempron X2 198 Dual-Core",
+      "cpu_name": "Intel Celeron B840",
       "benchmark_score": 930
     },
     {
-      "cpu_name": "Intel Celeron B840",
+      "cpu_name": "AMD Sempron X2 198 Dual-Core",
       "benchmark_score": 930
     },
     {
@@ -11579,15 +12047,15 @@
       "benchmark_score": 910
     },
     {
-      "cpu_name": "AMD Opteron 2220 SE",
-      "benchmark_score": 909
-    },
-    {
       "cpu_name": "Intel Core2 Duo P9300",
       "benchmark_score": 909
     },
     {
       "cpu_name": "Rockchip RK3566 RK817 TABLET LP4X Board",
+      "benchmark_score": 909
+    },
+    {
+      "cpu_name": "AMD Opteron 2220 SE",
       "benchmark_score": 909
     },
     {
@@ -11599,11 +12067,11 @@
       "benchmark_score": 907
     },
     {
-      "cpu_name": "Intel Core2 Duo T8300",
+      "cpu_name": "Intel Pentium E5300",
       "benchmark_score": 906
     },
     {
-      "cpu_name": "Intel Pentium E5300",
+      "cpu_name": "Intel Core2 Duo T8300",
       "benchmark_score": 906
     },
     {
@@ -11623,11 +12091,11 @@
       "benchmark_score": 901
     },
     {
-      "cpu_name": "AMD A4-9120e",
+      "cpu_name": "AMD Athlon II N370 Dual-Core",
       "benchmark_score": 899
     },
     {
-      "cpu_name": "AMD Athlon II N370 Dual-Core",
+      "cpu_name": "AMD A4-9120e",
       "benchmark_score": 899
     },
     {
@@ -11639,11 +12107,11 @@
       "benchmark_score": 894
     },
     {
-      "cpu_name": "AMD A4-9120C",
+      "cpu_name": "UGOOS UT8 Board",
       "benchmark_score": 894
     },
     {
-      "cpu_name": "UGOOS UT8 Board",
+      "cpu_name": "AMD A4-9120C",
       "benchmark_score": 894
     },
     {
@@ -11651,11 +12119,11 @@
       "benchmark_score": 892
     },
     {
-      "cpu_name": "Qualcomm Technologies, Inc MSM8994",
+      "cpu_name": "Samsung Exynos 7870",
       "benchmark_score": 890
     },
     {
-      "cpu_name": "Samsung Exynos 7870",
+      "cpu_name": "Qualcomm Technologies, Inc MSM8994",
       "benchmark_score": 890
     },
     {
@@ -11667,11 +12135,11 @@
       "benchmark_score": 887
     },
     {
-      "cpu_name": "AMD Turion II P540 Dual-Core",
+      "cpu_name": "AMD Phenom X2 Dual-Core GP-7730",
       "benchmark_score": 884
     },
     {
-      "cpu_name": "AMD Phenom X2 Dual-Core GP-7730",
+      "cpu_name": "AMD Turion II P540 Dual-Core",
       "benchmark_score": 884
     },
     {
@@ -11687,11 +12155,11 @@
       "benchmark_score": 878
     },
     {
-      "cpu_name": "Intel Pentium N3510",
+      "cpu_name": "Samsung Exynos 7580",
       "benchmark_score": 878
     },
     {
-      "cpu_name": "Samsung Exynos 7580",
+      "cpu_name": "Intel Pentium N3510",
       "benchmark_score": 878
     },
     {
@@ -11699,11 +12167,11 @@
       "benchmark_score": 877
     },
     {
-      "cpu_name": "Athlon 64 Dual Core 5600+",
+      "cpu_name": "Intel Core2 Duo E6550",
       "benchmark_score": 875
     },
     {
-      "cpu_name": "Intel Core2 Duo E6550",
+      "cpu_name": "Athlon 64 Dual Core 5600+",
       "benchmark_score": 875
     },
     {
@@ -11715,15 +12183,15 @@
       "benchmark_score": 868
     },
     {
-      "cpu_name": "AMD Athlon II X2 4450e",
-      "benchmark_score": 867
-    },
-    {
       "cpu_name": "Intel Pentium E5200",
       "benchmark_score": 867
     },
     {
       "cpu_name": "Intel Xeon 3065",
+      "benchmark_score": 867
+    },
+    {
+      "cpu_name": "AMD Athlon II X2 4450e",
       "benchmark_score": 867
     },
     {
@@ -11743,15 +12211,15 @@
       "benchmark_score": 859
     },
     {
-      "cpu_name": "Intel Xeon 5140",
-      "benchmark_score": 857
-    },
-    {
       "cpu_name": "MT6762V/CR",
       "benchmark_score": 857
     },
     {
       "cpu_name": "MT8161AA",
+      "benchmark_score": 857
+    },
+    {
+      "cpu_name": "Intel Xeon 5140",
       "benchmark_score": 857
     },
     {
@@ -11771,11 +12239,11 @@
       "benchmark_score": 851
     },
     {
-      "cpu_name": "Intel Pentium P6100",
+      "cpu_name": "Athlon 64 Dual Core 5000+",
       "benchmark_score": 850
     },
     {
-      "cpu_name": "Athlon 64 Dual Core 5000+",
+      "cpu_name": "Intel Pentium P6100",
       "benchmark_score": 850
     },
     {
@@ -11807,11 +12275,11 @@
       "benchmark_score": 841
     },
     {
-      "cpu_name": "Intel Xeon 3050",
+      "cpu_name": "AMD TurionX2 Ultra DualCore Mobile ZM-85",
       "benchmark_score": 841
     },
     {
-      "cpu_name": "AMD TurionX2 Ultra DualCore Mobile ZM-85",
+      "cpu_name": "Intel Xeon 3050",
       "benchmark_score": 841
     },
     {
@@ -11847,24 +12315,20 @@
       "benchmark_score": 835
     },
     {
-      "cpu_name": "AMD Athlon 5000 Dual-Core",
-      "benchmark_score": 835
-    },
-    {
       "cpu_name": "Intel Celeron 2955U",
       "benchmark_score": 835
     },
     {
-      "cpu_name": "Intel Pentium P6300",
-      "benchmark_score": 834
+      "cpu_name": "AMD Athlon 5000 Dual-Core",
+      "benchmark_score": 835
     },
     {
       "cpu_name": "BCM2711",
       "benchmark_score": 834
     },
     {
-      "cpu_name": "Intel Core i3-2367M",
-      "benchmark_score": 832
+      "cpu_name": "Intel Pentium P6300",
+      "benchmark_score": 834
     },
     {
       "cpu_name": "Intel Pentium B940",
@@ -11872,6 +12336,10 @@
     },
     {
       "cpu_name": "AMD E2-9000e",
+      "benchmark_score": 832
+    },
+    {
+      "cpu_name": "Intel Core i3-2367M",
       "benchmark_score": 832
     },
     {
@@ -11907,11 +12375,11 @@
       "benchmark_score": 824
     },
     {
-      "cpu_name": "Intel Core2 Duo T7500",
+      "cpu_name": "Intel Core2 Extreme X6800",
       "benchmark_score": 823
     },
     {
-      "cpu_name": "Intel Core2 Extreme X6800",
+      "cpu_name": "Intel Core2 Duo T7500",
       "benchmark_score": 823
     },
     {
@@ -11919,15 +12387,15 @@
       "benchmark_score": 822
     },
     {
+      "cpu_name": "Intel Atom x5-Z8300",
+      "benchmark_score": 819
+    },
+    {
       "cpu_name": "Qualcomm Technologies, Inc MSM8939",
       "benchmark_score": 819
     },
     {
       "cpu_name": "DO-Regular",
-      "benchmark_score": 819
-    },
-    {
-      "cpu_name": "Intel Atom x5-Z8300",
       "benchmark_score": 819
     },
     {
@@ -11975,11 +12443,11 @@
       "benchmark_score": 808
     },
     {
-      "cpu_name": "AMD Opteron 1214 HE",
+      "cpu_name": "Intel Atom Z3735G",
       "benchmark_score": 806
     },
     {
-      "cpu_name": "Intel Atom Z3735G",
+      "cpu_name": "AMD Opteron 1214 HE",
       "benchmark_score": 806
     },
     {
@@ -11987,7 +12455,7 @@
       "benchmark_score": 805
     },
     {
-      "cpu_name": "Intel Xeon E5503",
+      "cpu_name": "ARM Cortex-A72 4 Core 2200 MHz",
       "benchmark_score": 804
     },
     {
@@ -11995,7 +12463,7 @@
       "benchmark_score": 804
     },
     {
-      "cpu_name": "ARM Cortex-A72 4 Core 2200 MHz",
+      "cpu_name": "Intel Xeon E5503",
       "benchmark_score": 804
     },
     {
@@ -12015,12 +12483,16 @@
       "benchmark_score": 797
     },
     {
+      "cpu_name": "hi6210sft",
+      "benchmark_score": 796
+    },
+    {
       "cpu_name": "AMD Athlon Dual Core 5200B",
       "benchmark_score": 796
     },
     {
-      "cpu_name": "hi6210sft",
-      "benchmark_score": 796
+      "cpu_name": "Rockchip RK3566 RK817 ZIDOO TABLET LP4X Board",
+      "benchmark_score": 795
     },
     {
       "cpu_name": "AMD A6-4455M APU",
@@ -12031,16 +12503,8 @@
       "benchmark_score": 795
     },
     {
-      "cpu_name": "Rockchip RK3566 RK817 ZIDOO TABLET LP4X Board",
-      "benchmark_score": 795
-    },
-    {
       "cpu_name": "Intel Atom Z3775D",
       "benchmark_score": 794
-    },
-    {
-      "cpu_name": "Intel Pentium E2220",
-      "benchmark_score": 793
     },
     {
       "cpu_name": "Intel Pentium T4500",
@@ -12051,19 +12515,23 @@
       "benchmark_score": 793
     },
     {
-      "cpu_name": "ARM Neoverse-N1 1 Core 0 MHz",
-      "benchmark_score": 791
+      "cpu_name": "Intel Pentium E2220",
+      "benchmark_score": 793
     },
     {
-      "cpu_name": "Intel Core2 Duo P7370",
-      "benchmark_score": 790
+      "cpu_name": "ARM Neoverse-N1 1 Core 0 MHz",
+      "benchmark_score": 791
     },
     {
       "cpu_name": "AMD Turion II P520 Dual-Core",
       "benchmark_score": 790
     },
     {
-      "cpu_name": "AMD Athlon 7450 Dual-Core",
+      "cpu_name": "Intel Core2 Duo P7370",
+      "benchmark_score": 790
+    },
+    {
+      "cpu_name": "Intel Celeron B820",
       "benchmark_score": 789
     },
     {
@@ -12075,7 +12543,7 @@
       "benchmark_score": 789
     },
     {
-      "cpu_name": "Intel Celeron B820",
+      "cpu_name": "AMD Athlon 7450 Dual-Core",
       "benchmark_score": 789
     },
     {
@@ -12107,23 +12575,23 @@
       "benchmark_score": 772
     },
     {
-      "cpu_name": "AMD Opteron 1212 HE",
-      "benchmark_score": 771
-    },
-    {
       "cpu_name": "Intel Pentium T4300",
       "benchmark_score": 771
     },
     {
-      "cpu_name": "Intel Core2 Duo T7600",
-      "benchmark_score": 770
+      "cpu_name": "AMD Opteron 1212 HE",
+      "benchmark_score": 771
     },
     {
       "cpu_name": "Intel Core2 Duo P7570",
       "benchmark_score": 770
     },
     {
-      "cpu_name": "Athlon Dual Core 4850e",
+      "cpu_name": "Intel Core2 Duo T7600",
+      "benchmark_score": 770
+    },
+    {
+      "cpu_name": "MT6761V/WAB",
       "benchmark_score": 769
     },
     {
@@ -12131,7 +12599,7 @@
       "benchmark_score": 769
     },
     {
-      "cpu_name": "MT6761V/WAB",
+      "cpu_name": "Athlon Dual Core 4850e",
       "benchmark_score": 769
     },
     {
@@ -12139,11 +12607,11 @@
       "benchmark_score": 767
     },
     {
-      "cpu_name": "AMD Opteron 280",
+      "cpu_name": "Intel Pentium P6000",
       "benchmark_score": 765
     },
     {
-      "cpu_name": "Intel Pentium P6000",
+      "cpu_name": "AMD Opteron 280",
       "benchmark_score": 765
     },
     {
@@ -12151,12 +12619,16 @@
       "benchmark_score": 763
     },
     {
+      "cpu_name": "Intel Pentium T4400",
+      "benchmark_score": 762
+    },
+    {
       "cpu_name": "AMD GX-217GA SOC",
       "benchmark_score": 762
     },
     {
-      "cpu_name": "Intel Pentium T4400",
-      "benchmark_score": 762
+      "cpu_name": "rockchip,rk3328",
+      "benchmark_score": 761
     },
     {
       "cpu_name": "AMD Opteron 270",
@@ -12171,15 +12643,11 @@
       "benchmark_score": 761
     },
     {
-      "cpu_name": "rockchip,rk3328",
-      "benchmark_score": 761
-    },
-    {
-      "cpu_name": "AMD Athlon 64 X2 Dual Core 5000+",
+      "cpu_name": "AMD Turion II Dual-Core Mobile M500",
       "benchmark_score": 760
     },
     {
-      "cpu_name": "AMD Turion II Dual-Core Mobile M500",
+      "cpu_name": "AMD Athlon 64 X2 Dual Core 5000+",
       "benchmark_score": 760
     },
     {
@@ -12195,11 +12663,11 @@
       "benchmark_score": 755
     },
     {
-      "cpu_name": "AMD GX-218GL SOC",
+      "cpu_name": "Intel Atom Z3775",
       "benchmark_score": 754
     },
     {
-      "cpu_name": "Intel Atom Z3775",
+      "cpu_name": "AMD GX-218GL SOC",
       "benchmark_score": 754
     },
     {
@@ -12219,7 +12687,7 @@
       "benchmark_score": 751
     },
     {
-      "cpu_name": "AMD Athlon Dual Core 5050e",
+      "cpu_name": "Intel Celeron 1047UE",
       "benchmark_score": 748
     },
     {
@@ -12227,15 +12695,15 @@
       "benchmark_score": 748
     },
     {
-      "cpu_name": "Intel Celeron 1047UE",
+      "cpu_name": "AMD Athlon Dual Core 5050e",
       "benchmark_score": 748
     },
     {
-      "cpu_name": "Intel Core2 Duo P7450",
+      "cpu_name": "Celeron Dual-Core T3500",
       "benchmark_score": 747
     },
     {
-      "cpu_name": "Celeron Dual-Core T3500",
+      "cpu_name": "Intel Core2 Duo P7450",
       "benchmark_score": 747
     },
     {
@@ -12243,11 +12711,11 @@
       "benchmark_score": 746
     },
     {
-      "cpu_name": "Intel Core2 Duo SL9400",
+      "cpu_name": "Intel Pentium D 960",
       "benchmark_score": 743
     },
     {
-      "cpu_name": "Intel Pentium D 960",
+      "cpu_name": "Intel Core2 Duo SL9400",
       "benchmark_score": 743
     },
     {
@@ -12259,11 +12727,11 @@
       "benchmark_score": 742
     },
     {
-      "cpu_name": "AMD Turion II Neo N54L Dual-Core",
+      "cpu_name": "ARM Cortex-A55 4 Core 1992 MHz",
       "benchmark_score": 741
     },
     {
-      "cpu_name": "ARM Cortex-A55 4 Core 1992 MHz",
+      "cpu_name": "AMD Turion II Neo N54L Dual-Core",
       "benchmark_score": 741
     },
     {
@@ -12291,19 +12759,15 @@
       "benchmark_score": 736
     },
     {
-      "cpu_name": "AMD Athlon Dual Core 4850e",
-      "benchmark_score": 735
-    },
-    {
       "cpu_name": "AC8257V/WAB",
       "benchmark_score": 735
     },
     {
-      "cpu_name": "Qualcomm APQ 8084 (Flattened Device Tree)",
+      "cpu_name": "Spreadtrum SC9853I-IA",
       "benchmark_score": 734
     },
     {
-      "cpu_name": "Spreadtrum SC9853I-IA",
+      "cpu_name": "Qualcomm APQ 8084 (Flattened Device Tree)",
       "benchmark_score": 734
     },
     {
@@ -12327,15 +12791,15 @@
       "benchmark_score": 727
     },
     {
-      "cpu_name": "Intel Celeron 887",
-      "benchmark_score": 727
-    },
-    {
       "cpu_name": "Intel Core2 Duo P7350",
       "benchmark_score": 727
     },
     {
       "cpu_name": "AMD A4-3305M APU",
+      "benchmark_score": 727
+    },
+    {
+      "cpu_name": "Intel Celeron 887",
       "benchmark_score": 727
     },
     {
@@ -12359,11 +12823,11 @@
       "benchmark_score": 719
     },
     {
-      "cpu_name": "Intel Core2 Duo E4500",
+      "cpu_name": "Intel Core2 Duo T6570",
       "benchmark_score": 718
     },
     {
-      "cpu_name": "Intel Core2 Duo T6570",
+      "cpu_name": "Intel Core2 Duo E4500",
       "benchmark_score": 718
     },
     {
@@ -12419,11 +12883,11 @@
       "benchmark_score": 705
     },
     {
-      "cpu_name": "MT8735T",
+      "cpu_name": "Intel Atom E3840",
       "benchmark_score": 704
     },
     {
-      "cpu_name": "Intel Atom E3840",
+      "cpu_name": "MT8735T",
       "benchmark_score": 704
     },
     {
@@ -12431,11 +12895,11 @@
       "benchmark_score": 702
     },
     {
-      "cpu_name": "Intel Pentium E2210",
+      "cpu_name": "MT5893",
       "benchmark_score": 702
     },
     {
-      "cpu_name": "MT5893",
+      "cpu_name": "Intel Pentium E2210",
       "benchmark_score": 702
     },
     {
@@ -12447,15 +12911,15 @@
       "benchmark_score": 698
     },
     {
-      "cpu_name": "AMD Opteron 1214",
-      "benchmark_score": 696
-    },
-    {
       "cpu_name": "Intel Core2 Duo T6500",
       "benchmark_score": 696
     },
     {
       "cpu_name": "AMD Athlon II Dual-Core M320",
+      "benchmark_score": 696
+    },
+    {
+      "cpu_name": "AMD Opteron 1214",
       "benchmark_score": 696
     },
     {
@@ -12475,6 +12939,10 @@
       "benchmark_score": 692
     },
     {
+      "cpu_name": "AMD Turion X2 Dual Core Mobile RM-76",
+      "benchmark_score": 691
+    },
+    {
       "cpu_name": "AMD Athlon 64 X2 Dual Core 4400+",
       "benchmark_score": 691
     },
@@ -12483,23 +12951,19 @@
       "benchmark_score": 691
     },
     {
-      "cpu_name": "AMD Turion X2 Dual Core Mobile RM-76",
-      "benchmark_score": 691
+      "cpu_name": "AMD Turion X2 Ultra Dual-Core Mobile ZM-87",
+      "benchmark_score": 689
     },
     {
       "cpu_name": "Intel Celeron P4505",
       "benchmark_score": 689
     },
     {
-      "cpu_name": "AMD Turion X2 Ultra Dual-Core Mobile ZM-87",
-      "benchmark_score": 689
-    },
-    {
-      "cpu_name": "Intel Core2 Duo T7250",
+      "cpu_name": "AMD Athlon X2 Dual Core BE-2400",
       "benchmark_score": 688
     },
     {
-      "cpu_name": "AMD Athlon X2 Dual Core BE-2400",
+      "cpu_name": "Intel Core2 Duo T7250",
       "benchmark_score": 688
     },
     {
@@ -12517,10 +12981,6 @@
     {
       "cpu_name": "AMD Opteron 175",
       "benchmark_score": 682
-    },
-    {
-      "cpu_name": "Athlon Dual Core 4450e",
-      "benchmark_score": 681
     },
     {
       "cpu_name": "Intel Core2 Duo L7800",
@@ -12555,11 +13015,11 @@
       "benchmark_score": 672
     },
     {
-      "cpu_name": "Intel Pentium E2180",
+      "cpu_name": "Intel Celeron E1400",
       "benchmark_score": 671
     },
     {
-      "cpu_name": "Intel Celeron E1400",
+      "cpu_name": "Intel Pentium E2180",
       "benchmark_score": 671
     },
     {
@@ -12587,15 +13047,15 @@
       "benchmark_score": 666
     },
     {
-      "cpu_name": "AMD E2-3000M APU",
-      "benchmark_score": 665
-    },
-    {
       "cpu_name": "Celeron Dual-Core T3000",
       "benchmark_score": 665
     },
     {
       "cpu_name": "AMD Athlon II N330 Dual-Core",
+      "benchmark_score": 665
+    },
+    {
+      "cpu_name": "AMD E2-3000M APU",
       "benchmark_score": 665
     },
     {
@@ -12639,15 +13099,15 @@
       "benchmark_score": 651
     },
     {
-      "cpu_name": "Intel Celeron E1500",
-      "benchmark_score": 649
-    },
-    {
       "cpu_name": "Intel Celeron B800",
       "benchmark_score": 649
     },
     {
       "cpu_name": "AMD Turion Dual-Core RM-72",
+      "benchmark_score": 649
+    },
+    {
+      "cpu_name": "Intel Celeron E1500",
       "benchmark_score": 649
     },
     {
@@ -12675,15 +13135,15 @@
       "benchmark_score": 643
     },
     {
-      "cpu_name": "Intel Pentium 987",
-      "benchmark_score": 642
-    },
-    {
       "cpu_name": "Qualcomm MSM8974",
       "benchmark_score": 642
     },
     {
       "cpu_name": "Samsung EXYNOS5420",
+      "benchmark_score": 642
+    },
+    {
+      "cpu_name": "Intel Pentium 987",
       "benchmark_score": 642
     },
     {
@@ -12703,15 +13163,15 @@
       "benchmark_score": 636
     },
     {
+      "cpu_name": "AMD Turion X2 Dual-Core Mobile RM-77",
+      "benchmark_score": 635
+    },
+    {
       "cpu_name": "Intel Pentium 2129Y",
       "benchmark_score": 635
     },
     {
       "cpu_name": "Intel Core2 Duo T5300",
-      "benchmark_score": 635
-    },
-    {
-      "cpu_name": "AMD Turion X2 Dual-Core Mobile RM-77",
       "benchmark_score": 635
     },
     {
@@ -12727,16 +13187,20 @@
       "benchmark_score": 631
     },
     {
-      "cpu_name": "AMD Turion 64 X2 Mobile TL-66",
+      "cpu_name": "Celeron Dual-Core T3300",
       "benchmark_score": 627
     },
     {
-      "cpu_name": "Celeron Dual-Core T3300",
+      "cpu_name": "AMD Turion 64 X2 Mobile TL-66",
       "benchmark_score": 627
     },
     {
       "cpu_name": "Intel Pentium 967",
       "benchmark_score": 626
+    },
+    {
+      "cpu_name": "ARM Cortex-A72 2 Core 0 MHz",
+      "benchmark_score": 625
     },
     {
       "cpu_name": "Intel Atom C2358",
@@ -12747,15 +13211,11 @@
       "benchmark_score": 625
     },
     {
-      "cpu_name": "ARM Cortex-A72 2 Core 0 MHz",
-      "benchmark_score": 625
-    },
-    {
-      "cpu_name": "Intel Pentium U5600",
+      "cpu_name": "AMD Turion X2 Dual-Core Mobile RM-70",
       "benchmark_score": 624
     },
     {
-      "cpu_name": "AMD Turion X2 Dual-Core Mobile RM-70",
+      "cpu_name": "Intel Pentium U5600",
       "benchmark_score": 624
     },
     {
@@ -12763,11 +13223,11 @@
       "benchmark_score": 623
     },
     {
-      "cpu_name": "Intel Pentium 957",
+      "cpu_name": "AMD Athlon 64 X2 QL-64",
       "benchmark_score": 622
     },
     {
-      "cpu_name": "AMD Athlon 64 X2 QL-64",
+      "cpu_name": "Intel Pentium 957",
       "benchmark_score": 622
     },
     {
@@ -12781,10 +13241,6 @@
     {
       "cpu_name": "MT6795MM",
       "benchmark_score": 618
-    },
-    {
-      "cpu_name": "AMD Athlon Dual Core 4050e",
-      "benchmark_score": 616
     },
     {
       "cpu_name": "Intel Celeron 877",
@@ -12831,11 +13287,11 @@
       "benchmark_score": 603
     },
     {
-      "cpu_name": "AMD E1 Micro-6200T APU",
+      "cpu_name": "Intel Xeon 5110",
       "benchmark_score": 600
     },
     {
-      "cpu_name": "Intel Xeon 5110",
+      "cpu_name": "AMD E1 Micro-6200T APU",
       "benchmark_score": 600
     },
     {
@@ -12863,11 +13319,11 @@
       "benchmark_score": 596
     },
     {
-      "cpu_name": "Intel Atom S1260",
+      "cpu_name": "Intel Core2 Duo T5550",
       "benchmark_score": 596
     },
     {
-      "cpu_name": "Intel Core2 Duo T5550",
+      "cpu_name": "Intel Atom S1260",
       "benchmark_score": 596
     },
     {
@@ -12919,27 +13375,29 @@
       "benchmark_score": 584
     },
     {
-      "cpu_name": "Intel Celeron 847E",
+      "cpu_name": "Intel Atom C2338",
       "benchmark_score": 584
     },
     {
-      "cpu_name": "Intel Atom C2338",
+      "cpu_name": "Intel Celeron 847E",
       "benchmark_score": 584
+    }
+  ],
+  "D": [
+    {
+      "cpu_name": "Intel Xeon MV 3.20GHz",
+      "benchmark_score": 582
     },
     {
       "cpu_name": "AMD E1-7010 APU",
       "benchmark_score": 582
     },
     {
-      "cpu_name": "Intel Xeon MV 3.20GHz",
+      "cpu_name": "Qualcomm MSM8917",
       "benchmark_score": 582
     },
     {
       "cpu_name": "AMD Athlon 64 X2 QL-67",
-      "benchmark_score": 582
-    },
-    {
-      "cpu_name": "Qualcomm MSM8917",
       "benchmark_score": 582
     },
     {
@@ -12993,9 +13451,7 @@
     {
       "cpu_name": "MediaTek MT6737T",
       "benchmark_score": 568
-    }
-  ],
-  "D": [
+    },
     {
       "cpu_name": "AMD Athlon 64 X2 3800+",
       "benchmark_score": 566
@@ -13021,15 +13477,15 @@
       "benchmark_score": 562
     },
     {
+      "cpu_name": "AMD Turion Dual-Core RM-70",
+      "benchmark_score": 561
+    },
+    {
       "cpu_name": "AMD Sempron 2650 APU",
       "benchmark_score": 561
     },
     {
       "cpu_name": "Intel Core2 Duo E4300",
-      "benchmark_score": 561
-    },
-    {
-      "cpu_name": "AMD Turion Dual-Core RM-70",
       "benchmark_score": 561
     },
     {
@@ -13061,11 +13517,11 @@
       "benchmark_score": 549
     },
     {
-      "cpu_name": "Intel T1500",
+      "cpu_name": "Intel Celeron",
       "benchmark_score": 548
     },
     {
-      "cpu_name": "Intel Celeron",
+      "cpu_name": "Intel T1500",
       "benchmark_score": 548
     },
     {
@@ -13105,11 +13561,11 @@
       "benchmark_score": 542
     },
     {
-      "cpu_name": "Intel Pentium U5400",
+      "cpu_name": "mt6762m",
       "benchmark_score": 538
     },
     {
-      "cpu_name": "mt6762m",
+      "cpu_name": "Intel Pentium U5400",
       "benchmark_score": 538
     },
     {
@@ -13133,11 +13589,11 @@
       "benchmark_score": 533
     },
     {
-      "cpu_name": "Intel Celeron N2808",
+      "cpu_name": "Intel Atom C2350",
       "benchmark_score": 532
     },
     {
-      "cpu_name": "Intel Atom C2350",
+      "cpu_name": "Intel Celeron N2808",
       "benchmark_score": 532
     },
     {
@@ -13145,11 +13601,11 @@
       "benchmark_score": 531
     },
     {
-      "cpu_name": "AMD Opteron 165",
+      "cpu_name": "Intel Core2 Duo T5470",
       "benchmark_score": 531
     },
     {
-      "cpu_name": "Intel Core2 Duo T5470",
+      "cpu_name": "AMD Opteron 165",
       "benchmark_score": 531
     },
     {
@@ -13181,19 +13637,19 @@
       "benchmark_score": 522
     },
     {
-      "cpu_name": "AMD Turion X2 Ultra Dual-Core Mobile ZM-80",
-      "benchmark_score": 521
-    },
-    {
       "cpu_name": "MT6592",
       "benchmark_score": 521
     },
     {
-      "cpu_name": "Celeron Dual-Core T3100",
-      "benchmark_score": 519
+      "cpu_name": "AMD Turion X2 Ultra Dual-Core Mobile ZM-80",
+      "benchmark_score": 521
     },
     {
       "cpu_name": "Intel Celeron T1600",
+      "benchmark_score": 519
+    },
+    {
+      "cpu_name": "Celeron Dual-Core T3100",
       "benchmark_score": 519
     },
     {
@@ -13201,19 +13657,19 @@
       "benchmark_score": 517
     },
     {
-      "cpu_name": "Intel Core2 Duo L7400",
-      "benchmark_score": 516
-    },
-    {
       "cpu_name": "Intel T2050",
       "benchmark_score": 516
     },
     {
-      "cpu_name": "Intel Pentium T2310",
-      "benchmark_score": 515
+      "cpu_name": "Intel Core2 Duo L7400",
+      "benchmark_score": 516
     },
     {
       "cpu_name": "ARM Cortex-A17 4 Core 1800 MHz",
+      "benchmark_score": 515
+    },
+    {
+      "cpu_name": "Intel Pentium T2310",
       "benchmark_score": 515
     },
     {
@@ -13241,11 +13697,11 @@
       "benchmark_score": 502
     },
     {
-      "cpu_name": "AMD Sempron 130",
+      "cpu_name": "AMD E2-2000 APU",
       "benchmark_score": 501
     },
     {
-      "cpu_name": "AMD E2-2000 APU",
+      "cpu_name": "AMD Sempron 130",
       "benchmark_score": 501
     },
     {
@@ -13257,10 +13713,6 @@
       "benchmark_score": 500
     },
     {
-      "cpu_name": "AMD Sempron 150",
-      "benchmark_score": 498
-    },
-    {
       "cpu_name": "Intel Core Duo T2700",
       "benchmark_score": 498
     },
@@ -13269,8 +13721,8 @@
       "benchmark_score": 498
     },
     {
-      "cpu_name": "AMD Turion X2 Dual Core Mobile RM-70",
-      "benchmark_score": 497
+      "cpu_name": "AMD Sempron 150",
+      "benchmark_score": 498
     },
     {
       "cpu_name": "MediaTek MT6735",
@@ -13285,19 +13737,19 @@
       "benchmark_score": 495
     },
     {
-      "cpu_name": "Intel Celeron G460",
-      "benchmark_score": 494
-    },
-    {
       "cpu_name": "Intel Pentium D 830",
       "benchmark_score": 494
     },
     {
-      "cpu_name": "Intel Atom D2700",
-      "benchmark_score": 492
+      "cpu_name": "Intel Celeron G460",
+      "benchmark_score": 494
     },
     {
       "cpu_name": "Intel Celeron E1200",
+      "benchmark_score": 492
+    },
+    {
+      "cpu_name": "Intel Atom D2700",
       "benchmark_score": 492
     },
     {
@@ -13313,11 +13765,11 @@
       "benchmark_score": 488
     },
     {
-      "cpu_name": "Intel Celeron N3010",
+      "cpu_name": "Intel Celeron N2815",
       "benchmark_score": 486
     },
     {
-      "cpu_name": "Intel Celeron N2815",
+      "cpu_name": "Intel Celeron N3010",
       "benchmark_score": 486
     },
     {
@@ -13345,15 +13797,15 @@
       "benchmark_score": 479
     },
     {
+      "cpu_name": "AMD Athlon II Neo N36L Dual-Core",
+      "benchmark_score": 478
+    },
+    {
       "cpu_name": "Intel Xeon 3.20GHz",
       "benchmark_score": 478
     },
     {
       "cpu_name": "AMD Turion 64 X2 Mobile TL-58",
-      "benchmark_score": 478
-    },
-    {
-      "cpu_name": "AMD Athlon II Neo N36L Dual-Core",
       "benchmark_score": 478
     },
     {
@@ -13385,19 +13837,19 @@
       "benchmark_score": 473
     },
     {
-      "cpu_name": "AMD Sempron 140",
-      "benchmark_score": 471
-    },
-    {
       "cpu_name": "AMD TurionX2 Dual Core Mobile RM-72",
       "benchmark_score": 471
     },
     {
-      "cpu_name": "Intel Celeron 847",
-      "benchmark_score": 470
+      "cpu_name": "AMD Sempron 140",
+      "benchmark_score": 471
     },
     {
       "cpu_name": "AMD G-T56N",
+      "benchmark_score": 470
+    },
+    {
+      "cpu_name": "Intel Celeron 847",
       "benchmark_score": 470
     },
     {
@@ -13413,11 +13865,11 @@
       "benchmark_score": 467
     },
     {
-      "cpu_name": "AMD Athlon 64 FX-59",
+      "cpu_name": "AMD Athlon 64 X2 QL-60",
       "benchmark_score": 465
     },
     {
-      "cpu_name": "AMD Athlon 64 X2 QL-60",
+      "cpu_name": "AMD Athlon 64 FX-59",
       "benchmark_score": 465
     },
     {
@@ -13437,11 +13889,11 @@
       "benchmark_score": 457
     },
     {
-      "cpu_name": "AMD Athlon Neo X2 Dual Core 6850e",
+      "cpu_name": "Qualcomm Technologies, Inc MSM8917",
       "benchmark_score": 456
     },
     {
-      "cpu_name": "Qualcomm Technologies, Inc MSM8917",
+      "cpu_name": "AMD Athlon Neo X2 Dual Core 6850e",
       "benchmark_score": 456
     },
     {
@@ -13449,11 +13901,11 @@
       "benchmark_score": 455
     },
     {
-      "cpu_name": "AMD Turion 64 X2 Mobile TL-56",
+      "cpu_name": "QCT APQ8064 DEB",
       "benchmark_score": 453
     },
     {
-      "cpu_name": "QCT APQ8064 DEB",
+      "cpu_name": "AMD Turion 64 X2 Mobile TL-56",
       "benchmark_score": 453
     },
     {
@@ -13461,7 +13913,7 @@
       "benchmark_score": 451
     },
     {
-      "cpu_name": "Intel Core Duo T2600",
+      "cpu_name": "MT8167D",
       "benchmark_score": 450
     },
     {
@@ -13469,7 +13921,7 @@
       "benchmark_score": 450
     },
     {
-      "cpu_name": "MT8167D",
+      "cpu_name": "Intel Core Duo T2600",
       "benchmark_score": 450
     },
     {
@@ -13481,11 +13933,11 @@
       "benchmark_score": 448
     },
     {
-      "cpu_name": "Intel Celeron SU2300",
+      "cpu_name": "Intel Celeron 450",
       "benchmark_score": 445
     },
     {
-      "cpu_name": "Intel Celeron 450",
+      "cpu_name": "Intel Celeron SU2300",
       "benchmark_score": 445
     },
     {
@@ -13497,11 +13949,11 @@
       "benchmark_score": 443
     },
     {
-      "cpu_name": "AMD E2-1800 APU",
+      "cpu_name": "AMD G-T56E",
       "benchmark_score": 442
     },
     {
-      "cpu_name": "AMD G-T56E",
+      "cpu_name": "AMD E2-1800 APU",
       "benchmark_score": 442
     },
     {
@@ -13509,11 +13961,11 @@
       "benchmark_score": 438
     },
     {
-      "cpu_name": "AMD Turion 64 X2 Mobile TL-50",
+      "cpu_name": "Qualcomm Technologies, Inc MSM8920",
       "benchmark_score": 436
     },
     {
-      "cpu_name": "Qualcomm Technologies, Inc MSM8920",
+      "cpu_name": "AMD Turion 64 X2 Mobile TL-50",
       "benchmark_score": 436
     },
     {
@@ -13525,11 +13977,11 @@
       "benchmark_score": 433
     },
     {
-      "cpu_name": "AMD A4-1250 APU",
+      "cpu_name": "MediaTek MT6737",
       "benchmark_score": 432
     },
     {
-      "cpu_name": "MediaTek MT6737",
+      "cpu_name": "AMD A4-1250 APU",
       "benchmark_score": 432
     },
     {
@@ -13545,11 +13997,11 @@
       "benchmark_score": 429
     },
     {
-      "cpu_name": "AMD Opteron 152",
+      "cpu_name": "Sony Mobile fusion3",
       "benchmark_score": 428
     },
     {
-      "cpu_name": "Sony Mobile fusion3",
+      "cpu_name": "AMD Opteron 152",
       "benchmark_score": 428
     },
     {
@@ -13601,19 +14053,19 @@
       "benchmark_score": 414
     },
     {
-      "cpu_name": "AMD Athlon LE-1600",
-      "benchmark_score": 412
-    },
-    {
       "cpu_name": "AMD Athlon 1640B",
       "benchmark_score": 412
     },
     {
-      "cpu_name": "Intel Celeron 900",
-      "benchmark_score": 409
+      "cpu_name": "AMD Athlon LE-1600",
+      "benchmark_score": 412
     },
     {
       "cpu_name": "MediaTek MT6739WW",
+      "benchmark_score": 409
+    },
+    {
+      "cpu_name": "Intel Celeron 900",
       "benchmark_score": 409
     },
     {
@@ -13637,10 +14089,6 @@
       "benchmark_score": 405
     },
     {
-      "cpu_name": "AMD Athlon 64 FX-55",
-      "benchmark_score": 404
-    },
-    {
       "cpu_name": "Intel Core Duo L2500",
       "benchmark_score": 404
     },
@@ -13653,6 +14101,10 @@
       "benchmark_score": 404
     },
     {
+      "cpu_name": "AMD Athlon 64 FX-55",
+      "benchmark_score": 404
+    },
+    {
       "cpu_name": "Intel Xeon 3.60GHz",
       "benchmark_score": 403
     },
@@ -13661,15 +14113,7 @@
       "benchmark_score": 401
     },
     {
-      "cpu_name": "AMD Turion 64 Mobile ML-42",
-      "benchmark_score": 400
-    },
-    {
       "cpu_name": "AMD Sempron LE-1300",
-      "benchmark_score": 400
-    },
-    {
-      "cpu_name": "Intel Core i7-2630UM",
       "benchmark_score": 400
     },
     {
@@ -13681,11 +14125,15 @@
       "benchmark_score": 400
     },
     {
-      "cpu_name": "Intel Atom D525",
-      "benchmark_score": 399
+      "cpu_name": "Intel Core i7-2630UM",
+      "benchmark_score": 400
     },
     {
-      "cpu_name": "QCT APQ8064 MAKO",
+      "cpu_name": "AMD Turion 64 Mobile ML-42",
+      "benchmark_score": 400
+    },
+    {
+      "cpu_name": "Intel Atom D525",
       "benchmark_score": 399
     },
     {
@@ -13693,11 +14141,15 @@
       "benchmark_score": 399
     },
     {
-      "cpu_name": "AMD Athlon 64 3500+",
-      "benchmark_score": 396
+      "cpu_name": "QCT APQ8064 MAKO",
+      "benchmark_score": 399
     },
     {
       "cpu_name": "Samsung Exynos 7570",
+      "benchmark_score": 396
+    },
+    {
+      "cpu_name": "AMD Athlon 64 3500+",
       "benchmark_score": 396
     },
     {
@@ -13721,11 +14173,11 @@
       "benchmark_score": 393
     },
     {
-      "cpu_name": "AMD Opteron 148",
+      "cpu_name": "Intel Celeron 807",
       "benchmark_score": 392
     },
     {
-      "cpu_name": "Intel Celeron 807",
+      "cpu_name": "AMD Opteron 148",
       "benchmark_score": 392
     },
     {
@@ -13737,19 +14189,19 @@
       "benchmark_score": 390
     },
     {
-      "cpu_name": "Intel Core Duo L2300",
-      "benchmark_score": 387
-    },
-    {
       "cpu_name": "AMD Athlon II Neo K325 Dual-Core",
       "benchmark_score": 387
     },
     {
-      "cpu_name": "Intel Atom E3825",
-      "benchmark_score": 385
+      "cpu_name": "Intel Core Duo L2300",
+      "benchmark_score": 387
     },
     {
       "cpu_name": "Intel Pentium 4 3.73GHz",
+      "benchmark_score": 385
+    },
+    {
+      "cpu_name": "Intel Atom E3825",
       "benchmark_score": 385
     },
     {
@@ -13757,12 +14209,16 @@
       "benchmark_score": 384
     },
     {
+      "cpu_name": "AMD Turion 64 X2 Mobile TL-52",
+      "benchmark_score": 384
+    },
+    {
       "cpu_name": "Intel Core Duo T2350",
       "benchmark_score": 384
     },
     {
-      "cpu_name": "AMD Turion 64 X2 Mobile TL-52",
-      "benchmark_score": 384
+      "cpu_name": "Qualcomm Technologies, Inc MSM8916",
+      "benchmark_score": 382
     },
     {
       "cpu_name": "Intel Pentium T2130",
@@ -13770,10 +14226,6 @@
     },
     {
       "cpu_name": "QCT APQ8064 AWIFI",
-      "benchmark_score": 382
-    },
-    {
-      "cpu_name": "Qualcomm Technologies, Inc MSM8916",
       "benchmark_score": 382
     },
     {
@@ -13789,35 +14241,35 @@
       "benchmark_score": 375
     },
     {
-      "cpu_name": "Intel Xeon 3.40GHz",
-      "benchmark_score": 375
-    },
-    {
       "cpu_name": "AMD Athlon 64 3300+",
       "benchmark_score": 375
     },
     {
-      "cpu_name": "Intel Pentium D 805",
-      "benchmark_score": 374
+      "cpu_name": "Intel Xeon 3.40GHz",
+      "benchmark_score": 375
     },
     {
       "cpu_name": "ARM Cortex-A53 4 Core 0 MHz",
       "benchmark_score": 374
     },
     {
-      "cpu_name": "AMD E1-1200 APU",
-      "benchmark_score": 372
+      "cpu_name": "Intel Pentium D 805",
+      "benchmark_score": 374
     },
     {
       "cpu_name": "Intel Celeron D 360",
       "benchmark_score": 372
     },
     {
-      "cpu_name": "Intel Atom 330",
-      "benchmark_score": 371
+      "cpu_name": "AMD E1-1200 APU",
+      "benchmark_score": 372
     },
     {
       "cpu_name": "Intel Celeron 827E",
+      "benchmark_score": 371
+    },
+    {
+      "cpu_name": "Intel Atom 330",
       "benchmark_score": 371
     },
     {
@@ -13869,15 +14321,15 @@
       "benchmark_score": 357
     },
     {
-      "cpu_name": "Mobile AMD Athlon 64 3700+",
-      "benchmark_score": 356
-    },
-    {
       "cpu_name": "Manta",
       "benchmark_score": 356
     },
     {
       "cpu_name": "Qualcomm Technologies, Inc QCM2150",
+      "benchmark_score": 356
+    },
+    {
+      "cpu_name": "Mobile AMD Athlon 64 3700+",
       "benchmark_score": 356
     },
     {
@@ -13973,10 +14425,6 @@
       "benchmark_score": 336
     },
     {
-      "cpu_name": "Intel Atom N570",
-      "benchmark_score": 335
-    },
-    {
       "cpu_name": "Intel Celeron N2805",
       "benchmark_score": 335
     },
@@ -13985,12 +14433,12 @@
       "benchmark_score": 335
     },
     {
-      "cpu_name": "ARM Cortex-A72 4 Core 1750 MHz",
+      "cpu_name": "Intel Atom N570",
       "benchmark_score": 335
     },
     {
-      "cpu_name": "AMD Turion 64 Mobile ML-37",
-      "benchmark_score": 334
+      "cpu_name": "ARM Cortex-A72 4 Core 1750 MHz",
+      "benchmark_score": 335
     },
     {
       "cpu_name": "AMD Turion 64 Mobile MK-36",
@@ -14001,36 +14449,36 @@
       "benchmark_score": 334
     },
     {
-      "cpu_name": "AMD Athlon 2850e",
-      "benchmark_score": 333
+      "cpu_name": "AMD Turion 64 Mobile ML-37",
+      "benchmark_score": 334
     },
     {
       "cpu_name": "Mobile AMD Athlon 64 3400+",
       "benchmark_score": 333
     },
     {
-      "cpu_name": "MediaTek MT8167B",
-      "benchmark_score": 332
+      "cpu_name": "AMD Athlon 2850e",
+      "benchmark_score": 333
     },
     {
       "cpu_name": "Qualcomm MSM8228",
       "benchmark_score": 332
     },
     {
-      "cpu_name": "Intel Core Duo T2300",
-      "benchmark_score": 330
+      "cpu_name": "MediaTek MT8167B",
+      "benchmark_score": 332
     },
     {
       "cpu_name": "Intel Pentium T2060",
       "benchmark_score": 330
     },
     {
-      "cpu_name": "MT8765WB",
-      "benchmark_score": 328
+      "cpu_name": "Intel Core Duo T2300",
+      "benchmark_score": 330
     },
     {
-      "cpu_name": "Intel Pentium 4 3.20GHz",
-      "benchmark_score": 326
+      "cpu_name": "MT8765WB",
+      "benchmark_score": 328
     },
     {
       "cpu_name": "Mobile AMD Athlon 64 3200+",
@@ -14041,15 +14489,19 @@
       "benchmark_score": 326
     },
     {
+      "cpu_name": "Intel Pentium 4 3.20GHz",
+      "benchmark_score": 326
+    },
+    {
       "cpu_name": "Unisoc SC7731e",
       "benchmark_score": 324
     },
     {
-      "cpu_name": "Intel Atom N2600",
+      "cpu_name": "ARM Cortex-A53 4 Core 1200 MHz",
       "benchmark_score": 323
     },
     {
-      "cpu_name": "ARM Cortex-A53 4 Core 1200 MHz",
+      "cpu_name": "Intel Atom N2600",
       "benchmark_score": 323
     },
     {
@@ -14065,23 +14517,15 @@
       "benchmark_score": 319
     },
     {
-      "cpu_name": "AMD Opteron 144",
-      "benchmark_score": 316
-    },
-    {
       "cpu_name": "Intel Core2 Duo U7600",
       "benchmark_score": 316
     },
     {
-      "cpu_name": "AMD Turion 64 Mobile MT-37",
-      "benchmark_score": 315
+      "cpu_name": "AMD Opteron 144",
+      "benchmark_score": 316
     },
     {
       "cpu_name": "AMD Sempron 3300+",
-      "benchmark_score": 315
-    },
-    {
-      "cpu_name": "AMD Sempron LE-1100",
       "benchmark_score": 315
     },
     {
@@ -14093,15 +14537,23 @@
       "benchmark_score": 315
     },
     {
+      "cpu_name": "AMD Turion 64 Mobile MT-37",
+      "benchmark_score": 315
+    },
+    {
+      "cpu_name": "AMD Sempron LE-1100",
+      "benchmark_score": 315
+    },
+    {
+      "cpu_name": "Mobile AMD Athlon 64 4000+",
+      "benchmark_score": 313
+    },
+    {
       "cpu_name": "Intel Celeron D 420",
       "benchmark_score": 313
     },
     {
       "cpu_name": "Intel Pentium 4 3.00GHz",
-      "benchmark_score": 313
-    },
-    {
-      "cpu_name": "Mobile AMD Athlon 64 4000+",
       "benchmark_score": 313
     },
     {
@@ -14185,11 +14637,7 @@
       "benchmark_score": 295
     },
     {
-      "cpu_name": "Mobile AMD Sempron 3300+",
-      "benchmark_score": 294
-    },
-    {
-      "cpu_name": "MediaTek MT8735B",
+      "cpu_name": "UNIVERSAL3475",
       "benchmark_score": 294
     },
     {
@@ -14197,7 +14645,11 @@
       "benchmark_score": 294
     },
     {
-      "cpu_name": "UNIVERSAL3475",
+      "cpu_name": "MediaTek MT8735B",
+      "benchmark_score": 294
+    },
+    {
+      "cpu_name": "Mobile AMD Sempron 3300+",
       "benchmark_score": 294
     },
     {
@@ -14213,15 +14665,7 @@
       "benchmark_score": 292
     },
     {
-      "cpu_name": "AMD Sempron 3400+",
-      "benchmark_score": 292
-    },
-    {
       "cpu_name": "AMD G-T40N",
-      "benchmark_score": 292
-    },
-    {
-      "cpu_name": "Intel Pentium M 2.10GHz",
       "benchmark_score": 292
     },
     {
@@ -14229,19 +14673,27 @@
       "benchmark_score": 292
     },
     {
-      "cpu_name": "AMD Athlon 2800+",
-      "benchmark_score": 291
+      "cpu_name": "Intel Pentium M 2.10GHz",
+      "benchmark_score": 292
+    },
+    {
+      "cpu_name": "AMD Sempron 3400+",
+      "benchmark_score": 292
     },
     {
       "cpu_name": "Qualcomm APQ8026",
       "benchmark_score": 291
     },
     {
-      "cpu_name": "AMD C-60",
-      "benchmark_score": 290
+      "cpu_name": "AMD Athlon 2800+",
+      "benchmark_score": 291
     },
     {
       "cpu_name": "Mobile AMD Sempron 3500+",
+      "benchmark_score": 290
+    },
+    {
+      "cpu_name": "AMD C-60",
       "benchmark_score": 290
     },
     {
@@ -14249,11 +14701,11 @@
       "benchmark_score": 289
     },
     {
-      "cpu_name": "AMD Sempron 3200+",
+      "cpu_name": "AMD Sempron SI-40",
       "benchmark_score": 288
     },
     {
-      "cpu_name": "AMD Sempron SI-40",
+      "cpu_name": "AMD Sempron 3200+",
       "benchmark_score": 288
     },
     {
@@ -14269,19 +14721,19 @@
       "benchmark_score": 285
     },
     {
-      "cpu_name": "Intel Celeron 540",
-      "benchmark_score": 283
-    },
-    {
       "cpu_name": "Intel Celeron D 352",
       "benchmark_score": 283
     },
     {
-      "cpu_name": "AMD Athlon Neo MV-40",
-      "benchmark_score": 282
+      "cpu_name": "Intel Celeron 540",
+      "benchmark_score": 283
     },
     {
       "cpu_name": "AMD Athlon XP 3100+",
+      "benchmark_score": 282
+    },
+    {
+      "cpu_name": "AMD Athlon Neo MV-40",
       "benchmark_score": 282
     },
     {
@@ -14293,19 +14745,15 @@
       "benchmark_score": 280
     },
     {
-      "cpu_name": "AMD Turion 64 Mobile MT-34",
-      "benchmark_score": 279
-    },
-    {
       "cpu_name": "VIA Nano L2100@1800MHz",
       "benchmark_score": 279
     },
     {
-      "cpu_name": "AMD Turion 64 Mobile ML-30",
-      "benchmark_score": 277
+      "cpu_name": "AMD Turion 64 Mobile MT-34",
+      "benchmark_score": 279
     },
     {
-      "cpu_name": "AMD Turion 64 Mobile ML-34",
+      "cpu_name": "AMD Turion 64 Mobile ML-30",
       "benchmark_score": 277
     },
     {
@@ -14318,6 +14766,10 @@
     },
     {
       "cpu_name": "Spreadtrum SC7731e",
+      "benchmark_score": 277
+    },
+    {
+      "cpu_name": "AMD Turion 64 Mobile ML-34",
       "benchmark_score": 277
     },
     {
@@ -14357,20 +14809,16 @@
       "benchmark_score": 269
     },
     {
-      "cpu_name": "AMD Sempron 3000+",
+      "cpu_name": "Intel Celeron 743",
       "benchmark_score": 268
     },
     {
-      "cpu_name": "Intel Celeron 743",
+      "cpu_name": "AMD Sempron 3000+",
       "benchmark_score": 268
     },
     {
       "cpu_name": "Intel Celeron 530",
       "benchmark_score": 268
-    },
-    {
-      "cpu_name": "Intel Celeron M 723",
-      "benchmark_score": 267
     },
     {
       "cpu_name": "AMD Sempron 210U",
@@ -14382,6 +14830,10 @@
     },
     {
       "cpu_name": "Intel Celeron 3.20GHz",
+      "benchmark_score": 267
+    },
+    {
+      "cpu_name": "Intel Celeron M 723",
       "benchmark_score": 267
     },
     {
@@ -14413,15 +14865,15 @@
       "benchmark_score": 261
     },
     {
-      "cpu_name": "AMD Athlon XP 2800+",
-      "benchmark_score": 260
-    },
-    {
       "cpu_name": "AMD C-50",
       "benchmark_score": 260
     },
     {
       "cpu_name": "Intel Xeon 2.80GHz",
+      "benchmark_score": 260
+    },
+    {
+      "cpu_name": "AMD Athlon XP 2800+",
       "benchmark_score": 260
     },
     {
@@ -14465,11 +14917,11 @@
       "benchmark_score": 252
     },
     {
-      "cpu_name": "AMD Sempron LE-1150",
+      "cpu_name": "Intel Celeron D 356",
       "benchmark_score": 251
     },
     {
-      "cpu_name": "Intel Celeron D 356",
+      "cpu_name": "AMD Sempron LE-1150",
       "benchmark_score": 251
     },
     {
@@ -14481,11 +14933,11 @@
       "benchmark_score": 248
     },
     {
-      "cpu_name": "AMD Sempron M120",
+      "cpu_name": "SAMSUNG SERRANO",
       "benchmark_score": 247
     },
     {
-      "cpu_name": "SAMSUNG SERRANO",
+      "cpu_name": "AMD Sempron M120",
       "benchmark_score": 247
     },
     {
@@ -14505,11 +14957,11 @@
       "benchmark_score": 243
     },
     {
-      "cpu_name": "AMD Athlon 64 2600+",
+      "cpu_name": "AMD Athlon XP2400+",
       "benchmark_score": 243
     },
     {
-      "cpu_name": "AMD Athlon XP2400+",
+      "cpu_name": "AMD Athlon 64 2600+",
       "benchmark_score": 243
     },
     {
@@ -14533,16 +14985,12 @@
       "benchmark_score": 240
     },
     {
-      "cpu_name": "Intel Pentium M 1.70GHz",
-      "benchmark_score": 239
-    },
-    {
       "cpu_name": "Intel Pentium SU2700",
       "benchmark_score": 239
     },
     {
-      "cpu_name": "Intel Pentium M 1.86GHz",
-      "benchmark_score": 238
+      "cpu_name": "Intel Pentium M 1.70GHz",
+      "benchmark_score": 239
     },
     {
       "cpu_name": "Mobile AMD Athlon XP-M 2800+",
@@ -14550,6 +14998,10 @@
     },
     {
       "cpu_name": "Mobile AMD Athlon XP-M 3000+",
+      "benchmark_score": 238
+    },
+    {
+      "cpu_name": "Intel Pentium M 1.86GHz",
       "benchmark_score": 238
     },
     {
@@ -14577,11 +15029,11 @@
       "benchmark_score": 234
     },
     {
-      "cpu_name": "AMD Athlon XP 2400+",
+      "cpu_name": "Intel Celeron 3.06GHz",
       "benchmark_score": 234
     },
     {
-      "cpu_name": "Intel Celeron 3.06GHz",
+      "cpu_name": "AMD Athlon XP 2400+",
       "benchmark_score": 234
     },
     {
@@ -14681,7 +15133,7 @@
       "benchmark_score": 213
     },
     {
-      "cpu_name": "Intel Atom 230",
+      "cpu_name": "AMD Athlon XP 2100+",
       "benchmark_score": 210
     },
     {
@@ -14689,7 +15141,7 @@
       "benchmark_score": 210
     },
     {
-      "cpu_name": "AMD Athlon XP 2100+",
+      "cpu_name": "Intel Atom 230",
       "benchmark_score": 210
     },
     {
@@ -14713,7 +15165,7 @@
       "benchmark_score": 207
     },
     {
-      "cpu_name": "Intel Pentium M 1.73GHz",
+      "cpu_name": "AMD Sempron 2400+",
       "benchmark_score": 205
     },
     {
@@ -14721,7 +15173,7 @@
       "benchmark_score": 205
     },
     {
-      "cpu_name": "AMD Sempron 2400+",
+      "cpu_name": "Intel Pentium M 1.73GHz",
       "benchmark_score": 205
     },
     {
@@ -14789,11 +15241,11 @@
       "benchmark_score": 193
     },
     {
-      "cpu_name": "Intel Pentium III 1400 @ 1400MHz",
+      "cpu_name": "Mobile AMD Athlon XP-M 1800+",
       "benchmark_score": 193
     },
     {
-      "cpu_name": "Mobile AMD Athlon XP-M 1800+",
+      "cpu_name": "Intel Pentium III 1400 @ 1400MHz",
       "benchmark_score": 193
     },
     {
@@ -14805,31 +15257,27 @@
       "benchmark_score": 191
     },
     {
-      "cpu_name": "Intel Celeron 2.80GHz",
-      "benchmark_score": 190
-    },
-    {
       "cpu_name": "Intel Celeron M 1.60GHz",
       "benchmark_score": 190
     },
     {
-      "cpu_name": "Intel Atom N2100",
-      "benchmark_score": 188
+      "cpu_name": "Intel Celeron 2.80GHz",
+      "benchmark_score": 190
     },
     {
       "cpu_name": "Intel Pentium M 1500MHz",
       "benchmark_score": 188
     },
     {
-      "cpu_name": "VIA Nano U3500@1000MHz",
-      "benchmark_score": 184
+      "cpu_name": "Intel Atom N2100",
+      "benchmark_score": 188
     },
     {
       "cpu_name": "AMD V105",
       "benchmark_score": 184
     },
     {
-      "cpu_name": "AMD Sempron 2200+",
+      "cpu_name": "VIA Nano U3500@1000MHz",
       "benchmark_score": 184
     },
     {
@@ -14837,11 +15285,15 @@
       "benchmark_score": 184
     },
     {
-      "cpu_name": "Intel Atom Z530",
-      "benchmark_score": 183
+      "cpu_name": "AMD Sempron 2200+",
+      "benchmark_score": 184
     },
     {
       "cpu_name": "Mobile Intel Celeron 1333MHz",
+      "benchmark_score": 183
+    },
+    {
+      "cpu_name": "Intel Atom Z530",
       "benchmark_score": 183
     },
     {
@@ -14853,11 +15305,11 @@
       "benchmark_score": 182
     },
     {
-      "cpu_name": "Mobile Intel Pentium 4 2.66GHz",
+      "cpu_name": "Intel Celeron 2.26GHz",
       "benchmark_score": 182
     },
     {
-      "cpu_name": "Intel Celeron 2.26GHz",
+      "cpu_name": "Mobile Intel Pentium 4 2.66GHz",
       "benchmark_score": 182
     },
     {
@@ -14869,11 +15321,11 @@
       "benchmark_score": 179
     },
     {
-      "cpu_name": "Intel Atom N455",
+      "cpu_name": "Intel Atom N475",
       "benchmark_score": 179
     },
     {
-      "cpu_name": "Intel Atom N475",
+      "cpu_name": "Intel Atom N455",
       "benchmark_score": 179
     },
     {
@@ -14885,11 +15337,11 @@
       "benchmark_score": 177
     },
     {
-      "cpu_name": "Intel Atom D410",
+      "cpu_name": "AMD G-T52R",
       "benchmark_score": 177
     },
     {
-      "cpu_name": "AMD G-T52R",
+      "cpu_name": "Intel Atom D410",
       "benchmark_score": 177
     },
     {
@@ -14917,11 +15369,11 @@
       "benchmark_score": 173
     },
     {
-      "cpu_name": "Intel Celeron M 440",
+      "cpu_name": "Intel Celeron M 430",
       "benchmark_score": 169
     },
     {
-      "cpu_name": "Intel Celeron M 430",
+      "cpu_name": "Intel Celeron M 440",
       "benchmark_score": 169
     },
     {
@@ -14941,19 +15393,19 @@
       "benchmark_score": 165
     },
     {
-      "cpu_name": "Mobile AMD Sempron 2100+",
-      "benchmark_score": 164
-    },
-    {
       "cpu_name": "Intel Core Solo U1500",
       "benchmark_score": 164
     },
     {
-      "cpu_name": "Intel Pentium III Mobile 1133MHz",
+      "cpu_name": "Mobile AMD Sempron 2100+",
       "benchmark_score": 164
     },
     {
       "cpu_name": "Intel XEON 2.20GHz",
+      "benchmark_score": 164
+    },
+    {
+      "cpu_name": "Intel Pentium III Mobile 1133MHz",
       "benchmark_score": 164
     },
     {
@@ -14965,19 +15417,19 @@
       "benchmark_score": 162
     },
     {
-      "cpu_name": "Intel Pentium 4 2.50GHz",
-      "benchmark_score": 160
-    },
-    {
       "cpu_name": "Intel Pentium III Mobile 1066MHz",
       "benchmark_score": 160
     },
     {
-      "cpu_name": "Intel Atom E3815",
-      "benchmark_score": 159
+      "cpu_name": "Intel Pentium 4 2.50GHz",
+      "benchmark_score": 160
     },
     {
       "cpu_name": "Intel Celeron 1200MHz",
+      "benchmark_score": 159
+    },
+    {
+      "cpu_name": "Intel Atom E3815",
       "benchmark_score": 159
     },
     {
@@ -15013,7 +15465,7 @@
       "benchmark_score": 154
     },
     {
-      "cpu_name": "Intel Pentium 4 3.83GHz",
+      "cpu_name": "Intel Celeron 2.66GHz",
       "benchmark_score": 154
     },
     {
@@ -15021,7 +15473,7 @@
       "benchmark_score": 154
     },
     {
-      "cpu_name": "Intel Celeron 2.66GHz",
+      "cpu_name": "Intel Pentium 4 3.83GHz",
       "benchmark_score": 154
     },
     {
@@ -15037,11 +15489,11 @@
       "benchmark_score": 151
     },
     {
-      "cpu_name": "VIA C7-D 1800MHz",
+      "cpu_name": "Intel Pentium 4 2.93GHz",
       "benchmark_score": 150
     },
     {
-      "cpu_name": "Intel Pentium 4 2.93GHz",
+      "cpu_name": "VIA C7-D 1800MHz",
       "benchmark_score": 150
     },
     {
@@ -15069,11 +15521,11 @@
       "benchmark_score": 143
     },
     {
-      "cpu_name": "Intel Celeron 2.40GHz",
+      "cpu_name": "Intel Celeron 2.60GHz",
       "benchmark_score": 143
     },
     {
-      "cpu_name": "Intel Celeron 2.60GHz",
+      "cpu_name": "Intel Celeron 2.40GHz",
       "benchmark_score": 143
     },
     {
@@ -15085,19 +15537,19 @@
       "benchmark_score": 141
     },
     {
-      "cpu_name": "Intel Celeron M 420",
-      "benchmark_score": 139
-    },
-    {
       "cpu_name": "Mobile Intel Pentium 4 - M 2.40GHz",
       "benchmark_score": 139
     },
     {
-      "cpu_name": "Intel Celeron 1000MHz",
+      "cpu_name": "Intel Celeron M 420",
       "benchmark_score": 139
     },
     {
       "cpu_name": "Intel Celeron 2.20GHz",
+      "benchmark_score": 139
+    },
+    {
+      "cpu_name": "Intel Celeron 1000MHz",
       "benchmark_score": 139
     },
     {
@@ -15133,11 +15585,11 @@
       "benchmark_score": 130
     },
     {
-      "cpu_name": "AMD G-T44R",
+      "cpu_name": "Intel Core Solo U1400",
       "benchmark_score": 130
     },
     {
-      "cpu_name": "Intel Core Solo U1400",
+      "cpu_name": "AMD G-T44R",
       "benchmark_score": 130
     },
     {
@@ -15165,11 +15617,11 @@
       "benchmark_score": 122
     },
     {
-      "cpu_name": "Mobile Intel Celeron 1.80GHz",
+      "cpu_name": "Mobile Intel Pentium 4 - M 1.70GHz",
       "benchmark_score": 121
     },
     {
-      "cpu_name": "Mobile Intel Pentium 4 - M 1.70GHz",
+      "cpu_name": "Mobile Intel Celeron 1.80GHz",
       "benchmark_score": 121
     },
     {
@@ -15189,11 +15641,11 @@
       "benchmark_score": 118
     },
     {
-      "cpu_name": "VIA C7-M 1600MHz",
+      "cpu_name": "Intel Pentium 4 Mobile 1.60GHz",
       "benchmark_score": 116
     },
     {
-      "cpu_name": "Intel Pentium 4 Mobile 1.60GHz",
+      "cpu_name": "VIA C7-M 1600MHz",
       "benchmark_score": 116
     },
     {

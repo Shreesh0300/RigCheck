@@ -126,6 +126,17 @@ class ProfileApiTests(unittest.TestCase):
         })
         self.assertEqual(bad.status_code, 400)
 
+        # Windows-formatted 13th Gen HX and Core Ultra CPUs + modern GPUs resolve cleanly with zero warnings
+        for cpu_str, gpu_str in (
+            ("13th Gen(R) Core (TM) i7-13650HX", "RTX 4050 Laptop GPU"),
+            ("Intel(R) Core(TM) Ultra 5 125H (1.20 GHz)", "Intel Arc 140V"),
+            ("AMD Ryzen 7 9800X3D", "RTX 5050 Laptop GPU"),
+        ):
+            modern = self.create(name="ModernRig", cpu=cpu_str, gpu=gpu_str)["profiles"][-1]
+            self.assertEqual(modern["warnings"], [], f"Unexpected warnings for {cpu_str}/{gpu_str}: {modern}")
+            self.assertIsNotNone(modern["cpu_id"])
+            self.assertIsNotNone(modern["gpu_id"])
+
     def test_auth_csrf_and_ownership(self):
         self.assertEqual(self.client.get("/api/rigs").status_code, 401)
         rig_id = self.create()["active_id"]

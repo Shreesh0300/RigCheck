@@ -1,8 +1,12 @@
 gpu_name,manufacturer,benchmark_score,non_gaming_reason
+RTX A6000 Ada,NVIDIA,49500,Professional/Quadro
+RTX A5000 Ada,NVIDIA,42000,Professional/Quadro
+RTX A4000 Ada,NVIDIA,30500,Professional/Quadro
 RTX A5000,NVIDIA,22867,Professional/Quadro
 RTX A6000,NVIDIA,22122,Professional/Quadro
 RTX A4500,NVIDIA,21546,Professional/Quadro
 Quadro RTX 6000,NVIDIA,19692,Professional/Quadro
+RTX A2000 Ada,NVIDIA,19500,Professional/Quadro
 Quadro RTX 8000,NVIDIA,19126,Professional/Quadro
 RTX A4000,NVIDIA,18988,Professional/Quadro
 TITAN V,NVIDIA,18816,TITAN Compute
@@ -84,8 +88,8 @@ Quadro P1000,NVIDIA,4466,Professional/Quadro
 P104 100,Unknown,4450,Mining/Compute
 Citrix Indirect Display Adapter,Unknown,4447,GRID/Virtual
 Quadro M2200,NVIDIA,4342,Professional/Quadro
-FirePro W7000 Adapter,AMD,4340,Professional/Quadro
 GRID GTX P40 6,NVIDIA,4340,GRID/Virtual
+FirePro W7000 Adapter,AMD,4340,Professional/Quadro
 Quadro K4200,NVIDIA,4337,Professional/Quadro
 Barco MXRT 7500,Unknown,4319,Embedded/ISV
 GRID RTX6000P 4Q,NVIDIA,4283,GRID/Virtual
@@ -110,8 +114,8 @@ GRID K520,Unknown,3399,GRID/Virtual
 Quadro M1200,NVIDIA,3342,Professional/Quadro
 Quadro P600,NVIDIA,3324,Professional/Quadro
 Quadro K5100M,NVIDIA,3266,Professional/Quadro
-FirePro V7000,AMD,3162,Professional/Quadro
 FirePro W7170M,AMD,3162,Professional/Quadro
+FirePro V7000,AMD,3162,Professional/Quadro
 Tesla C2075,NVIDIA,3118,Datacenter/Tesla
 Tesla C2070,NVIDIA,3101,Datacenter/Tesla
 FirePro W5000,AMD,3056,Professional/Quadro
@@ -162,8 +166,8 @@ FirePro W600,AMD,1752,Professional/Quadro
 FirePro M6000 Mobility Pro,AMD,1709,Professional/Quadro
 Qualcomm Adreno 8cx Gen 3,Qualcomm,1670,Mobile SoC
 Quadro K3000M,NVIDIA,1626,Professional/Quadro
-Quadro K2000D,NVIDIA,1614,Professional/Quadro
 Quadro P400,NVIDIA,1614,Professional/Quadro
+Quadro K2000D,NVIDIA,1614,Professional/Quadro
 FirePro M4000,AMD,1597,Professional/Quadro
 FirePro M4000 Mobility Pro,AMD,1591,Professional/Quadro
 Quadro K2000,NVIDIA,1567,Professional/Quadro
@@ -175,8 +179,8 @@ Quadro P500,NVIDIA,1508,Professional/Quadro
 Quadro 4000,NVIDIA,1489,Professional/Quadro
 FirePro M40003,AMD,1364,Professional/Quadro
 Quadro K2100M,NVIDIA,1348,Professional/Quadro
-FirePro W5130M,AMD,1341,Professional/Quadro
 FireStream 9270,Unknown,1341,Professional/Quadro
+FirePro W5130M,AMD,1341,Professional/Quadro
 FirePro M5950,AMD,1314,Professional/Quadro
 Quadro 4000M,NVIDIA,1307,Professional/Quadro
 Tesla M2070 Q,NVIDIA,1306,Datacenter/Tesla
@@ -244,13 +248,13 @@ FirePro 3D V5700,AMD,547,Professional/Quadro
 Quadro 600,NVIDIA,546,Professional/Quadro
 FirePro 3D V7750,AMD,545,Professional/Quadro
 Quadro FX 2700,NVIDIA,543,Professional/Quadro
-GRID K180Q,Unknown,534,GRID/Virtual
 NVS 5200M,Unknown,534,Embedded/ISV
+GRID K180Q,Unknown,534,GRID/Virtual
 Quadro K500M,NVIDIA,480,Professional/Quadro
 FirePro 3D V3800,AMD,472,Professional/Quadro
 Quadro FX 1800M,NVIDIA,469,Professional/Quadro
-Quadro FX 3600M,NVIDIA,467,Professional/Quadro
 Quadro FX 3700M,NVIDIA,467,Professional/Quadro
+Quadro FX 3600M,NVIDIA,467,Professional/Quadro
 FirePro V5700,AMD,465,Professional/Quadro
 Qualcomm Adreno 680 GPU,Qualcomm,449,Mobile SoC
 Quadro FX 4600,NVIDIA,437,Professional/Quadro
@@ -277,19 +281,19 @@ NVS 310,Unknown,242,Embedded/ISV
 Quadro FX 5500,NVIDIA,242,Professional/Quadro
 Quadro FX 4500 X2,NVIDIA,236,Professional/Quadro
 Quadro FX 4500,NVIDIA,226,Professional/Quadro
-Mobility FireGL V5725,Unknown,219,Embedded/ISV
 Quadro FX 880M,NVIDIA,219,Professional/Quadro
+Mobility FireGL V5725,Unknown,219,Embedded/ISV
 Quadro FX 2500M,NVIDIA,218,Professional/Quadro
 Barco MXRT 1450,Unknown,206,Embedded/ISV
 Quadro NVS 290,NVIDIA,205,Professional/Quadro
 Quadro FX 770M,NVIDIA,198,Professional/Quadro
-NVS 5100M,Unknown,190,Embedded/ISV
 Quadro FX 1500,NVIDIA,190,Professional/Quadro
+NVS 5100M,Unknown,190,Embedded/ISV
+Quadro FX 380,NVIDIA,186,Professional/Quadro
 Quadro FX 1600M,NVIDIA,186,Professional/Quadro
 Quadro FX 3450/4000 SDI,NVIDIA,186,Professional/Quadro
-Quadro FX 380,NVIDIA,186,Professional/Quadro
-Barco MXRT 7100,Unknown,180,Embedded/ISV
 FireGL V3600,Unknown,180,Embedded/ISV
+Barco MXRT 7100,Unknown,180,Embedded/ISV
 FirePro 3D V3700,AMD,179,Professional/Quadro
 Quadro FX 1700M,NVIDIA,173,Professional/Quadro
 Quadro FX 1500M,NVIDIA,171,Professional/Quadro
@@ -303,24 +307,24 @@ S3 5400EW,Unknown,145,Integrated/Legacy
 Q45/Q43 Express Chipset,Intel,142,Integrated/Legacy
 NVS 2100M,Unknown,139,Embedded/ISV
 Quadro FX 380 LP,NVIDIA,136,Professional/Quadro
-FireGL V7300,Unknown,128,Embedded/ISV
 Quadro NVS 320M,NVIDIA,128,Professional/Quadro
+FireGL V7300,Unknown,128,Embedded/ISV
 Quadro FX 1400,NVIDIA,124,Professional/Quadro
 Quadro FX 380M,NVIDIA,124,Professional/Quadro
 Matrox G200e WDDM 2.0,Unknown,123,Embedded/ISV
 Qualcomm Adreno 540 GPU,Qualcomm,120,Mobile SoC
 Qualcomm Adreno 618 GPU,Qualcomm,120,Mobile SoC
 Quadro FX 1700,NVIDIA,118,Professional/Quadro
-FireMV 2260,Unknown,117,Embedded/ISV
 Mobile Intel 45 Express Chipsatzfamilie,Intel,117,Integrated/Legacy
+FireMV 2260,Unknown,117,Embedded/ISV
 FireGL V7200,Unknown,116,Embedded/ISV
-FireGL V5200,Unknown,115,Embedded/ISV
 NVS 3100M,Unknown,115,Embedded/ISV
-NVS 300,Unknown,114,Embedded/ISV
+FireGL V5200,Unknown,115,Embedded/ISV
 Quadro FX 560,NVIDIA,114,Professional/Quadro
+NVS 300,Unknown,114,Embedded/ISV
 FirePro 2260,AMD,113,Professional/Quadro
-FireGL V7350,Unknown,111,Embedded/ISV
 Quadro FX 570M,NVIDIA,111,Professional/Quadro
+FireGL V7350,Unknown,111,Embedded/ISV
 Quadro FX 370 LP,NVIDIA,108,Professional/Quadro
 Quadro FX 3400/4400,NVIDIA,104,Professional/Quadro
 FireGL V3400,Unknown,103,Embedded/ISV
@@ -329,9 +333,9 @@ Quadro FX Go1400,NVIDIA,102,Professional/Quadro
 Quadro FX 4000,NVIDIA,101,Professional/Quadro
 Quadro NVS 130M,NVIDIA,97,Professional/Quadro
 Matrox G200eW3 WDDM 2.0,Unknown,94,Embedded/ISV
-FireGL V5100,Unknown,93,Embedded/ISV
 Quadro FX 370M,NVIDIA,93,Professional/Quadro
 Quadro NVS 150M,NVIDIA,93,Professional/Quadro
+FireGL V5100,Unknown,93,Embedded/ISV
 Quadro FX 360M,NVIDIA,87,Professional/Quadro
 Quadro FX 350,NVIDIA,86,Professional/Quadro
 FireGL V3200,Unknown,85,Embedded/ISV
@@ -346,22 +350,22 @@ FireMV 2450,Unknown,74,Embedded/ISV
 FireGL V7100,Unknown,72,Embedded/ISV
 FireGL V3300,Unknown,71,Embedded/ISV
 Quadro NVS 420,NVIDIA,70,Professional/Quadro
-FireGL V3350,Unknown,69,Embedded/ISV
 Quadro FX 3000,NVIDIA,69,Professional/Quadro
+FireGL V3350,Unknown,69,Embedded/ISV
+Matrox G200eR WDDM 2.0,Unknown,68,Embedded/ISV
 B43 Express Chipset,Intel,68,Integrated/Legacy
 G45/G43/G41 Express Chipset,Intel,68,Integrated/Legacy
-Matrox G200eR WDDM 2.0,Unknown,68,Embedded/ISV
 Quadro NVS 135M,NVIDIA,67,Professional/Quadro
 Quadro FX 550,NVIDIA,64,Professional/Quadro
 Quadro NVS 450,NVIDIA,64,Professional/Quadro
 MOBILITY FireGL V3200,Unknown,62,Embedded/ISV
-FireGL X1,Unknown,59,Embedded/ISV
 Matrox G200e WDDM 1.2,Unknown,59,Embedded/ISV
-Express Chipset Q45/Q43,Intel,58,Integrated/Legacy
+FireGL X1,Unknown,59,Embedded/ISV
 Mobile Intel 965 Express,Intel,58,Integrated/Legacy
+Express Chipset Q45/Q43,Intel,58,Integrated/Legacy
 Express Chipset G41,Intel,57,Integrated/Legacy
-G41 Express Chipsatz,Intel,57,Integrated/Legacy
 Q45/Q43 Express Chipsatz,Intel,57,Integrated/Legacy
+G41 Express Chipsatz,Intel,57,Integrated/Legacy
 FireGL V3100,Unknown,53,Embedded/ISV
 Matrox G200eh WDDM 1.2,Unknown,52,Embedded/ISV
 FirePro 2450,AMD,51,Professional/Quadro
@@ -370,100 +374,100 @@ Quadro NVS 140M,NVIDIA,49,Professional/Quadro
 Quadro NVS 110M,NVIDIA,48,Professional/Quadro
 Quadro NVS 120M,NVIDIA,47,Professional/Quadro
 FireMV 2250,Unknown,46,Embedded/ISV
-Matrox G200eh WDDM 2.0,Unknown,45,Embedded/ISV
-Matrox G200eR WDDM 1.2,Unknown,45,Embedded/ISV
-Mobile Intel 4 Express Chipsatzfamilie,Intel,45,Integrated/Legacy
-Mobile Intel serie 4 Express,Intel,45,Integrated/Legacy
-MOBILITY FireGL V5200,Unknown,45,Embedded/ISV
 Quadro FX 350M,NVIDIA,45,Professional/Quadro
+MOBILITY FireGL V5200,Unknown,45,Embedded/ISV
+Mobile Intel serie 4 Express,Intel,45,Integrated/Legacy
+Mobile Intel 4 Express Chipsatzfamilie,Intel,45,Integrated/Legacy
+Matrox G200eR WDDM 1.2,Unknown,45,Embedded/ISV
+Matrox G200eh WDDM 2.0,Unknown,45,Embedded/ISV
 Matrox M9138 LP PCIe x16,Unknown,42,Embedded/ISV
 Mobile Intel 45 Express,Intel,42,Integrated/Legacy
 Matrox G200eh,Unknown,41,Embedded/ISV
 MOBILITY FIREGL T2,Unknown,41,Embedded/ISV
-Matrox G200eW,Unknown,40,Embedded/ISV
 S3 Chrome 430 ULP,Unknown,40,Integrated/Legacy
-Mobile Intel famiglia Express Chipset 45,Intel,39,Integrated/Legacy
+Matrox G200eW,Unknown,40,Embedded/ISV
 Quadro NVS 285,NVIDIA,39,Professional/Quadro
+Mobile Intel famiglia Express Chipset 45,Intel,39,Integrated/Legacy
 Quadro NVS 285 128MB,NVIDIA,38,Professional/Quadro
 Quadro NVS 440,NVIDIA,38,Professional/Quadro
 Matrox G200eR,Unknown,37,Embedded/ISV
 FireMV 2200 PCIe,Unknown,36,Embedded/ISV
 Quadro FX 1100,NVIDIA,36,Professional/Quadro
 MOBILITY FIREGL T2/T2e,Unknown,34,Embedded/ISV
-Quadro FX 1000,NVIDIA,34,Professional/Quadro
 Quadro FX 1300,NVIDIA,34,Professional/Quadro
+Quadro FX 1000,NVIDIA,34,Professional/Quadro
 S3 Chrome S27 DDR3,Unknown,33,Integrated/Legacy
-Matrox M9148 LP PCIe x16,Unknown,32,Embedded/ISV
 Red Hat QXL controller,Unknown,32,Integrated/Legacy
+Matrox M9148 LP PCIe x16,Unknown,32,Embedded/ISV
 FireGL T2 128,Unknown,31,Embedded/ISV
 Matrox M9128 LP PCIe x16,Unknown,29,Embedded/ISV
 MOBILITY FireGL V5250,Unknown,27,Embedded/ISV
-Matrox M9120 Plus LP PCIe x16,Unknown,26,Embedded/ISV
 Matrox M9125 PCIe x16,Unknown,26,Embedded/ISV
+Matrox M9120 Plus LP PCIe x16,Unknown,26,Embedded/ISV
 PHDGD Sapphire GR for Mobile Intel 965,Intel,26,Integrated/Legacy
-Mobile Intel 965 Express Chipsatzfamilie,Intel,24,Integrated/Legacy
 Quadro NVS 210S,NVIDIA,24,Professional/Quadro
+Mobile Intel 965 Express Chipsatzfamilie,Intel,24,Integrated/Legacy
 Matrox M9140 LP PCIe x16,Unknown,23,Embedded/ISV
 Quadro NVS 210S / GeForce 6150LE,NVIDIA,21,Professional/Quadro
 Matrox M9120 PCIe x16,Unknown,20,Embedded/ISV
-Quadro FX 2000,NVIDIA,18,Professional/Quadro
 S3 Chrome S25 DDR2,Unknown,18,Integrated/Legacy
+Quadro FX 2000,NVIDIA,18,Professional/Quadro
 Quadro FX 500/600 PCI,NVIDIA,14,Professional/Quadro
 FireMV 2400 PCIe,Unknown,11,Embedded/ISV
-Familia Intel Q33 Express Chipset,Intel,10,Integrated/Legacy
 MOBILITY IGP 9000/9100,Unknown,10,Integrated/Legacy
-Matrox Parhelia 256MB,Unknown,9,Embedded/ISV
+Familia Intel Q33 Express Chipset,Intel,10,Integrated/Legacy
 VIA Chrome9 HD IGP,Unknown,9,Integrated/Legacy
-82945G Express Chipsatzfamilie,Intel,8,Integrated/Legacy
+Matrox Parhelia 256MB,Unknown,9,Embedded/ISV
 Mobile Intel 965 Express BR 0907 0461 v1839,Intel,8,Integrated/Legacy
-MOBILITY RADEON 9000 IGP,AMD,8,Integrated/Legacy
-Quadro FX 500/FX 600,NVIDIA,8,Professional/Quadro
+82945G Express Chipsatzfamilie,Intel,8,Integrated/Legacy
 Quadro NVS 280 PCI,NVIDIA,8,Professional/Quadro
-US15 Embedded Media and Controller,Intel,7,Integrated/Legacy
+Quadro FX 500/FX 600,NVIDIA,8,Professional/Quadro
+MOBILITY RADEON 9000 IGP,AMD,8,Integrated/Legacy
 Matrox Millennium P690 Plus LP PCIe x16,Unknown,7,Embedded/ISV
-Matrox Parhelia APVe,Unknown,6,Embedded/ISV
-Mobile Intel 945GM Express,Intel,6,Integrated/Legacy
-MOBILITY RADEON 7000 IGP,AMD,6,Integrated/Legacy
-MOBILITY RADEON 9000/9100 IGP,AMD,6,Integrated/Legacy
-Quadro 280 NVS PCIe,NVIDIA,6,Professional/Quadro
-Quadro NVS 55/280 PCI,NVIDIA,6,Professional/Quadro
+US15 Embedded Media and Controller,Intel,7,Integrated/Legacy
 IGP 350M,AMD,6,Integrated/Legacy
-82865G Controller,Intel,5,Integrated/Legacy
+Quadro NVS 55/280 PCI,NVIDIA,6,Professional/Quadro
+Quadro 280 NVS PCIe,NVIDIA,6,Professional/Quadro
+MOBILITY RADEON 9000/9100 IGP,AMD,6,Integrated/Legacy
+MOBILITY RADEON 7000 IGP,AMD,6,Integrated/Legacy
+Mobile Intel 945GM Express,Intel,6,Integrated/Legacy
+Matrox Parhelia APVe,Unknown,6,Embedded/ISV
 915G/915GV/910GL Embedded Controller Functio,Intel,5,Integrated/Legacy
-945G Embedded Chipset Function 0,Intel,5,Integrated/Legacy
-Matrox Millennium P650 PCIe 128,Unknown,5,Embedded/ISV
-Mobile Intel 945GM/GU Express,Intel,5,Integrated/Legacy
-MOBILITY FIREGL 7800,Unknown,5,Embedded/ISV
+82865G Controller,Intel,5,Integrated/Legacy
 Quadro2 MXR/EX,NVIDIA,5,Other-Professional
+MOBILITY FIREGL 7800,Unknown,5,Embedded/ISV
+Mobile Intel 945GM/GU Express,Intel,5,Integrated/Legacy
+Matrox Millennium P650 PCIe 128,Unknown,5,Embedded/ISV
+945G Embedded Chipset Function 0,Intel,5,Integrated/Legacy
 9100 IGP,AMD,5,Integrated/Legacy
 VIA/S3G UniChrome Pro IGP,Unknown,5,Integrated/Legacy
-Dell 8200,Unknown,4,Other-Professional
 865 Embedded Controller,Intel,4,Integrated/Legacy
-IGP 320,AMD,4,Integrated/Legacy
-IGP 320M,AMD,4,Integrated/Legacy
+Dell 8200,Unknown,4,Other-Professional
 VIA Chrome9 HC IGP,Unknown,4,Integrated/Legacy
-VIA Chrome9 HC IGP Family,Unknown,4,Integrated/Legacy
+IGP 320M,AMD,4,Integrated/Legacy
+IGP 320,AMD,4,Integrated/Legacy
 VIA Chrome9 HC IGP Family WDDM,Unknown,4,Integrated/Legacy
+VIA Chrome9 HC IGP Family,Unknown,4,Integrated/Legacy
 VIA/S3G UniChrome IGP,Unknown,4,Integrated/Legacy
-82845G/GL Controller,Intel,3,Integrated/Legacy
-82845G/GL/GE/PE/GV Controller,Intel,3,Integrated/Legacy
-946GZ Embedded Chipset Function 0,Intel,3,Integrated/Legacy
-Matrox Parhelia 128MB,Unknown,3,Embedded/ISV
 MOBILITY RADEON 9100 IGP,AMD,3,Integrated/Legacy
-IGP 340M,AMD,3,Integrated/Legacy
+946GZ Embedded Chipset Function 0,Intel,3,Integrated/Legacy
+82845G/GL/GE/PE/GV Controller,Intel,3,Integrated/Legacy
+82845G/GL Controller,Intel,3,Integrated/Legacy
+Matrox Parhelia 128MB,Unknown,3,Embedded/ISV
 IGP 345M,AMD,3,Integrated/Legacy
-S3 Inc. Savage4,Unknown,3,Integrated/Legacy
-VIA Chrome9 HC IGP WDDM,Unknown,3,Integrated/Legacy
-VIA Chrome9 HC IGP WDDM 1.1,Unknown,3,Integrated/Legacy
-VIA Chrome9 HC3 IGP,Unknown,3,Integrated/Legacy
+IGP 340M,AMD,3,Integrated/Legacy
 VIA/S3G DeltaChrome IGP,Unknown,3,Integrated/Legacy
-Dell 8100,Unknown,2,Other-Professional
+VIA Chrome9 HC3 IGP,Unknown,3,Integrated/Legacy
+VIA Chrome9 HC IGP WDDM 1.1,Unknown,3,Integrated/Legacy
+VIA Chrome9 HC IGP WDDM,Unknown,3,Integrated/Legacy
+S3 Inc. Savage4,Unknown,3,Integrated/Legacy
 82845G Controller,Intel,2,Integrated/Legacy
-Extreme Controller,Intel,2,Integrated/Legacy
-Mobile Intel 915GM/GMS/910GML Express,Intel,2,Integrated/Legacy
-Mobile Intel 945 Express,Intel,2,Integrated/Legacy
-Quadro NVS 280 SD,NVIDIA,2,Professional/Quadro
+Dell 8100,Unknown,2,Other-Professional
 IGP 34xM,AMD,2,Integrated/Legacy
+Quadro NVS 280 SD,NVIDIA,2,Professional/Quadro
+Mobile Intel 945 Express,Intel,2,Integrated/Legacy
+Mobile Intel 915GM/GMS/910GML Express,Intel,2,Integrated/Legacy
+Extreme Controller,Intel,2,Integrated/Legacy
 S3 SuperSavage/IXC 1014,Unknown,2,Integrated/Legacy
 VIA Chrome9 HC IGP Prerelease WDDM 1.1,Unknown,2,Integrated/Legacy
 VIA Chrome9 HCM IGP,Unknown,2,Integrated/Legacy

@@ -3070,7 +3070,6 @@ Intel Atom Z3770,Atom Z3770,Intel,738,4,4.0,UTFCBGA1380,Laptop
 AMD Athlon Dual Core 5600B,Athlon Dual Core 5600B,Intel,737,2,65.0,AM2+,Desktop
 Athlon 64 Dual Core 3800+,Athlon 64 Dual Core 3800+,Intel,736,2,35.0,unknown,Unknown
 MT8696,MT8696,Unknown,736,4,,unknown,Mobile/Embedded
-AMD Athlon Dual Core 4850e,Athlon Dual Core 4850e,Intel,735,2,45.0,AM2,Desktop
 AC8257V/WAB,AC8257V/WAB,Unknown,735,8,,unknown,Unknown
 Qualcomm APQ 8084 (Flattened Device Tree),Qualcomm APQ 8084 (Flattened Device Tree),Unknown,734,4,,unknown,Mobile/Embedded
 Spreadtrum SC9853I-IA,Spreadtrum SC9853I IA,Unknown,734,8,,unknown,Mobile/Embedded
@@ -3127,7 +3126,6 @@ AMD Athlon Dual Core 4450B,Athlon Dual Core 4450B,Intel,684,2,45.0,AM2+,Desktop
 AMD Turion II Neo K685 Dual-Core,Turion II Neo K685 Dual Core,Intel,684,2,15.0,BGA812,Laptop
 AMD A4-3300M APU,A4 3300M APU,AMD,683,2,65.0,FM1,Laptop
 AMD Opteron 175,Opteron 175,AMD,682,2,110.0,939,Server
-Athlon Dual Core 4450e,Athlon Dual Core 4450e,Intel,681,2,45.0,AM2,Desktop
 Intel Core2 Duo L7800,Core2 Duo L7800,Intel,680,2,,unknown,Unknown
 Intel Pentium D 950,Pentium D 950,Intel,679,2,130.0,PLGA775,Desktop
 AMD Athlon II Dual-Core M340,Athlon II Dual Core M340,Intel,676,2,35.0,unknown,Unknown
@@ -3193,7 +3191,6 @@ AMD Athlon 64 X2 QL-64,Athlon 64 X2 QL 64,AMD,622,2,35.0,S1,Laptop
 Intel Atom Z3745,Atom Z3745,Intel,621,4,4.0,UTFCBGA1380,Laptop
 AMD GX-212JC SOC,GX 212JC SOC,AMD,619,2,6.0,FT3b,Laptop
 MT6795MM,MT6795MM,Unknown,618,8,,unknown,Mobile/Embedded
-AMD Athlon Dual Core 4050e,Athlon Dual Core 4050e,Intel,616,2,45.0,AM2,Desktop
 Intel Celeron 877,Celeron 877,Intel,615,2,17.0,BGA1023,Laptop
 Intel Atom Z3740D,Atom Z3740D,Intel,614,4,4.4,UTFCBGA1380,Laptop
 MediaTek MT6761V/WBB,MediaTek MT6761V/WBB,Unknown,613,4,,unknown,Mobile/Embedded
@@ -3314,7 +3311,6 @@ Intel Pentium T2370,Pentium T2370,Intel,500,2,35.0,PPGA478,Laptop
 AMD Sempron 150,Sempron 150,AMD,498,1,45.0,AM3,Desktop
 Intel Core Duo T2700,Duo T2700,Intel,498,2,31.0,BGA479,Laptop
 Intel Pentium D 940,Pentium D 940,Intel,498,2,130.0,PLGA775,Desktop
-AMD Turion X2 Dual Core Mobile RM-70,Turion X2 Dual Core Mobile RM 70,Intel,497,2,31.0,S1,Laptop
 MediaTek MT6735,MediaTek MT6735,Unknown,497,4,,unknown,Mobile/Embedded
 Intel Core2 Duo T5270,Core2 Duo T5270,Intel,496,2,35.0,PGA478,Laptop
 MT8735,MT8735,Unknown,495,4,,unknown,Mobile/Embedded
@@ -3818,3 +3814,120 @@ Intel Pentium 4 1400MHz,Pentium 4 1400MHz,Intel,83,1,54.7,PGA423,Desktop
 Intel Pentium 4 1500MHz,Pentium 4 1500MHz,Intel,81,1,57.8,PGA423,Desktop
 VIA Eden 1000MHz,VIA Eden 1000MHz,Unknown,80,1,5.0,NanoBGA2,Laptop
 Intel Pentium 4 1300MHz,Pentium 4 1300MHz,Intel,77,1,51.6,PGA423,Desktop
+AMD Ryzen 9 9950X3D,Ryzen 9 9950X3D,AMD,70098,16,,,Desktop
+AMD Ryzen 7 9800X3D,Ryzen 7 9800X3D,AMD,50692,8,,,Desktop
+Intel Core Ultra 7 265,Ultra 7 265,Intel,48303,20,,,Desktop
+Intel Core i9-14900HX,i9 14900HX,Intel,43465,24,,,Laptop
+Intel Core i9-13900HX,i9 13900HX,Intel,41342,24,,,Laptop
+Intel Core i7-14700HX,i7 14700HX,Intel,36296,20,,,Laptop
+AMD Ryzen AI 9 HX 370,Ryzen AI 9 HX 370,AMD,34900,12,,,Laptop
+Intel Core Ultra 9 285H,Ultra 9 285H,Intel,34248,16,,,Laptop
+Intel Core i7-14650HX,i7 14650HX,Intel,33225,16,,,Laptop
+Intel Core i7-13700HX,i7 13700HX,Intel,31514,16,,,Laptop
+AMD Ryzen 7 8700G,Ryzen 7 8700G,AMD,31000,8,,,Desktop
+Intel Core i7-13650HX,i7 13650HX,Intel,30825,14,,,Laptop
+Intel Core Ultra 7 255H,Ultra 7 255H,Intel,30753,16,,,Laptop
+AMD Ryzen AI 9 365,Ryzen AI 9 365,AMD,30300,10,,,Laptop
+AMD Ryzen 9 8945HS,Ryzen 9 8945HS,AMD,29100,8,,,Laptop
+Intel Core Ultra 9 185H,Ultra 9 185H,Intel,28910,16,,,Laptop
+Intel Core i5-14500HX,i5 14500HX,Intel,28558,14,,,Laptop
+AMD Ryzen 7 8845HS,Ryzen 7 8845HS,AMD,28250,8,,,Laptop
+Intel Core Ultra 5 225H,Ultra 5 225H,Intel,28122,14,,,Laptop
+Intel Core i5-13500HX,i5 13500HX,Intel,27357,14,,,Laptop
+Intel Core i9-13900H,i9 13900H,Intel,27089,14,,,Laptop
+AMD Ryzen 5 7500F,Ryzen 5 7500F,AMD,26487,6,,,Desktop
+AMD Ryzen 5 8600G,Ryzen 5 8600G,AMD,25150,6,,,Desktop
+Intel Core Ultra 7 155H,Ultra 7 155H,Intel,24391,16,,,Laptop
+Intel Core i5-13450HX,i5 13450HX,Intel,24272,10,,,Laptop
+Intel Core i7-13620H,i7 13620H,Intel,23094,10,,,Laptop
+AMD Ryzen 5 8645HS,Ryzen 5 8645HS,AMD,22706,6,,,Laptop
+AMD Ryzen 7 7435HS,Ryzen 7 7435HS,AMD,22631,8,,,Laptop
+AMD Ryzen 7 7735HS,Ryzen 7 7735HS,AMD,22195,8,,,Laptop
+AMD Ryzen 7 7735U,Ryzen 7 7735U,AMD,20030,8,,,Laptop
+Intel Core Ultra 5 125H,Ultra 5 125H,Intel,19860,14,,,Laptop
+Intel Core Ultra 7 258V,Ultra 7 258V,Intel,18888,8,,,Laptop
+Intel Core Ultra 5 226V,Ultra 5 226V,Intel,17947,8,,,Laptop
+Intel Core i5-12450HX,i5 12450HX,Intel,17585,8,,,Laptop
+Intel Core i5-13420H,i5 13420H,Intel,16711,8,,,Laptop
+AMD Ryzen 5 7520U,Ryzen 5 7520U,AMD,8900,4,,,Laptop
+AMD Threadripper 7980X,Threadripper 7980X,AMD,108540,64,,,Desktop
+AMD Threadripper PRO 5995WX,Threadripper PRO 5995WX,AMD,90230,64,,,Desktop
+AMD Threadripper 7970X,Threadripper 7970X,AMD,90200,32,,,Desktop
+AMD Threadripper 3990X,Threadripper 3990X,AMD,81444,64,,,Desktop
+AMD Threadripper 7960X,Threadripper 7960X,AMD,77340,24,,,Desktop
+AMD Ryzen 9 9950X,Ryzen 9 9950X,AMD,65123,16,,,Desktop
+AMD Ryzen 9 7950X,Ryzen 9 7950X,AMD,63489,16,,,Desktop
+AMD Threadripper PRO 5975WX,Threadripper PRO 5975WX,AMD,62750,32,,,Desktop
+AMD Ryzen 9 7950X3D,Ryzen 9 7950X3D,AMD,62710,16,,,Desktop
+Intel Core i9-14900KS,i9 14900KS,Intel,62340,24,,,Desktop
+Intel Core i9-13900KS,i9 13900KS,Intel,60120,24,,,Desktop
+Intel Core i9-14900K,i9 14900K,Intel,59180,24,,,Desktop
+Intel Core i9-13900K,i9 13900K,Intel,58942,24,,,Desktop
+Intel Core i9-14900KF,i9 14900KF,Intel,58920,24,,,Desktop
+Intel Core i9-13900KF,i9 13900KF,Intel,58620,24,,,Desktop
+AMD Ryzen 9 9900X,Ryzen 9 9900X,AMD,56842,12,,,Desktop
+AMD Threadripper 3970X,Threadripper 3970X,AMD,56420,32,,,Desktop
+Intel Core Ultra 9 285K,Ultra 9 285K,Intel,55840,24,,,Desktop
+Apple M2 Ultra,M2 Ultra,Apple,53480,24,,,Laptop
+AMD Ryzen 9 7900X,Ryzen 9 7900X,AMD,52543,12,,,Desktop
+Intel Core i7-14700K,i7 14700K,Intel,52480,20,,,Desktop
+Intel Core i7-14700KF,i7 14700KF,Intel,52120,20,,,Desktop
+AMD Ryzen 9 7945HX,Ryzen 9 7945HX,AMD,51280,16,,,Laptop
+Intel Core i9-14900,i9 14900,Intel,51250,24,,,Desktop
+AMD Ryzen 9 7900X3D,Ryzen 9 7900X3D,AMD,51230,12,,,Desktop
+Intel Core i9-14900F,i9 14900F,Intel,50980,24,,,Desktop
+Intel Core i9-13900,i9 13900,Intel,49210,24,,,Desktop
+Intel Core i9-13900F,i9 13900F,Intel,48890,24,,,Desktop
+AMD Ryzen 9 7900,Ryzen 9 7900,AMD,46890,12,,,Desktop
+AMD Threadripper 3960X,Threadripper 3960X,AMD,46810,24,,,Desktop
+Intel Core i7-13700K,i7 13700K,Intel,46352,16,,,Desktop
+Apple M1 Ultra,M1 Ultra,Apple,46312,20,,,Laptop
+Intel Core i7-13700KF,i7 13700KF,Intel,46010,16,,,Desktop
+Intel Core i7-14700,i7 14700,Intel,43280,20,,,Desktop
+Intel Core i7-14700F,i7 14700F,Intel,42960,20,,,Desktop
+Intel Core Ultra 7 265K,Ultra 7 265K,Intel,42680,20,,,Desktop
+Intel Core i7-13700,i7 13700,Intel,39870,16,,,Desktop
+Intel Core i7-13700F,i7 13700F,Intel,39540,16,,,Desktop
+Intel Core i5-13600K,i5 13600K,Intel,38614,14,,,Desktop
+Intel Core i5-13600KF,i5 13600KF,Intel,38280,14,,,Desktop
+Intel Core i5-14600K,i5 14600K,Intel,38240,14,,,Desktop
+Intel Core i5-14600KF,i5 14600KF,Intel,37920,14,,,Desktop
+AMD Ryzen 7 9700X,Ryzen 7 9700X,AMD,36740,8,,,Desktop
+Apple M4 Max,M4 Max,Apple,36560,16,,,Laptop
+AMD Ryzen 7 7700X,Ryzen 7 7700X,AMD,36190,8,,,Desktop
+AMD Ryzen 7 7800X3D,Ryzen 7 7800X3D,AMD,34825,8,,,Desktop
+AMD Ryzen 7 7700,Ryzen 7 7700,AMD,32450,8,,,Desktop
+Apple M3 Max,M3 Max,Apple,31420,16,,,Laptop
+Intel Core i5-14600,i5 14600,Intel,30850,14,,,Desktop
+Intel Core Ultra 5 245K,Ultra 5 245K,Intel,30250,14,,,Desktop
+Intel Core i5-13600,i5 13600,Intel,30120,14,,,Desktop
+AMD Ryzen 5 7600X,Ryzen 5 7600X,AMD,28648,6,,,Desktop
+Apple M2 Max,M2 Max,Apple,28620,12,,,Laptop
+AMD Ryzen 7 7840HS,Ryzen 7 7840HS,AMD,28320,8,,,Laptop
+AMD Ryzen 5 9600X,Ryzen 5 9600X,AMD,28150,6,,,Desktop
+Apple M4 Pro,M4 Pro,Apple,26890,14,,,Laptop
+Intel Core i5-14400,i5 14400,Intel,26480,10,,,Desktop
+AMD Ryzen 5 7600,Ryzen 5 7600,AMD,26270,6,,,Desktop
+Intel Core i5-14400F,i5 14400F,Intel,26180,10,,,Desktop
+Intel Core i5-13400,i5 13400,Intel,25640,10,,,Desktop
+Intel Core i5-13400F,i5 13400F,Intel,25360,10,,,Desktop
+Intel Core i7-13700H,i7 13700H,Intel,25120,14,,,Laptop
+Apple M1 Max,M1 Max,Apple,24498,10,,,Laptop
+Apple M3 Pro,M3 Pro,Apple,22810,12,,,Laptop
+Apple M2 Pro,M2 Pro,Apple,21710,12,,,Laptop
+Apple M1 Pro,M1 Pro,Apple,21448,10,,,Laptop
+Intel Core i5-13500H,i5 13500H,Intel,20850,12,,,Laptop
+AMD Ryzen 5 7535HS,Ryzen 5 7535HS,AMD,18950,6,,,Laptop
+Apple M4,M4,Apple,18240,10,,,Laptop
+AMD Ryzen 5 6600H,Ryzen 5 6600H,AMD,18240,6,,,Laptop
+Apple M3,M3,Apple,16258,8,,,Laptop
+Apple M2,M2,Apple,15528,8,,,Laptop
+Apple M1,M1,Apple,14762,8,,,Laptop
+Intel Core i3-14100,i3 14100,Intel,14320,4,,,Desktop
+Intel Core i3-14100F,i3 14100F,Intel,14150,4,,,Desktop
+Intel Core i3-13100,i3 13100,Intel,13180,4,,,Desktop
+Intel Core i3-13100F,i3 13100F,Intel,12980,4,,,Desktop
+AMD FX-8350,FX 8350,AMD,7900,8,,,Desktop
+AMD FX-6300,FX 6300,AMD,4812,6,,,Desktop
+AMD A10-7850K,A10 7850K,AMD,4148,4,,,Desktop
+AMD FX-4300,FX 4300,AMD,3580,4,,,Desktop

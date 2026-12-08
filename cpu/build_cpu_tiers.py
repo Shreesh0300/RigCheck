@@ -115,10 +115,15 @@ def infer_manufacturer(name: str) -> str:
 
 
 def strip_clock_suffix(name: str) -> str:
-    """Strips clock suffixes like ' @ 2.60GHz' from CPU names."""
+    """Strips clock suffixes, trademark noise, and Windows generation prefixes from CPU names."""
     if not isinstance(name, str):
         return ""
-    return re.sub(r"\s*@\s*[\d\.]+\s*[Gg][Hh][Zz].*$", "", name).strip()
+    cleaned = re.sub(r"[®™]|\(\s*(?:r|tm)\s*\)", " ", name, flags=re.IGNORECASE)
+    cleaned = re.sub(r"^\d+(?:st|nd|rd|th)\s+gen\b", "", cleaned, flags=re.IGNORECASE).strip()
+    cleaned = re.sub(r"\s+w/\s+radeon.*$", "", cleaned, flags=re.IGNORECASE).strip()
+    cleaned = re.sub(r"\s*@\s*[\d\.]+\s*[Gg][Hh][Zz].*$", "", cleaned).strip()
+    cleaned = re.sub(r"\s*\(\s*[\d\.]+\s*[GgMm][Hh][Zz]\s*\)\s*$", "", cleaned).strip()
+    return re.sub(r"\s{2,}", " ", cleaned).strip()
 
 
 def normalize_cpu_name(raw: str) -> str:
@@ -143,19 +148,35 @@ def build_master() -> pd.DataFrame:
     print("═" * 70)
 
     src_path = PROJECT_ROOT / "CPU_benchmark_v4.csv"
-    df = pd.read_csv(src_path, on_bad_lines="skip")
+    df_base = pd.read_csv(src_path, on_bad_lines="skip")
+    df_base["_source_priority"] = 0
 
+    frames = [df_base]
+    for priority, rel_name in ((1, "CPU_benchmarks_supplement.csv"), (2, "CPU_benchmarks.csv")):
+        sup_path = CPU_DIR / rel_name
+        if sup_path.exists():
+            sup = pd.read_csv(sup_path, on_bad_lines="skip")
+            if "benchmark_score" in sup.columns and "cpuMark" not in sup.columns:
+                sup["cpuMark"] = sup["benchmark_score"]
+            for col in ("TDP", "socket"):
+                if col not in sup.columns:
+                    sup[col] = pd.NA
+            sup["_source_priority"] = priority
+            frames.append(sup)
+
+    df = pd.concat(frames, ignore_index=True)
     df["cpuMark"] = pd.to_numeric(df["cpuMark"], errors="coerce")
     df = df.dropna(subset=["cpuMark"])
     df["cpuName"] = df["cpuName"].astype(str).str.strip()
 
-    print(f"  Benchmark rows (after clean) : {len(df)}")
+    print(f"  Benchmark rows (combined)    : {len(df)}")
 
-    # Deduplicate: keep highest score per CPU name (stripped of clock suffix)
+    # Deduplicate: preserve baseline v4 scores on overlaps, add missing modern CPUs from supplement/CPU_benchmarks
     df["clean_canonical_name"] = df["cpuName"].apply(strip_clock_suffix)
+    df["_dedupe_key"] = df["clean_canonical_name"].apply(lambda x: normalize_cpu_name(x).lower())
     df = (
-        df.sort_values("cpuMark", ascending=False)
-          .drop_duplicates(subset=["clean_canonical_name"], keep="first")
+        df.sort_values(["_source_priority", "cpuMark"], ascending=[True, False])
+          .drop_duplicates(subset=["_dedupe_key"], keep="first")
     )
 
     # Normalize name

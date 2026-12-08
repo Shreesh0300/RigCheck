@@ -8,13 +8,13 @@
 
 | Metric | Value |
 |---|---|
-| Total GPU rows | 2270 |
-| Unique GPU names | 2270 |
+| Total GPU rows | 2182 |
+| Unique GPU names | 2182 |
 | Duplicate rows | 0 |
-| Missing VRAM | 1712/2270 (75.4%) |
-| Missing Release Year | 0/2270 (0.0%) |
-| Missing API Score | 1635/2270 (72.0%) |
-| Missing Manufacturer | 216/2270 (9.5%) |
+| Missing VRAM | 1624/2182 (74.4%) |
+| Missing Release Year | 0/2182 (0.0%) |
+| Missing API Score | 1546/2182 (70.9%) |
+| Missing Manufacturer | 214/2182 (9.8%) |
 
 > **Note:** `release_year` is sourced from `GPU_benchmarks_v7.csv testDate`
 > which covers 100% of rows. Any missing values are entries where the
@@ -25,7 +25,7 @@
 ## 2. Missing Data Analysis
 
 ### VRAM
-- **1712/2270 (75.4%)** GPUs are missing VRAM data.
+- **1624/2182 (74.4%)** GPUs are missing VRAM data.
 - Root cause: `All_GPUs.csv` uses a multiline CSV format that is difficult
   to parse cleanly with `pd.read_csv`. Only rows that survived parsing and
   matched on `gpu_name` received VRAM values.
@@ -34,11 +34,11 @@
   multiline parser.
 
 ### Release Year
-- **0/2270 (0.0%)** GPUs are missing release year.
+- **0/2182 (0.0%)** GPUs are missing release year.
 - Most zeros come from GRID/Virtual entries which have no commercial release.
 
 ### API Score
-- **1635/2270 (72.0%)** GPUs are missing a composite API score.
+- **1546/2182 (70.9%)** GPUs are missing a composite API score.
 - `GPU_scores_graphicsAPIs.csv` only covers 1,213 GPU variants.
   Most legacy and mobile GPUs are absent.
 
@@ -48,14 +48,14 @@
 
 | Category | Count | Percentage |
 |---|---|---|
-| Estimated gaming GPUs | 1796 | 79.1% |
-| Non-gaming / professional / datacenter | 474 | 20.9% |
+| Estimated gaming GPUs | 1704 | 78.1% |
+| Non-gaming / professional / datacenter | 478 | 21.9% |
 
 ### Non-Gaming Breakdown
 
 | Category | Count |
 |---|---|
-| Professional/Quadro | 264 |
+| Professional/Quadro | 268 |
 | Embedded/ISV | 81 |
 | Integrated/Legacy | 70 |
 | GRID/Virtual | 23 |
@@ -79,11 +79,11 @@
 
 | Tier | GPU Count | % of Total |
 |---|---|---|
-| S | 228 | 10.0% |
-| A | 454 | 20.0% |
-| B | 681 | 30.0% |
-| C | 568 | 25.0% |
-| D | 339 | 14.9% |
+| S | 219 | 10.0% |
+| A | 436 | 20.0% |
+| B | 655 | 30.0% |
+| C | 546 | 25.0% |
+| D | 326 | 14.9% |
 
 ### Top 10 per Tier
 
@@ -91,80 +91,80 @@
 
 | GPU Name | Benchmark Score | Manufacturer |
 |---|---|---|
-| RTX 3090 Ti | 29094 | NVIDIA |
-| RTX 3080 Ti | 26887 | NVIDIA |
-| RTX 3090 | 26395 | NVIDIA |
-| RX 6900 XT | 25458 | AMD |
-| RTX 3080 | 24853 | NVIDIA |
-| RTX 3070 Ti | 23367 | NVIDIA |
-| RX 6800 XT | 23364 | AMD |
-| RTX A5000 | 22867 | NVIDIA |
-| RTX A6000 | 22122 | NVIDIA |
-| RTX 3070 | 22093 | NVIDIA |
+| RTX 5090 | 64000 | NVIDIA |
+| RTX 5080 | 52000 | NVIDIA |
+| RTX 6000 Ada | 52000 | NVIDIA |
+| RTX A6000 Ada | 49500 | NVIDIA |
+| RTX 5070 Ti | 46000 | NVIDIA |
+| RTX A5000 Ada | 42000 | NVIDIA |
+| PRO W7900 | 41000 | AMD |
+| RTX 5070 | 40000 | NVIDIA |
+| RTX 4090 | 39819 | NVIDIA |
+| RTX 5000 Ada | 39800 | NVIDIA |
 
 #### Tier A
 
 | GPU Name | Benchmark Score | Manufacturer |
 |---|---|---|
-| A16 | 5797 | Unknown |
-| Quadro K5200 | 5780 | NVIDIA |
-| GTX 970M | 5761 | NVIDIA |
-| Pro WX 7130 | 5722 | AMD |
-| Quadro M3000M | 5678 | NVIDIA |
-| Tesla K20m | 5675 | NVIDIA |
-| R9 280 | 5668 | AMD |
-| GTX 690 | 5654 | NVIDIA |
-| A40 12Q | 5573 | Unknown |
-| HD 7990 | 5566 | AMD |
+| R9 390 | 9008 | AMD |
+| RX 580 | 8907 | AMD |
+| RX 5500 | 8817 | AMD |
+| R9 290X | 8794 | AMD |
+| Quadro RTX 3000 with Max Q Design | 8754 | NVIDIA |
+| GTX 1060 5GB | 8704 | NVIDIA |
+| Arc A380 | 8700 | Intel |
+| RX 480 | 8674 | AMD |
+| Quadro P3200 | 8663 | NVIDIA |
+| GTX 1660 Ti with Max Q Design | 8646 | NVIDIA |
 
 #### Tier B
 
 | GPU Name | Benchmark Score | Manufacturer |
 |---|---|---|
-| Ryzen 3 5300G | 1406 | AMD |
+| Vega 8 Mobile | 1438 | AMD |
+| HD 8470D + HD 6670 Dual | 1436 | AMD |
+| 845M | 1430 | NVIDIA |
+| 550X | 1430 | AMD |
+| Iris Pro Graphics 6200 | 1429 | Intel |
+| HD 7560D + 7670 Dual | 1426 | AMD |
+| R7 M370 | 1418 | AMD |
+| GTX 660M | 1414 | NVIDIA |
+| Pro WX 4170 | 1409 | AMD |
 | GTX 275 | 1401 | NVIDIA |
-| 540X | 1398 | AMD |
-| HD 4870 | 1391 | AMD |
-| HD 7560D + HD 7670 Dual | 1380 | AMD |
-| R7 PRO A12 8870 | 1376 | AMD |
-| R9 M370X | 1374 | AMD |
-| HD 7850M | 1373 | AMD |
-| FirePro M40003 | 1364 | AMD |
-| HD 8670D + 6670 Dual | 1361 | AMD |
 
 #### Tier C
 
 | GPU Name | Benchmark Score | Manufacturer |
 |---|---|---|
-| 710M | 450 | NVIDIA |
-| Qualcomm Adreno 680 GPU | 449 | Qualcomm |
-| HD 7640G | 448 | AMD |
-| HD 7520G + HD 7600M Dual | 447 | AMD |
-| HD 7660G + 8600M Dual | 446 | AMD |
-| PHDGD Ivy 5 | 445 | Unknown |
-| HD 7570M | 445 | AMD |
-| GT 320 | 444 | NVIDIA |
-| GT 710M | 444 | NVIDIA |
-| HD 7620G + HD 8600M Dual | 443 | AMD |
+| GTX 260M | 412 | NVIDIA |
+| GT 420 | 411 | NVIDIA |
+| HD 3850 | 410 | AMD |
+| HD 7470M | 408 | AMD |
+| GTS 350M | 408 | NVIDIA |
+| HD 7640G + HD 7600M N HD 7600M Dual | 407 | AMD |
+| FirePro M2000 | 406 | AMD |
+| HD 7600G + 7500M/7600M Dual | 406 | AMD |
+| E4690 | 405 | AMD |
+| Quadro FX 1800 | 405 | NVIDIA |
 
 #### Tier D
 
 | GPU Name | Benchmark Score | Manufacturer |
 |---|---|---|
-| Express Chipset G41 | 57 | Intel |
-| G41 Express Chipsatz | 57 | Intel |
-| Q45/Q43 Express Chipsatz | 57 | Intel |
-| 9800 XT | 57 | AMD |
-| X600 256MB HyperMemory | 57 | AMD |
-| X550XT | 56 | AMD |
-| 9700 PRO | 54 | AMD |
-| FireGL V3100 | 53 | Unknown |
-| 7100 GS | 52 | NVIDIA |
-| Go 7300 | 52 | NVIDIA |
+| X550 | 51 | AMD |
+| FirePro 2450 | 51 | AMD |
+| FX Go5700 | 51 | NVIDIA |
+| Mobility Radeon HD 2300 | 51 | AMD |
+| 6600 LE | 51 | NVIDIA |
+| MOBILITY RADEON X600 | 50 | AMD |
+| Matrox G200eW WDDM 1.2 | 50 | Unknown |
+| MOBILITY RADEON X600 SE | 49 | AMD |
+| Quadro NVS 140M | 49 | NVIDIA |
+| X1050 | 49 | AMD |
 
 ### Detected Issues
 
-- **[ISSUE]** 49 workstation/datacenter GPUs in S-Tier:
+- **[ISSUE]** 29 workstation/datacenter GPUs in S-Tier:
 Quadro RTX 6000 (score=19692)
 Quadro RTX 8000 (score=19126)
 Quadro GV100 (score=17675)
@@ -194,27 +194,7 @@ Quadro P2200 (score=9486)
 Quadro M5000 (score=9262)
 Quadro P3200 with Max Q Design (score=9242)
 Quadro P4000 with Max Q Design (score=9083)
-Quadro RTX 3000 with Max Q Design (score=8754)
-Quadro P3200 (score=8663)
-Quadro K6000 (score=8108)
-Quadro M5500 (score=7915)
-Tesla M60 (score=7771)
-FirePro W9100 (score=7719)
-Tesla M6 (score=7509)
-FirePro W8100 (score=7327)
-Tesla P100 PCIE 16GB (score=7225)
-Quadro T2000 (score=7169)
-Quadro P2000 (score=7096)
-Quadro T2000 with Max Q Design (score=6871)
-Quadro M5000M (score=6807)
-Quadro M4000 (score=6644)
-Quadro T1000 with Max Q Design (score=6589)
-Quadro P3000 (score=6572)
-Quadro M4000M (score=6530)
-Quadro T1000 (score=6513)
-FirePro S7150 (score=6276)
-FirePro W9000 (score=6138)
-- **[ISSUE]** 32 pre-2010 GPUs ranked B-tier or above:
+- **[ISSUE]** 34 pre-2010 GPUs ranked B-tier or above:
 GTX 285 (score=1550, year=2009, tier=A)
 FirePro 3D V8750 (score=1272, year=2009, tier=B)
 Quadro FX 5800 (score=1248, year=2009, tier=B)
@@ -225,12 +205,12 @@ HD 3850 X2 (score=822, year=2009, tier=B)
 9800 GX2 (score=798, year=2009, tier=B)
 Quadro FX 3800 (score=780, year=2009, tier=B)
 9800 GTX (score=769, year=2009, tier=B)
-- **[ISSUE]** 77 integrated/mobile SoCs in S/A tier:
-Ryzen 7 5800HS with Radeon (score=7391, tier=S)
-Ryzen 7 4800HS with Radeon (score=6999, tier=S)
-Ryzen 9 5900HS with Radeon (score=5049, tier=A)
-Ryzen 9 5900HX with Radeon (score=2968, tier=A)
-Ryzen 7 PRO 4700G with Radeon (score=2880, tier=A)
+- **[ISSUE]** 18 integrated/mobile SoCs in S/A tier:
+Iris Xe (score=2782, tier=A)
+UHD 770 (score=2611, tier=A)
+UHD P630 (score=2541, tier=A)
+Iris Pro P580 (score=2169, tier=A)
+Iris Pro 580 (score=1993, tier=A)
 
 ---
 

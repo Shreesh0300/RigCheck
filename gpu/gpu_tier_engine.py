@@ -68,7 +68,7 @@ def _normalize_for_search(raw: str) -> str:
     """Normalize a GPU name for search/matching."""
     if not isinstance(raw, str):
         return ""
-    name = raw.strip()
+    name = re.sub(r"[®™]|\(\s*(?:r|tm)\s*\)", " ", raw, flags=re.IGNORECASE).strip()
     for pat in _STRIP_PREFIXES:
         name = re.sub(pat, "", name, flags=re.IGNORECASE).strip()
     name = re.sub(r"[-_]", " ", name)

@@ -77,10 +77,15 @@ _STRIP_PREFIXES = [
 
 
 def strip_clock_suffix(name: str) -> str:
-    """Strips clock suffixes like ' @ 2.60GHz' from CPU names."""
+    """Strips clock suffixes, trademark symbols, and Windows generation prefixes from CPU names."""
     if not isinstance(name, str):
         return ""
-    return re.sub(r"\s*@\s*[\d\.]+\s*[Gg][Hh][Zz].*$", "", name).strip()
+    cleaned = re.sub(r"[®™]|\(\s*(?:r|tm)\s*\)", " ", name, flags=re.IGNORECASE)
+    cleaned = re.sub(r"^\d+(?:st|nd|rd|th)\s+gen\b", "", cleaned, flags=re.IGNORECASE).strip()
+    cleaned = re.sub(r"\s+w/\s+radeon.*$", "", cleaned, flags=re.IGNORECASE).strip()
+    cleaned = re.sub(r"\s*@\s*[\d\.]+\s*[Gg][Hh][Zz].*$", "", cleaned).strip()
+    cleaned = re.sub(r"\s*\(\s*[\d\.]+\s*[GgMm][Hh][Zz]\s*\)\s*$", "", cleaned).strip()
+    return re.sub(r"\s{2,}", " ", cleaned).strip()
 
 
 def _normalize_for_search(raw: str) -> str:
@@ -108,7 +113,7 @@ def _fuzzy_match(query: str, *, exact_only: bool = False) -> Optional[str]:
     if norm_query in _cpu_aliases:
         return _cpu_aliases[norm_query]
 
-    # Check normalized stripped of clock suffix
+    # Check normalized stripped of clock/trademark/generation suffix
     stripped_query = strip_clock_suffix(query)
     norm_stripped = re.sub(r"\s+", " ", re.sub(r"[-_]", " ", stripped_query.strip())).lower()
     if norm_stripped in _cpu_aliases:

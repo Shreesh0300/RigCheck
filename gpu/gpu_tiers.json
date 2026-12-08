@@ -5,11 +5,11 @@
       "benchmark_score": 64000
     },
     {
-      "gpu_name": "RTX 6000 Ada",
+      "gpu_name": "RTX 5080",
       "benchmark_score": 52000
     },
     {
-      "gpu_name": "RTX 5080",
+      "gpu_name": "RTX 6000 Ada",
       "benchmark_score": 52000
     },
     {
@@ -121,11 +121,11 @@
       "benchmark_score": 27600
     },
     {
-      "gpu_name": "PRO W7700",
+      "gpu_name": "RTX 4000 Ada",
       "benchmark_score": 27500
     },
     {
-      "gpu_name": "RTX 4000 Ada",
+      "gpu_name": "PRO W7700",
       "benchmark_score": 27500
     },
     {
@@ -189,6 +189,10 @@
       "benchmark_score": 22867
     },
     {
+      "gpu_name": "RTX 5060 Ti 16GB",
+      "benchmark_score": 22638
+    },
+    {
       "gpu_name": "RX 7900M",
       "benchmark_score": 22400
     },
@@ -223,6 +227,10 @@
     {
       "gpu_name": "RTX 4070 Ti Laptop GPU",
       "benchmark_score": 20800
+    },
+    {
+      "gpu_name": "RX 6750 XT",
+      "benchmark_score": 20707
     },
     {
       "gpu_name": "RX 6800",
@@ -337,6 +345,10 @@
       "benchmark_score": 17100
     },
     {
+      "gpu_name": "RX 6650 XT",
+      "benchmark_score": 17093
+    },
+    {
       "gpu_name": "RTX 5060 Laptop GPU",
       "benchmark_score": 17000
     },
@@ -357,16 +369,20 @@
       "benchmark_score": 16853
     },
     {
-      "gpu_name": "Arc B580M",
+      "gpu_name": "RX 7700S",
       "benchmark_score": 16800
     },
     {
-      "gpu_name": "RX 7700S",
+      "gpu_name": "Arc B580M",
       "benchmark_score": 16800
     },
     {
       "gpu_name": "VII",
       "benchmark_score": 16767
+    },
+    {
+      "gpu_name": "RTX 5050",
+      "benchmark_score": 16667
     },
     {
       "gpu_name": "RX 5700 XT 50th Anniversary",
@@ -449,11 +465,11 @@
       "benchmark_score": 15085
     },
     {
-      "gpu_name": "RX 7600M XT",
+      "gpu_name": "PRO W7500",
       "benchmark_score": 15000
     },
     {
-      "gpu_name": "PRO W7500",
+      "gpu_name": "RX 7600M XT",
       "benchmark_score": 15000
     },
     {
@@ -481,11 +497,11 @@
       "benchmark_score": 14630
     },
     {
-      "gpu_name": "GTX 1070 Ti",
+      "gpu_name": "RX 7500 XT",
       "benchmark_score": 14500
     },
     {
-      "gpu_name": "RX 7500 XT",
+      "gpu_name": "GTX 1070 Ti",
       "benchmark_score": 14500
     },
     {
@@ -507,6 +523,10 @@
     {
       "gpu_name": "RTX 2080 Super with Max Q Design",
       "benchmark_score": 14020
+    },
+    {
+      "gpu_name": "RTX 5050 Laptop GPU",
+      "benchmark_score": 13970
     },
     {
       "gpu_name": "RTX 2060",
@@ -713,6 +733,10 @@
       "benchmark_score": 11030
     },
     {
+      "gpu_name": "RTX 3050 6GB",
+      "benchmark_score": 10736
+    },
+    {
       "gpu_name": "Pro SSG",
       "benchmark_score": 10498
     },
@@ -851,7 +875,9 @@
     {
       "gpu_name": "RX 6800M",
       "benchmark_score": 9012
-    },
+    }
+  ],
+  "A": [
     {
       "gpu_name": "R9 390",
       "benchmark_score": 9008
@@ -867,9 +893,7 @@
     {
       "gpu_name": "R9 290X",
       "benchmark_score": 8794
-    }
-  ],
-  "A": [
+    },
     {
       "gpu_name": "Quadro RTX 3000 with Max Q Design",
       "benchmark_score": 8754
@@ -947,12 +971,12 @@
       "benchmark_score": 8070
     },
     {
-      "gpu_name": "GTX 780",
-      "benchmark_score": 8022
+      "gpu_name": "890M",
+      "benchmark_score": 8053
     },
     {
-      "gpu_name": "RTX 2050",
-      "benchmark_score": 8007
+      "gpu_name": "GTX 780",
+      "benchmark_score": 8022
     },
     {
       "gpu_name": "Quadro M5500",
@@ -999,12 +1023,20 @@
       "benchmark_score": 7753
     },
     {
+      "gpu_name": "RTX 2050",
+      "benchmark_score": 7732
+    },
+    {
       "gpu_name": "FirePro W9100",
       "benchmark_score": 7719
     },
     {
       "gpu_name": "RX 5300",
       "benchmark_score": 7611
+    },
+    {
+      "gpu_name": "880M",
+      "benchmark_score": 7595
     },
     {
       "gpu_name": "Pro 580X",
@@ -1049,6 +1081,10 @@
     {
       "gpu_name": "Quadro P2000",
       "benchmark_score": 7096
+    },
+    {
+      "gpu_name": "780M",
+      "benchmark_score": 7033
     },
     {
       "gpu_name": "GTX 1650 (Mobile)",
@@ -1097,6 +1133,10 @@
     {
       "gpu_name": "Quadro P3000",
       "benchmark_score": 6572
+    },
+    {
+      "gpu_name": "Arc 140T",
+      "benchmark_score": 6570
     },
     {
       "gpu_name": "Quadro M4000M",
@@ -1149,6 +1189,10 @@
     {
       "gpu_name": "Pro WX Vega M GL",
       "benchmark_score": 6049
+    },
+    {
+      "gpu_name": "Arc 130T",
+      "benchmark_score": 6048
     },
     {
       "gpu_name": "GTX 960",
@@ -1219,6 +1263,10 @@
       "benchmark_score": 5566
     },
     {
+      "gpu_name": "760M",
+      "benchmark_score": 5561
+    },
+    {
       "gpu_name": "R9 285 / 380",
       "benchmark_score": 5550
     },
@@ -1279,15 +1327,19 @@
       "benchmark_score": 5150
     },
     {
+      "gpu_name": "Arc 140V",
+      "benchmark_score": 5147
+    },
+    {
       "gpu_name": "Pro Vega 20",
       "benchmark_score": 5117
     },
     {
-      "gpu_name": "MX550",
+      "gpu_name": "GTX 1050",
       "benchmark_score": 5090
     },
     {
-      "gpu_name": "GTX 1050",
+      "gpu_name": "MX550",
       "benchmark_score": 5090
     },
     {
@@ -1335,6 +1387,10 @@
       "benchmark_score": 4765
     },
     {
+      "gpu_name": "680M",
+      "benchmark_score": 4750
+    },
+    {
       "gpu_name": "Sky 500",
       "benchmark_score": 4736
     },
@@ -1359,12 +1415,16 @@
       "benchmark_score": 4557
     },
     {
+      "gpu_name": "Pro 465",
+      "benchmark_score": 4538
+    },
+    {
       "gpu_name": "GTX 580",
       "benchmark_score": 4538
     },
     {
-      "gpu_name": "Pro 465",
-      "benchmark_score": 4538
+      "gpu_name": "Arc 130V",
+      "benchmark_score": 4515
     },
     {
       "gpu_name": "R7 370",
@@ -1399,11 +1459,11 @@
       "benchmark_score": 4342
     },
     {
-      "gpu_name": "FirePro W7000 Adapter",
+      "gpu_name": "GRID GTX P40 6",
       "benchmark_score": 4340
     },
     {
-      "gpu_name": "GRID GTX P40 6",
+      "gpu_name": "FirePro W7000 Adapter",
       "benchmark_score": 4340
     },
     {
@@ -1611,11 +1671,11 @@
       "benchmark_score": 3400
     },
     {
-      "gpu_name": "GTX 750",
+      "gpu_name": "GRID K520",
       "benchmark_score": 3399
     },
     {
-      "gpu_name": "GRID K520",
+      "gpu_name": "GTX 750",
       "benchmark_score": 3399
     },
     {
@@ -1675,19 +1735,19 @@
       "benchmark_score": 3166
     },
     {
-      "gpu_name": "FirePro V7000",
-      "benchmark_score": 3162
-    },
-    {
       "gpu_name": "FirePro W7170M",
       "benchmark_score": 3162
     },
     {
-      "gpu_name": "GTX 470",
-      "benchmark_score": 3147
+      "gpu_name": "FirePro V7000",
+      "benchmark_score": 3162
     },
     {
       "gpu_name": "R7 260X",
+      "benchmark_score": 3147
+    },
+    {
+      "gpu_name": "GTX 470",
       "benchmark_score": 3147
     },
     {
@@ -1707,11 +1767,11 @@
       "benchmark_score": 3101
     },
     {
-      "gpu_name": "G35 Express",
+      "gpu_name": "HD 7790",
       "benchmark_score": 3090
     },
     {
-      "gpu_name": "HD 7790",
+      "gpu_name": "G35 Express",
       "benchmark_score": 3090
     },
     {
@@ -1719,11 +1779,11 @@
       "benchmark_score": 3077
     },
     {
-      "gpu_name": "FirePro W5000",
+      "gpu_name": "GTX 560 Ti",
       "benchmark_score": 3056
     },
     {
-      "gpu_name": "GTX 560 Ti",
+      "gpu_name": "FirePro W5000",
       "benchmark_score": 3056
     },
     {
@@ -1907,11 +1967,11 @@
       "benchmark_score": 2545
     },
     {
-      "gpu_name": "UHD P630",
+      "gpu_name": "GRID K240Q",
       "benchmark_score": 2541
     },
     {
-      "gpu_name": "GRID K240Q",
+      "gpu_name": "UHD P630",
       "benchmark_score": 2541
     },
     {
@@ -1951,11 +2011,11 @@
       "benchmark_score": 2411
     },
     {
-      "gpu_name": "RX Vega 11 PRD",
+      "gpu_name": "P106 090",
       "benchmark_score": 2402
     },
     {
-      "gpu_name": "P106 090",
+      "gpu_name": "RX Vega 11 PRD",
       "benchmark_score": 2402
     },
     {
@@ -2019,11 +2079,11 @@
       "benchmark_score": 2246
     },
     {
-      "gpu_name": "FirePro V8800",
+      "gpu_name": "HD 6870",
       "benchmark_score": 2223
     },
     {
-      "gpu_name": "HD 6870",
+      "gpu_name": "FirePro V8800",
       "benchmark_score": 2223
     },
     {
@@ -2291,11 +2351,11 @@
       "benchmark_score": 1804
     },
     {
-      "gpu_name": "RX Vega 11 Processor",
+      "gpu_name": "HD 8870M / R9 M270X / M370X",
       "benchmark_score": 1800
     },
     {
-      "gpu_name": "HD 8870M / R9 M270X / M370X",
+      "gpu_name": "RX Vega 11 Processor",
       "benchmark_score": 1800
     },
     {
@@ -2415,11 +2475,11 @@
       "benchmark_score": 1624
     },
     {
-      "gpu_name": "Quadro K2000D",
+      "gpu_name": "Quadro P400",
       "benchmark_score": 1614
     },
     {
-      "gpu_name": "Quadro P400",
+      "gpu_name": "Quadro K2000D",
       "benchmark_score": 1614
     },
     {
@@ -2475,11 +2535,11 @@
       "benchmark_score": 1557
     },
     {
-      "gpu_name": "Firepro W5170M",
+      "gpu_name": "HD 7560D + HD 6670 Dual",
       "benchmark_score": 1555
     },
     {
-      "gpu_name": "HD 7560D + HD 6670 Dual",
+      "gpu_name": "Firepro W5170M",
       "benchmark_score": 1555
     },
     {
@@ -2543,11 +2603,11 @@
       "benchmark_score": 1489
     },
     {
-      "gpu_name": "HD 7660D + HD 6670 Dual",
+      "gpu_name": "R9 255",
       "benchmark_score": 1485
     },
     {
-      "gpu_name": "R9 255",
+      "gpu_name": "HD 7660D + HD 6670 Dual",
       "benchmark_score": 1485
     },
     {
@@ -2561,7 +2621,9 @@
     {
       "gpu_name": "Vega 10 Mobile",
       "benchmark_score": 1465
-    },
+    }
+  ],
+  "B": [
     {
       "gpu_name": "Vega 8 Mobile",
       "benchmark_score": 1438
@@ -2571,11 +2633,11 @@
       "benchmark_score": 1436
     },
     {
-      "gpu_name": "550X",
+      "gpu_name": "845M",
       "benchmark_score": 1430
     },
     {
-      "gpu_name": "845M",
+      "gpu_name": "550X",
       "benchmark_score": 1430
     },
     {
@@ -2605,9 +2667,7 @@
     {
       "gpu_name": "540X",
       "benchmark_score": 1398
-    }
-  ],
-  "B": [
+    },
     {
       "gpu_name": "HD 4870",
       "benchmark_score": 1391
@@ -2653,11 +2713,11 @@
       "benchmark_score": 1344
     },
     {
-      "gpu_name": "FirePro W5130M",
+      "gpu_name": "FireStream 9270",
       "benchmark_score": 1341
     },
     {
-      "gpu_name": "FireStream 9270",
+      "gpu_name": "FirePro W5130M",
       "benchmark_score": 1341
     },
     {
@@ -2689,11 +2749,11 @@
       "benchmark_score": 1307
     },
     {
-      "gpu_name": "HD 8790M",
+      "gpu_name": "Tesla M2070 Q",
       "benchmark_score": 1306
     },
     {
-      "gpu_name": "Tesla M2070 Q",
+      "gpu_name": "HD 8790M",
       "benchmark_score": 1306
     },
     {
@@ -2701,11 +2761,11 @@
       "benchmark_score": 1302
     },
     {
-      "gpu_name": "Vega 6",
+      "gpu_name": "Ryzen Embedded V2748",
       "benchmark_score": 1296
     },
     {
-      "gpu_name": "Ryzen Embedded V2748",
+      "gpu_name": "Vega 6",
       "benchmark_score": 1296
     },
     {
@@ -2753,11 +2813,11 @@
       "benchmark_score": 1245
     },
     {
-      "gpu_name": "Quadro 2000 D",
+      "gpu_name": "HD 8570D + 6570 Dual",
       "benchmark_score": 1239
     },
     {
-      "gpu_name": "HD 8570D + 6570 Dual",
+      "gpu_name": "Quadro 2000 D",
       "benchmark_score": 1239
     },
     {
@@ -2765,11 +2825,11 @@
       "benchmark_score": 1238
     },
     {
-      "gpu_name": "HD P630",
+      "gpu_name": "HD 7560D + HD 6570 Dual",
       "benchmark_score": 1237
     },
     {
-      "gpu_name": "HD 7560D + HD 6570 Dual",
+      "gpu_name": "HD P630",
       "benchmark_score": 1237
     },
     {
@@ -2781,11 +2841,11 @@
       "benchmark_score": 1235
     },
     {
-      "gpu_name": "R7 + R7 250 Dual",
+      "gpu_name": "FirePro 3D V5800",
       "benchmark_score": 1232
     },
     {
-      "gpu_name": "FirePro 3D V5800",
+      "gpu_name": "R7 + R7 250 Dual",
       "benchmark_score": 1232
     },
     {
@@ -2961,11 +3021,11 @@
       "benchmark_score": 1106
     },
     {
-      "gpu_name": "Quadro 2100M",
+      "gpu_name": "HD 7660D + 6570 Dual",
       "benchmark_score": 1100
     },
     {
-      "gpu_name": "HD 7660D + 6570 Dual",
+      "gpu_name": "Quadro 2100M",
       "benchmark_score": 1100
     },
     {
@@ -3045,11 +3105,11 @@
       "benchmark_score": 1053
     },
     {
-      "gpu_name": "HD 7670A",
+      "gpu_name": "GTX 850A",
       "benchmark_score": 1050
     },
     {
-      "gpu_name": "GTX 850A",
+      "gpu_name": "HD 7670A",
       "benchmark_score": 1050
     },
     {
@@ -3101,11 +3161,11 @@
       "benchmark_score": 1027
     },
     {
-      "gpu_name": "Quadro 3000M",
+      "gpu_name": "R9 A375",
       "benchmark_score": 1024
     },
     {
-      "gpu_name": "R9 A375",
+      "gpu_name": "Quadro 3000M",
       "benchmark_score": 1024
     },
     {
@@ -3133,11 +3193,11 @@
       "benchmark_score": 1009
     },
     {
-      "gpu_name": "HD 6750",
+      "gpu_name": "830A",
       "benchmark_score": 1005
     },
     {
-      "gpu_name": "830A",
+      "gpu_name": "HD 6750",
       "benchmark_score": 1005
     },
     {
@@ -3149,15 +3209,15 @@
       "benchmark_score": 1002
     },
     {
+      "gpu_name": "HD 7660G + HD 7500M/7600M Dual",
+      "benchmark_score": 999
+    },
+    {
       "gpu_name": "HD 8570D + R7 200 Dual",
       "benchmark_score": 999
     },
     {
       "gpu_name": "FirePro M4150",
-      "benchmark_score": 999
-    },
-    {
-      "gpu_name": "HD 7660G + HD 7500M/7600M Dual",
       "benchmark_score": 999
     },
     {
@@ -3173,11 +3233,11 @@
       "benchmark_score": 991
     },
     {
-      "gpu_name": "Quadro 2000D",
+      "gpu_name": "R7 A12 9800 RADEON",
       "benchmark_score": 989
     },
     {
-      "gpu_name": "R7 A12 9800 RADEON",
+      "gpu_name": "Quadro 2000D",
       "benchmark_score": 989
     },
     {
@@ -3185,11 +3245,11 @@
       "benchmark_score": 985
     },
     {
-      "gpu_name": "HD 530",
+      "gpu_name": "HD 8690M",
       "benchmark_score": 984
     },
     {
-      "gpu_name": "HD 8690M",
+      "gpu_name": "HD 530",
       "benchmark_score": 984
     },
     {
@@ -3233,19 +3293,19 @@
       "benchmark_score": 964
     },
     {
-      "gpu_name": "R7 PRO A12 8870E",
-      "benchmark_score": 962
-    },
-    {
       "gpu_name": "R7 M270DX",
       "benchmark_score": 962
     },
     {
-      "gpu_name": "R7 A10 PRO 7850B",
-      "benchmark_score": 958
+      "gpu_name": "R7 PRO A12 8870E",
+      "benchmark_score": 962
     },
     {
       "gpu_name": "GT 645M",
+      "benchmark_score": 958
+    },
+    {
+      "gpu_name": "R7 A10 PRO 7850B",
       "benchmark_score": 958
     },
     {
@@ -3277,19 +3337,19 @@
       "benchmark_score": 949
     },
     {
-      "gpu_name": "R7 M260X",
-      "benchmark_score": 947
-    },
-    {
       "gpu_name": "Quadro CX",
       "benchmark_score": 947
     },
     {
-      "gpu_name": "HD 6670/7670",
-      "benchmark_score": 946
+      "gpu_name": "R7 M260X",
+      "benchmark_score": 947
     },
     {
       "gpu_name": "HD 7640G + 7690M Dual",
+      "benchmark_score": 946
+    },
+    {
+      "gpu_name": "HD 6670/7670",
       "benchmark_score": 946
     },
     {
@@ -3301,11 +3361,11 @@
       "benchmark_score": 944
     },
     {
-      "gpu_name": "HD 7660D + R7 240 Dual",
+      "gpu_name": "Quadro 2000",
       "benchmark_score": 942
     },
     {
-      "gpu_name": "Quadro 2000",
+      "gpu_name": "HD 7660D + R7 240 Dual",
       "benchmark_score": 942
     },
     {
@@ -3377,11 +3437,11 @@
       "benchmark_score": 911
     },
     {
-      "gpu_name": "GT 640M",
+      "gpu_name": "Iris 6100",
       "benchmark_score": 907
     },
     {
-      "gpu_name": "Iris 6100",
+      "gpu_name": "GT 640M",
       "benchmark_score": 907
     },
     {
@@ -3413,19 +3473,19 @@
       "benchmark_score": 890
     },
     {
-      "gpu_name": "UHD 620",
-      "benchmark_score": 889
-    },
-    {
       "gpu_name": "Vega 3",
       "benchmark_score": 889
     },
     {
-      "gpu_name": "HD 8650G + 7670M Dual",
-      "benchmark_score": 884
+      "gpu_name": "UHD 620",
+      "benchmark_score": 889
     },
     {
       "gpu_name": "R7 M365X",
+      "benchmark_score": 884
+    },
+    {
+      "gpu_name": "HD 8650G + 7670M Dual",
       "benchmark_score": 884
     },
     {
@@ -3461,19 +3521,19 @@
       "benchmark_score": 868
     },
     {
-      "gpu_name": "Mobility Radeon HD 4850",
-      "benchmark_score": 866
-    },
-    {
       "gpu_name": "HD 520",
       "benchmark_score": 866
     },
     {
-      "gpu_name": "R7 240",
-      "benchmark_score": 863
+      "gpu_name": "Mobility Radeon HD 4850",
+      "benchmark_score": 866
     },
     {
       "gpu_name": "HD 8470D + HD 6450 Dual",
+      "benchmark_score": 863
+    },
+    {
+      "gpu_name": "R7 240",
       "benchmark_score": 863
     },
     {
@@ -3545,11 +3605,11 @@
       "benchmark_score": 833
     },
     {
-      "gpu_name": "HD 7520G + HD 7500/7600 Dual",
+      "gpu_name": "HD 7660G + 7600M Dual",
       "benchmark_score": 832
     },
     {
-      "gpu_name": "HD 7660G + 7600M Dual",
+      "gpu_name": "HD 7520G + HD 7500/7600 Dual",
       "benchmark_score": 832
     },
     {
@@ -3589,19 +3649,19 @@
       "benchmark_score": 819
     },
     {
-      "gpu_name": "GT 730M",
-      "benchmark_score": 816
-    },
-    {
       "gpu_name": "R7 A10 Extreme Edition",
       "benchmark_score": 816
     },
     {
-      "gpu_name": "HD 7670",
-      "benchmark_score": 813
+      "gpu_name": "GT 730M",
+      "benchmark_score": 816
     },
     {
       "gpu_name": "535DX",
+      "benchmark_score": 813
+    },
+    {
+      "gpu_name": "HD 7670",
       "benchmark_score": 813
     },
     {
@@ -3633,15 +3693,15 @@
       "benchmark_score": 798
     },
     {
-      "gpu_name": "HD 8550G + 8750M Dual",
-      "benchmark_score": 796
-    },
-    {
       "gpu_name": "HD 8650G N HD 8650G + HD 8600/8700M Dual",
       "benchmark_score": 796
     },
     {
       "gpu_name": "R5 M435",
+      "benchmark_score": 796
+    },
+    {
+      "gpu_name": "HD 8550G + 8750M Dual",
       "benchmark_score": 796
     },
     {
@@ -3681,28 +3741,16 @@
       "benchmark_score": 775
     },
     {
-      "gpu_name": "R7 FX 8800P",
+      "gpu_name": "RadeonT Vega 3",
       "benchmark_score": 775
     },
     {
-      "gpu_name": "RadeonT Vega 3",
+      "gpu_name": "R7 FX 8800P",
       "benchmark_score": 775
     },
     {
       "gpu_name": "GT 340",
       "benchmark_score": 774
-    },
-    {
-      "gpu_name": "HD 7600M + 7600M Dual",
-      "benchmark_score": 773
-    },
-    {
-      "gpu_name": "HD 8650G N HD 8650G + HD 8570M Dual",
-      "benchmark_score": 773
-    },
-    {
-      "gpu_name": "Quadro K1000M",
-      "benchmark_score": 773
     },
     {
       "gpu_name": "Quadro 2000M",
@@ -3713,12 +3761,16 @@
       "benchmark_score": 773
     },
     {
-      "gpu_name": "9800 GTX",
-      "benchmark_score": 769
+      "gpu_name": "HD 7600M + 7600M Dual",
+      "benchmark_score": 773
     },
     {
-      "gpu_name": "Quadro K600",
-      "benchmark_score": 769
+      "gpu_name": "Quadro K1000M",
+      "benchmark_score": 773
+    },
+    {
+      "gpu_name": "HD 8650G N HD 8650G + HD 8570M Dual",
+      "benchmark_score": 773
     },
     {
       "gpu_name": "825M",
@@ -3726,6 +3778,14 @@
     },
     {
       "gpu_name": "730A",
+      "benchmark_score": 769
+    },
+    {
+      "gpu_name": "9800 GTX",
+      "benchmark_score": 769
+    },
+    {
+      "gpu_name": "Quadro K600",
       "benchmark_score": 769
     },
     {
@@ -3753,11 +3813,11 @@
       "benchmark_score": 763
     },
     {
-      "gpu_name": "HD 7660G + HD 7500/7600 Dual",
+      "gpu_name": "UHD 615",
       "benchmark_score": 760
     },
     {
-      "gpu_name": "UHD 615",
+      "gpu_name": "HD 7660G + HD 7500/7600 Dual",
       "benchmark_score": 760
     },
     {
@@ -3765,7 +3825,7 @@
       "benchmark_score": 759
     },
     {
-      "gpu_name": "HD 8650G + HD 8600M N HD 8600M Dual",
+      "gpu_name": "Iris 5100",
       "benchmark_score": 758
     },
     {
@@ -3773,7 +3833,7 @@
       "benchmark_score": 758
     },
     {
-      "gpu_name": "Iris 5100",
+      "gpu_name": "HD 8650G + HD 8600M N HD 8600M Dual",
       "benchmark_score": 758
     },
     {
@@ -3805,19 +3865,19 @@
       "benchmark_score": 750
     },
     {
-      "gpu_name": "HD 7640G + 7650M Dual",
-      "benchmark_score": 747
-    },
-    {
       "gpu_name": "HD 7660G + HD 8600/8700M Dual",
       "benchmark_score": 747
     },
     {
-      "gpu_name": "HD 7660G + 7610M Dual",
-      "benchmark_score": 746
+      "gpu_name": "HD 7640G + 7650M Dual",
+      "benchmark_score": 747
     },
     {
       "gpu_name": "HD 8670D + R5 330 Dual",
+      "benchmark_score": 746
+    },
+    {
+      "gpu_name": "HD 7660G + 7610M Dual",
       "benchmark_score": 746
     },
     {
@@ -3829,11 +3889,11 @@
       "benchmark_score": 744
     },
     {
-      "gpu_name": "HD 7660G + 7670M Dual",
+      "gpu_name": "GT 730A",
       "benchmark_score": 743
     },
     {
-      "gpu_name": "GT 730A",
+      "gpu_name": "HD 7660G + 7670M Dual",
       "benchmark_score": 743
     },
     {
@@ -3849,11 +3909,11 @@
       "benchmark_score": 739
     },
     {
-      "gpu_name": "HD 7670M + 7670M Dual",
+      "gpu_name": "R5 235 + HD 8570D Dual",
       "benchmark_score": 738
     },
     {
-      "gpu_name": "R5 235 + HD 8570D Dual",
+      "gpu_name": "HD 7670M + 7670M Dual",
       "benchmark_score": 738
     },
     {
@@ -3865,11 +3925,11 @@
       "benchmark_score": 730
     },
     {
-      "gpu_name": "HD 7550M/7650M",
+      "gpu_name": "UHD 610",
       "benchmark_score": 729
     },
     {
-      "gpu_name": "UHD 610",
+      "gpu_name": "HD 7550M/7650M",
       "benchmark_score": 729
     },
     {
@@ -3945,11 +4005,11 @@
       "benchmark_score": 709
     },
     {
-      "gpu_name": "Quadro K610M",
+      "gpu_name": "HD 6550A",
       "benchmark_score": 708
     },
     {
-      "gpu_name": "HD 6550A",
+      "gpu_name": "Quadro K610M",
       "benchmark_score": 708
     },
     {
@@ -3981,11 +4041,11 @@
       "benchmark_score": 702
     },
     {
-      "gpu_name": "HD 7570M/HD 7670M",
+      "gpu_name": "TRINITY DEVASTATOR MOBILE",
       "benchmark_score": 699
     },
     {
-      "gpu_name": "TRINITY DEVASTATOR MOBILE",
+      "gpu_name": "HD 7570M/HD 7670M",
       "benchmark_score": 699
     },
     {
@@ -4037,7 +4097,7 @@
       "benchmark_score": 677
     },
     {
-      "gpu_name": "GT 530",
+      "gpu_name": "Quadro FX 4700 X2",
       "benchmark_score": 676
     },
     {
@@ -4045,11 +4105,7 @@
       "benchmark_score": 676
     },
     {
-      "gpu_name": "Quadro FX 4700 X2",
-      "benchmark_score": 676
-    },
-    {
-      "gpu_name": "HD 8610G + R5 M200 Dual",
+      "gpu_name": "GT 530",
       "benchmark_score": 676
     },
     {
@@ -4057,11 +4113,15 @@
       "benchmark_score": 676
     },
     {
-      "gpu_name": "GT 640M LE",
-      "benchmark_score": 673
+      "gpu_name": "HD 8610G + R5 M200 Dual",
+      "benchmark_score": 676
     },
     {
       "gpu_name": "HD 610",
+      "benchmark_score": 673
+    },
+    {
+      "gpu_name": "GT 640M LE",
       "benchmark_score": 673
     },
     {
@@ -4077,11 +4137,11 @@
       "benchmark_score": 665
     },
     {
-      "gpu_name": "HD 8550G + 8690M Dual",
+      "gpu_name": "Quadro 500M",
       "benchmark_score": 664
     },
     {
-      "gpu_name": "Quadro 500M",
+      "gpu_name": "HD 8550G + 8690M Dual",
       "benchmark_score": 664
     },
     {
@@ -4109,7 +4169,7 @@
       "benchmark_score": 658
     },
     {
-      "gpu_name": "HD 8550G + HD 8600/8700M Dual",
+      "gpu_name": "HD 7640G + 8750M Dual",
       "benchmark_score": 655
     },
     {
@@ -4117,7 +4177,7 @@
       "benchmark_score": 655
     },
     {
-      "gpu_name": "HD 7640G + 8750M Dual",
+      "gpu_name": "HD 8550G + HD 8600/8700M Dual",
       "benchmark_score": 655
     },
     {
@@ -4177,11 +4237,11 @@
       "benchmark_score": 637
     },
     {
-      "gpu_name": "HD 7640G + 7400M Dual",
+      "gpu_name": "HD 8450G + 8750M Dual",
       "benchmark_score": 637
     },
     {
-      "gpu_name": "HD 8450G + 8750M Dual",
+      "gpu_name": "HD 7640G + 7400M Dual",
       "benchmark_score": 637
     },
     {
@@ -4189,15 +4249,15 @@
       "benchmark_score": 636
     },
     {
+      "gpu_name": "HD 8650G + 8670M Dual",
+      "benchmark_score": 635
+    },
+    {
       "gpu_name": "Matrox C420 LP PCIe x16",
       "benchmark_score": 635
     },
     {
       "gpu_name": "NVS 5400M",
-      "benchmark_score": 635
-    },
-    {
-      "gpu_name": "HD 8650G + 8670M Dual",
       "benchmark_score": 635
     },
     {
@@ -4221,11 +4281,11 @@
       "benchmark_score": 632
     },
     {
-      "gpu_name": "HD 7640G + HD 7700M N HD 7700M Dual",
+      "gpu_name": "HD 7660G + 7470M Dual",
       "benchmark_score": 631
     },
     {
-      "gpu_name": "HD 7660G + 7470M Dual",
+      "gpu_name": "HD 7640G + HD 7700M N HD 7700M Dual",
       "benchmark_score": 631
     },
     {
@@ -4249,19 +4309,19 @@
       "benchmark_score": 627
     },
     {
-      "gpu_name": "HD 4600",
-      "benchmark_score": 627
-    },
-    {
       "gpu_name": "HD 7640G + 7500/7600 Dual",
       "benchmark_score": 627
     },
     {
-      "gpu_name": "HD 8650G + 8500M Dual",
+      "gpu_name": "R7 A8 PRO 7600B",
       "benchmark_score": 627
     },
     {
-      "gpu_name": "R7 A8 PRO 7600B",
+      "gpu_name": "HD 4600",
+      "benchmark_score": 627
+    },
+    {
+      "gpu_name": "HD 8650G + 8500M Dual",
       "benchmark_score": 627
     },
     {
@@ -4297,11 +4357,11 @@
       "benchmark_score": 620
     },
     {
-      "gpu_name": "HD 510",
+      "gpu_name": "HD 8550G + R5 M200 Dual",
       "benchmark_score": 619
     },
     {
-      "gpu_name": "HD 8550G + R5 M200 Dual",
+      "gpu_name": "HD 510",
       "benchmark_score": 619
     },
     {
@@ -4325,11 +4385,11 @@
       "benchmark_score": 616
     },
     {
-      "gpu_name": "HD 7570",
+      "gpu_name": "HD 8650G + 8600M Dual",
       "benchmark_score": 613
     },
     {
-      "gpu_name": "HD 8650G + 8600M Dual",
+      "gpu_name": "HD 7570",
       "benchmark_score": 613
     },
     {
@@ -4337,11 +4397,11 @@
       "benchmark_score": 612
     },
     {
-      "gpu_name": "HD 8610G + 8500M Dual",
+      "gpu_name": "7900 MOD Radeon HD 6520G",
       "benchmark_score": 610
     },
     {
-      "gpu_name": "7900 MOD Radeon HD 6520G",
+      "gpu_name": "HD 8610G + 8500M Dual",
       "benchmark_score": 610
     },
     {
@@ -4353,11 +4413,11 @@
       "benchmark_score": 607
     },
     {
-      "gpu_name": "GT 720",
+      "gpu_name": "HD 8650G + HD 8600M Dual",
       "benchmark_score": 606
     },
     {
-      "gpu_name": "HD 8650G + HD 8600M Dual",
+      "gpu_name": "GT 720",
       "benchmark_score": 606
     },
     {
@@ -4389,11 +4449,11 @@
       "benchmark_score": 597
     },
     {
-      "gpu_name": "R5 M330",
+      "gpu_name": "HD 8510G + 8500M Dual",
       "benchmark_score": 596
     },
     {
-      "gpu_name": "HD 8510G + 8500M Dual",
+      "gpu_name": "R5 M330",
       "benchmark_score": 596
     },
     {
@@ -4401,19 +4461,19 @@
       "benchmark_score": 595
     },
     {
-      "gpu_name": "GT 735M",
-      "benchmark_score": 594
-    },
-    {
       "gpu_name": "HD 8550G + HD 8600M Dual",
       "benchmark_score": 594
     },
     {
-      "gpu_name": "8800 GTS 512",
-      "benchmark_score": 591
+      "gpu_name": "GT 735M",
+      "benchmark_score": 594
     },
     {
       "gpu_name": "HD 7520G + 7600M Dual",
+      "benchmark_score": 591
+    },
+    {
+      "gpu_name": "8800 GTS 512",
       "benchmark_score": 591
     },
     {
@@ -4425,15 +4485,15 @@
       "benchmark_score": 589
     },
     {
-      "gpu_name": "HD 7660G + 8670M Dual",
-      "benchmark_score": 588
-    },
-    {
       "gpu_name": "HD 7660G + 7400M Dual",
       "benchmark_score": 588
     },
     {
       "gpu_name": "HD 7520G + 7610M Dual",
+      "benchmark_score": 588
+    },
+    {
+      "gpu_name": "HD 7660G + 8670M Dual",
       "benchmark_score": 588
     },
     {
@@ -4469,23 +4529,23 @@
       "benchmark_score": 578
     },
     {
-      "gpu_name": "HD 8450G + R5 M230 Dual",
-      "benchmark_score": 578
-    },
-    {
       "gpu_name": "HD 8610G + HD 8670M Dual",
       "benchmark_score": 578
     },
     {
-      "gpu_name": "Skylake HD DT GT2",
-      "benchmark_score": 577
+      "gpu_name": "HD 8450G + R5 M230 Dual",
+      "benchmark_score": 578
     },
     {
       "gpu_name": "HD 7620G + 8670M Dual",
       "benchmark_score": 577
     },
     {
-      "gpu_name": "R7 M265",
+      "gpu_name": "Skylake HD DT GT2",
+      "benchmark_score": 577
+    },
+    {
+      "gpu_name": "R5 A240",
       "benchmark_score": 576
     },
     {
@@ -4493,23 +4553,23 @@
       "benchmark_score": 576
     },
     {
-      "gpu_name": "R5 A240",
+      "gpu_name": "R7 M265",
       "benchmark_score": 576
-    },
-    {
-      "gpu_name": "HD 8450G + HD 8670M Dual",
-      "benchmark_score": 575
-    },
-    {
-      "gpu_name": "R5 420",
-      "benchmark_score": 575
     },
     {
       "gpu_name": "HD 7520G + HD 7700M Dual",
       "benchmark_score": 575
     },
     {
+      "gpu_name": "HD 8450G + HD 8670M Dual",
+      "benchmark_score": 575
+    },
+    {
       "gpu_name": "HD 7520G N HD 7520G + HD 7500/7600 7500/760",
+      "benchmark_score": 575
+    },
+    {
+      "gpu_name": "R5 420",
       "benchmark_score": 575
     },
     {
@@ -4525,11 +4585,11 @@
       "benchmark_score": 571
     },
     {
-      "gpu_name": "HD 7560D + 6450 Dual",
+      "gpu_name": "GTS 250M",
       "benchmark_score": 569
     },
     {
-      "gpu_name": "GTS 250M",
+      "gpu_name": "HD 7560D + 6450 Dual",
       "benchmark_score": 569
     },
     {
@@ -4557,11 +4617,11 @@
       "benchmark_score": 563
     },
     {
-      "gpu_name": "R7 A10 PRO 7800B",
+      "gpu_name": "Quadro FX 5600",
       "benchmark_score": 562
     },
     {
-      "gpu_name": "Quadro FX 5600",
+      "gpu_name": "R7 A10 PRO 7800B",
       "benchmark_score": 562
     },
     {
@@ -4613,11 +4673,11 @@
       "benchmark_score": 549
     },
     {
-      "gpu_name": "HD 8670D",
+      "gpu_name": "Mobility Radeon HD 3870",
       "benchmark_score": 548
     },
     {
-      "gpu_name": "Mobility Radeon HD 3870",
+      "gpu_name": "HD 8670D",
       "benchmark_score": 548
     },
     {
@@ -4637,11 +4697,11 @@
       "benchmark_score": 545
     },
     {
-      "gpu_name": "HD 7520G + HD 7400M Dual",
+      "gpu_name": "HD 8450G + 8600M Dual",
       "benchmark_score": 545
     },
     {
-      "gpu_name": "HD 8450G + 8600M Dual",
+      "gpu_name": "HD 7520G + HD 7400M Dual",
       "benchmark_score": 545
     },
     {
@@ -4653,11 +4713,11 @@
       "benchmark_score": 544
     },
     {
-      "gpu_name": "GT 240",
+      "gpu_name": "Quadro FX 2700",
       "benchmark_score": 543
     },
     {
-      "gpu_name": "Quadro FX 2700",
+      "gpu_name": "GT 240",
       "benchmark_score": 543
     },
     {
@@ -4673,15 +4733,15 @@
       "benchmark_score": 538
     },
     {
-      "gpu_name": "GRID K180Q",
-      "benchmark_score": 534
-    },
-    {
       "gpu_name": "NVS 5200M",
       "benchmark_score": 534
     },
     {
       "gpu_name": "HD 7560D + HD 7000 Dual",
+      "benchmark_score": 534
+    },
+    {
+      "gpu_name": "GRID K180Q",
       "benchmark_score": 534
     },
     {
@@ -4701,11 +4761,11 @@
       "benchmark_score": 527
     },
     {
-      "gpu_name": "HD 7600G N HD 7600G + HD ON HD Dual",
+      "gpu_name": "HD 8650D",
       "benchmark_score": 526
     },
     {
-      "gpu_name": "HD 8650D",
+      "gpu_name": "HD 7600G N HD 7600G + HD ON HD Dual",
       "benchmark_score": 526
     },
     {
@@ -4725,7 +4785,7 @@
       "benchmark_score": 521
     },
     {
-      "gpu_name": "MCT USB3.0 External Device",
+      "gpu_name": "HD 8670M",
       "benchmark_score": 520
     },
     {
@@ -4733,7 +4793,7 @@
       "benchmark_score": 520
     },
     {
-      "gpu_name": "HD 8670M",
+      "gpu_name": "MCT USB3.0 External Device",
       "benchmark_score": 520
     },
     {
@@ -4745,11 +4805,11 @@
       "benchmark_score": 519
     },
     {
-      "gpu_name": "GT 425M",
+      "gpu_name": "IncrediblE HD 4000",
       "benchmark_score": 517
     },
     {
-      "gpu_name": "IncrediblE HD 4000",
+      "gpu_name": "GT 425M",
       "benchmark_score": 517
     },
     {
@@ -4777,11 +4837,11 @@
       "benchmark_score": 510
     },
     {
-      "gpu_name": "HD 7600G + HD 7550M Dual",
+      "gpu_name": "HD 7620G + 8600M Dual",
       "benchmark_score": 509
     },
     {
-      "gpu_name": "HD 7620G + 8600M Dual",
+      "gpu_name": "HD 7600G + HD 7550M Dual",
       "benchmark_score": 509
     },
     {
@@ -4793,15 +4853,15 @@
       "benchmark_score": 505
     },
     {
-      "gpu_name": "GTS 150M",
-      "benchmark_score": 504
-    },
-    {
       "gpu_name": "HD 7660D",
       "benchmark_score": 504
     },
     {
       "gpu_name": "HD 8450G + HD 8750M Dual",
+      "benchmark_score": 504
+    },
+    {
+      "gpu_name": "GTS 150M",
       "benchmark_score": 504
     },
     {
@@ -4865,11 +4925,11 @@
       "benchmark_score": 487
     },
     {
-      "gpu_name": "HD 7520G + 7400M Dual",
+      "gpu_name": "R4E",
       "benchmark_score": 487
     },
     {
-      "gpu_name": "R4E",
+      "gpu_name": "HD 7520G + 7400M Dual",
       "benchmark_score": 487
     },
     {
@@ -4901,19 +4961,19 @@
       "benchmark_score": 478
     },
     {
-      "gpu_name": "HD 7660G",
-      "benchmark_score": 476
-    },
-    {
       "gpu_name": "R5 M315",
       "benchmark_score": 476
     },
     {
-      "gpu_name": "HD 7640G + HD 8570M Dual",
-      "benchmark_score": 475
+      "gpu_name": "HD 7660G",
+      "benchmark_score": 476
     },
     {
       "gpu_name": "HD 8450G + 8670M Dual",
+      "benchmark_score": 475
+    },
+    {
+      "gpu_name": "HD 7640G + HD 8570M Dual",
       "benchmark_score": 475
     },
     {
@@ -4921,11 +4981,11 @@
       "benchmark_score": 473
     },
     {
-      "gpu_name": "FirePro 3D V3800",
+      "gpu_name": "HD 7560D",
       "benchmark_score": 472
     },
     {
-      "gpu_name": "HD 7560D",
+      "gpu_name": "FirePro 3D V3800",
       "benchmark_score": 472
     },
     {
@@ -4949,10 +5009,6 @@
       "benchmark_score": 468
     },
     {
-      "gpu_name": "GT 720M",
-      "benchmark_score": 467
-    },
-    {
       "gpu_name": "Quadro FX 3700M",
       "benchmark_score": 467
     },
@@ -4961,11 +5017,15 @@
       "benchmark_score": 467
     },
     {
-      "gpu_name": "SUMO 9644",
-      "benchmark_score": 466
+      "gpu_name": "GT 720M",
+      "benchmark_score": 467
     },
     {
       "gpu_name": "HD 7660D + 7470 Dual",
+      "benchmark_score": 466
+    },
+    {
+      "gpu_name": "SUMO 9644",
       "benchmark_score": 466
     },
     {
@@ -4973,11 +5033,11 @@
       "benchmark_score": 466
     },
     {
-      "gpu_name": "FirePro V5700",
+      "gpu_name": "HD 7550M",
       "benchmark_score": 465
     },
     {
-      "gpu_name": "HD 7550M",
+      "gpu_name": "FirePro V5700",
       "benchmark_score": 465
     },
     {
@@ -4985,16 +5045,12 @@
       "benchmark_score": 463
     },
     {
-      "gpu_name": "8800M GTX",
-      "benchmark_score": 462
-    },
-    {
       "gpu_name": "9800M GTX",
       "benchmark_score": 462
     },
     {
-      "gpu_name": "9800M GS",
-      "benchmark_score": 460
+      "gpu_name": "8800M GTX",
+      "benchmark_score": 462
     },
     {
       "gpu_name": "GT 525M",
@@ -5002,6 +5058,10 @@
     },
     {
       "gpu_name": "HD 7660G + HD 7600M N HD 7600M Dual",
+      "benchmark_score": 460
+    },
+    {
+      "gpu_name": "9800M GS",
       "benchmark_score": 460
     },
     {
@@ -5013,15 +5073,11 @@
       "benchmark_score": 453
     },
     {
-      "gpu_name": "HIS DIGITAL HD 4650 AGP",
-      "benchmark_score": 452
-    },
-    {
-      "gpu_name": "R7 M260",
-      "benchmark_score": 452
-    },
-    {
       "gpu_name": "HD 8450G + HD 8600M Dual",
+      "benchmark_score": 452
+    },
+    {
+      "gpu_name": "HIS DIGITAL HD 4650 AGP",
       "benchmark_score": 452
     },
     {
@@ -5029,11 +5085,11 @@
       "benchmark_score": 452
     },
     {
-      "gpu_name": "710A",
-      "benchmark_score": 451
+      "gpu_name": "R7 M260",
+      "benchmark_score": 452
     },
     {
-      "gpu_name": "HD Family",
+      "gpu_name": "710A",
       "benchmark_score": 451
     },
     {
@@ -5042,6 +5098,10 @@
     },
     {
       "gpu_name": "HD 7650M",
+      "benchmark_score": 451
+    },
+    {
+      "gpu_name": "HD Family",
       "benchmark_score": 451
     },
     {
@@ -5081,11 +5141,11 @@
       "benchmark_score": 444
     },
     {
-      "gpu_name": "HD 8350G",
+      "gpu_name": "HD 7620G + HD 8600M Dual",
       "benchmark_score": 443
     },
     {
-      "gpu_name": "HD 7620G + HD 8600M Dual",
+      "gpu_name": "HD 8350G",
       "benchmark_score": 443
     },
     {
@@ -5105,11 +5165,11 @@
       "benchmark_score": 435
     },
     {
-      "gpu_name": "HD 8410G",
+      "gpu_name": "HD 7600G + HD Dual",
       "benchmark_score": 435
     },
     {
-      "gpu_name": "HD 7600G + HD Dual",
+      "gpu_name": "HD 8410G",
       "benchmark_score": 435
     },
     {
@@ -5121,11 +5181,11 @@
       "benchmark_score": 433
     },
     {
-      "gpu_name": "HD 3850 AGP",
+      "gpu_name": "R5 M240",
       "benchmark_score": 432
     },
     {
-      "gpu_name": "R5 M240",
+      "gpu_name": "HD 3850 AGP",
       "benchmark_score": 432
     },
     {
@@ -5145,11 +5205,11 @@
       "benchmark_score": 424
     },
     {
-      "gpu_name": "HD 7600G + 7550M Dual",
+      "gpu_name": "HD 7640G N HD 7640G + HD 8570M Dual",
       "benchmark_score": 423
     },
     {
-      "gpu_name": "HD 7640G N HD 7640G + HD 8570M Dual",
+      "gpu_name": "HD 7600G + 7550M Dual",
       "benchmark_score": 423
     },
     {
@@ -5157,11 +5217,11 @@
       "benchmark_score": 423
     },
     {
-      "gpu_name": "HD 8570M",
+      "gpu_name": "GT 330",
       "benchmark_score": 422
     },
     {
-      "gpu_name": "GT 330",
+      "gpu_name": "HD 8570M",
       "benchmark_score": 422
     },
     {
@@ -5169,11 +5229,11 @@
       "benchmark_score": 420
     },
     {
-      "gpu_name": "GT 420M",
+      "gpu_name": "R5 M320",
       "benchmark_score": 418
     },
     {
-      "gpu_name": "R5 M320",
+      "gpu_name": "GT 420M",
       "benchmark_score": 418
     },
     {
@@ -5183,7 +5243,9 @@
     {
       "gpu_name": "HD 8610G",
       "benchmark_score": 414
-    },
+    }
+  ],
+  "C": [
     {
       "gpu_name": "GTX 260M",
       "benchmark_score": 412
@@ -5197,19 +5259,17 @@
       "benchmark_score": 410
     },
     {
-      "gpu_name": "GTS 350M",
+      "gpu_name": "HD 7470M",
       "benchmark_score": 408
     },
     {
-      "gpu_name": "HD 7470M",
+      "gpu_name": "GTS 350M",
       "benchmark_score": 408
     },
     {
       "gpu_name": "HD 7640G + HD 7600M N HD 7600M Dual",
       "benchmark_score": 407
-    }
-  ],
-  "C": [
+    },
     {
       "gpu_name": "FirePro M2000",
       "benchmark_score": 406
@@ -5271,11 +5331,11 @@
       "benchmark_score": 388
     },
     {
-      "gpu_name": "Quadro FX 3700",
+      "gpu_name": "HD 4670",
       "benchmark_score": 384
     },
     {
-      "gpu_name": "HD 4670",
+      "gpu_name": "Quadro FX 3700",
       "benchmark_score": 384
     },
     {
@@ -5303,11 +5363,11 @@
       "benchmark_score": 377
     },
     {
-      "gpu_name": "HD 8570D + HD8490 Dual",
+      "gpu_name": "PHDGD Ivy 4",
       "benchmark_score": 374
     },
     {
-      "gpu_name": "PHDGD Ivy 4",
+      "gpu_name": "HD 8570D + HD8490 Dual",
       "benchmark_score": 374
     },
     {
@@ -5323,7 +5383,7 @@
       "benchmark_score": 367
     },
     {
-      "gpu_name": "Mobility Radeon HD 3850",
+      "gpu_name": "HD4670",
       "benchmark_score": 366
     },
     {
@@ -5331,7 +5391,7 @@
       "benchmark_score": 366
     },
     {
-      "gpu_name": "HD4670",
+      "gpu_name": "Mobility Radeon HD 3850",
       "benchmark_score": 366
     },
     {
@@ -5351,11 +5411,11 @@
       "benchmark_score": 362
     },
     {
-      "gpu_name": "HD 8510G",
+      "gpu_name": "HD 8450G",
       "benchmark_score": 361
     },
     {
-      "gpu_name": "HD 8450G",
+      "gpu_name": "HD 8510G",
       "benchmark_score": 361
     },
     {
@@ -5367,19 +5427,19 @@
       "benchmark_score": 356
     },
     {
-      "gpu_name": "GT 705",
-      "benchmark_score": 355
-    },
-    {
       "gpu_name": "HD 6620G",
       "benchmark_score": 355
     },
     {
-      "gpu_name": "Mobility Radeon HD 565v",
-      "benchmark_score": 353
+      "gpu_name": "GT 705",
+      "benchmark_score": 355
     },
     {
       "gpu_name": "HD 6480M",
+      "benchmark_score": 353
+    },
+    {
+      "gpu_name": "Mobility Radeon HD 565v",
       "benchmark_score": 353
     },
     {
@@ -5403,15 +5463,15 @@
       "benchmark_score": 344
     },
     {
-      "gpu_name": "FirePro 3D V3750",
-      "benchmark_score": 341
-    },
-    {
       "gpu_name": "HD 8310E",
       "benchmark_score": 341
     },
     {
       "gpu_name": "FireGL V5600",
+      "benchmark_score": 341
+    },
+    {
+      "gpu_name": "FirePro 3D V3750",
       "benchmark_score": 341
     },
     {
@@ -5439,7 +5499,7 @@
       "benchmark_score": 333
     },
     {
-      "gpu_name": "R5 310",
+      "gpu_name": "8800 GS",
       "benchmark_score": 332
     },
     {
@@ -5447,7 +5507,7 @@
       "benchmark_score": 332
     },
     {
-      "gpu_name": "8800 GS",
+      "gpu_name": "R5 310",
       "benchmark_score": 332
     },
     {
@@ -5459,7 +5519,7 @@
       "benchmark_score": 330
     },
     {
-      "gpu_name": "GT 625",
+      "gpu_name": "R5 235",
       "benchmark_score": 329
     },
     {
@@ -5467,7 +5527,7 @@
       "benchmark_score": 329
     },
     {
-      "gpu_name": "R5 235",
+      "gpu_name": "GT 625",
       "benchmark_score": 329
     },
     {
@@ -5479,11 +5539,11 @@
       "benchmark_score": 326
     },
     {
-      "gpu_name": "GT 120 / 9500 GT",
+      "gpu_name": "HD 6530D",
       "benchmark_score": 325
     },
     {
-      "gpu_name": "HD 6530D",
+      "gpu_name": "GT 120 / 9500 GT",
       "benchmark_score": 325
     },
     {
@@ -5495,15 +5555,15 @@
       "benchmark_score": 322
     },
     {
-      "gpu_name": "HD 7600G",
-      "benchmark_score": 320
-    },
-    {
       "gpu_name": "HD6370D",
       "benchmark_score": 320
     },
     {
       "gpu_name": "240M GT",
+      "benchmark_score": 320
+    },
+    {
+      "gpu_name": "HD 7600G",
       "benchmark_score": 320
     },
     {
@@ -5523,15 +5583,15 @@
       "benchmark_score": 312
     },
     {
+      "gpu_name": "HD 8370D",
+      "benchmark_score": 311
+    },
+    {
       "gpu_name": "HD 7420G",
       "benchmark_score": 311
     },
     {
       "gpu_name": "HD 7520G + 8600/8700M Dual",
-      "benchmark_score": 311
-    },
-    {
-      "gpu_name": "HD 8370D",
       "benchmark_score": 311
     },
     {
@@ -5551,15 +5611,15 @@
       "benchmark_score": 301
     },
     {
-      "gpu_name": "Q965/Q963 Express",
-      "benchmark_score": 300
-    },
-    {
       "gpu_name": "HD 6520G",
       "benchmark_score": 300
     },
     {
       "gpu_name": "R5E",
+      "benchmark_score": 300
+    },
+    {
+      "gpu_name": "Q965/Q963 Express",
       "benchmark_score": 300
     },
     {
@@ -5575,6 +5635,10 @@
       "benchmark_score": 294
     },
     {
+      "gpu_name": "GRID K120Q",
+      "benchmark_score": 293
+    },
+    {
       "gpu_name": "9600M GT / GeForce GT 220M",
       "benchmark_score": 293
     },
@@ -5583,15 +5647,11 @@
       "benchmark_score": 293
     },
     {
-      "gpu_name": "GRID K120Q",
-      "benchmark_score": 293
-    },
-    {
-      "gpu_name": "610M",
+      "gpu_name": "Quadro FX 3500",
       "benchmark_score": 292
     },
     {
-      "gpu_name": "Quadro FX 3500",
+      "gpu_name": "610M",
       "benchmark_score": 292
     },
     {
@@ -5619,19 +5679,19 @@
       "benchmark_score": 288
     },
     {
-      "gpu_name": "GT 415M",
-      "benchmark_score": 286
-    },
-    {
       "gpu_name": "NVS 315",
       "benchmark_score": 286
     },
     {
-      "gpu_name": "Mobile Intel HD",
-      "benchmark_score": 285
+      "gpu_name": "GT 415M",
+      "benchmark_score": 286
     },
     {
       "gpu_name": "HD 7480D",
+      "benchmark_score": 285
+    },
+    {
+      "gpu_name": "Mobile Intel HD",
       "benchmark_score": 285
     },
     {
@@ -5659,15 +5719,15 @@
       "benchmark_score": 273
     },
     {
+      "gpu_name": "HD 8280G",
+      "benchmark_score": 270
+    },
+    {
       "gpu_name": "9650M GS",
       "benchmark_score": 270
     },
     {
       "gpu_name": "Go 7900 GTX",
-      "benchmark_score": 270
-    },
-    {
-      "gpu_name": "HD 8280G",
       "benchmark_score": 270
     },
     {
@@ -5715,6 +5775,10 @@
       "benchmark_score": 258
     },
     {
+      "gpu_name": "510",
+      "benchmark_score": 257
+    },
+    {
       "gpu_name": "HD 3000",
       "benchmark_score": 257
     },
@@ -5724,10 +5788,6 @@
     },
     {
       "gpu_name": "NVS 4200M",
-      "benchmark_score": 257
-    },
-    {
-      "gpu_name": "510",
       "benchmark_score": 257
     },
     {
@@ -5779,19 +5839,19 @@
       "benchmark_score": 242
     },
     {
-      "gpu_name": "Quadro FX 5500",
-      "benchmark_score": 242
-    },
-    {
       "gpu_name": "NVS 310",
       "benchmark_score": 242
     },
     {
-      "gpu_name": "HD 8240",
-      "benchmark_score": 241
+      "gpu_name": "Quadro FX 5500",
+      "benchmark_score": 242
     },
     {
       "gpu_name": "HD 8280E",
+      "benchmark_score": 241
+    },
+    {
+      "gpu_name": "HD 8240",
       "benchmark_score": 241
     },
     {
@@ -5839,10 +5899,6 @@
       "benchmark_score": 222
     },
     {
-      "gpu_name": "HD 7450",
-      "benchmark_score": 221
-    },
-    {
       "gpu_name": "HD6450",
       "benchmark_score": 221
     },
@@ -5851,15 +5907,19 @@
       "benchmark_score": 221
     },
     {
+      "gpu_name": "HD 7450",
+      "benchmark_score": 221
+    },
+    {
       "gpu_name": "A6 Micro 6500T Quad Core APU with RadeonR4",
       "benchmark_score": 220
     },
     {
-      "gpu_name": "320M",
+      "gpu_name": "HD 4650",
       "benchmark_score": 219
     },
     {
-      "gpu_name": "Mobility FireGL V5725",
+      "gpu_name": "320M",
       "benchmark_score": 219
     },
     {
@@ -5867,7 +5927,7 @@
       "benchmark_score": 219
     },
     {
-      "gpu_name": "HD 4650",
+      "gpu_name": "Mobility FireGL V5725",
       "benchmark_score": 219
     },
     {
@@ -5895,11 +5955,11 @@
       "benchmark_score": 213
     },
     {
-      "gpu_name": "WinFast GT 610",
+      "gpu_name": "2nd Generation SandyBridge HD",
       "benchmark_score": 212
     },
     {
-      "gpu_name": "2nd Generation SandyBridge HD",
+      "gpu_name": "WinFast GT 610",
       "benchmark_score": 212
     },
     {
@@ -5911,11 +5971,11 @@
       "benchmark_score": 211
     },
     {
-      "gpu_name": "Go 7600 GT",
+      "gpu_name": "Go 7800 GTX",
       "benchmark_score": 210
     },
     {
-      "gpu_name": "Go 7800 GTX",
+      "gpu_name": "Go 7600 GT",
       "benchmark_score": 210
     },
     {
@@ -5931,11 +5991,11 @@
       "benchmark_score": 208
     },
     {
-      "gpu_name": "R3E",
+      "gpu_name": "i gfx driver ci master 9938",
       "benchmark_score": 206
     },
     {
-      "gpu_name": "i gfx driver ci master 9938",
+      "gpu_name": "R3E",
       "benchmark_score": 206
     },
     {
@@ -5943,11 +6003,11 @@
       "benchmark_score": 206
     },
     {
-      "gpu_name": "GT 240M",
+      "gpu_name": "2nd Generation SandyBridge HD 3000",
       "benchmark_score": 205
     },
     {
-      "gpu_name": "2nd Generation SandyBridge HD 3000",
+      "gpu_name": "GT 240M",
       "benchmark_score": 205
     },
     {
@@ -5955,11 +6015,11 @@
       "benchmark_score": 205
     },
     {
-      "gpu_name": "HD 6380G",
+      "gpu_name": "7600 GT",
       "benchmark_score": 204
     },
     {
-      "gpu_name": "7600 GT",
+      "gpu_name": "HD 6380G",
       "benchmark_score": 204
     },
     {
@@ -5971,6 +6031,10 @@
       "benchmark_score": 201
     },
     {
+      "gpu_name": "Mobility Radeon HD 545v",
+      "benchmark_score": 200
+    },
+    {
       "gpu_name": "HD 6450",
       "benchmark_score": 200
     },
@@ -5979,19 +6043,15 @@
       "benchmark_score": 200
     },
     {
-      "gpu_name": "Mobility Radeon HD 545v",
-      "benchmark_score": 200
-    },
-    {
       "gpu_name": "HD7450",
       "benchmark_score": 199
     },
     {
-      "gpu_name": "Quadro FX 770M",
+      "gpu_name": "HD 6320M",
       "benchmark_score": 198
     },
     {
-      "gpu_name": "HD 6320M",
+      "gpu_name": "Quadro FX 770M",
       "benchmark_score": 198
     },
     {
@@ -6023,19 +6083,19 @@
       "benchmark_score": 192
     },
     {
-      "gpu_name": "Mobility Radeon HD 4550",
-      "benchmark_score": 191
-    },
-    {
       "gpu_name": "HD 8210",
       "benchmark_score": 191
     },
     {
-      "gpu_name": "NVS 5100M",
-      "benchmark_score": 190
+      "gpu_name": "Mobility Radeon HD 4550",
+      "benchmark_score": 191
     },
     {
       "gpu_name": "Quadro FX 1500",
+      "benchmark_score": 190
+    },
+    {
+      "gpu_name": "NVS 5100M",
       "benchmark_score": 190
     },
     {
@@ -6047,15 +6107,15 @@
       "benchmark_score": 187
     },
     {
-      "gpu_name": "Quadro FX 3450/4000 SDI",
-      "benchmark_score": 186
-    },
-    {
       "gpu_name": "Quadro FX 380",
       "benchmark_score": 186
     },
     {
       "gpu_name": "Quadro FX 1600M",
+      "benchmark_score": 186
+    },
+    {
+      "gpu_name": "Quadro FX 3450/4000 SDI",
       "benchmark_score": 186
     },
     {
@@ -6091,11 +6151,11 @@
       "benchmark_score": 176
     },
     {
-      "gpu_name": "GT 120",
+      "gpu_name": "Mobility Radeon HD 530v",
       "benchmark_score": 175
     },
     {
-      "gpu_name": "Mobility Radeon HD 530v",
+      "gpu_name": "GT 120",
       "benchmark_score": 175
     },
     {
@@ -6107,10 +6167,6 @@
       "benchmark_score": 173
     },
     {
-      "gpu_name": "9200",
-      "benchmark_score": 171
-    },
-    {
       "gpu_name": "Quadro FX 1500M",
       "benchmark_score": 171
     },
@@ -6119,11 +6175,15 @@
       "benchmark_score": 171
     },
     {
-      "gpu_name": "HDG 4670",
-      "benchmark_score": 170
+      "gpu_name": "9200",
+      "benchmark_score": 171
     },
     {
       "gpu_name": "FirePro 2460",
+      "benchmark_score": 170
+    },
+    {
+      "gpu_name": "HDG 4670",
       "benchmark_score": 170
     },
     {
@@ -6135,11 +6195,11 @@
       "benchmark_score": 166
     },
     {
-      "gpu_name": "HD manual gen9 2015 133271",
+      "gpu_name": "HD 8350",
       "benchmark_score": 165
     },
     {
-      "gpu_name": "HD 8350",
+      "gpu_name": "HD manual gen9 2015 133271",
       "benchmark_score": 165
     },
     {
@@ -6159,6 +6219,10 @@
       "benchmark_score": 158
     },
     {
+      "gpu_name": "HD 7340",
+      "benchmark_score": 157
+    },
+    {
       "gpu_name": "9200M GE",
       "benchmark_score": 157
     },
@@ -6167,15 +6231,11 @@
       "benchmark_score": 157
     },
     {
-      "gpu_name": "HD 7340",
-      "benchmark_score": 157
-    },
-    {
-      "gpu_name": "HD 4300/4500 Serisi",
+      "gpu_name": "Quadro FX 570",
       "benchmark_score": 156
     },
     {
-      "gpu_name": "Quadro FX 570",
+      "gpu_name": "HD 4300/4500 Serisi",
       "benchmark_score": 156
     },
     {
@@ -6191,15 +6251,15 @@
       "benchmark_score": 152
     },
     {
+      "gpu_name": "X1950 CrossFire Edition",
+      "benchmark_score": 151
+    },
+    {
       "gpu_name": "HD 3670",
       "benchmark_score": 151
     },
     {
       "gpu_name": "305M",
-      "benchmark_score": 151
-    },
-    {
-      "gpu_name": "X1950 CrossFire Edition",
       "benchmark_score": 151
     },
     {
@@ -6227,11 +6287,11 @@
       "benchmark_score": 147
     },
     {
-      "gpu_name": "G100",
+      "gpu_name": "ZX Chrome 645/640 GPU",
       "benchmark_score": 147
     },
     {
-      "gpu_name": "ZX Chrome 645/640 GPU",
+      "gpu_name": "G100",
       "benchmark_score": 147
     },
     {
@@ -6259,12 +6319,16 @@
       "benchmark_score": 142
     },
     {
+      "gpu_name": "6800 GT",
+      "benchmark_score": 142
+    },
+    {
       "gpu_name": "HD 6300M",
       "benchmark_score": 142
     },
     {
-      "gpu_name": "6800 GT",
-      "benchmark_score": 142
+      "gpu_name": "EG PARK",
+      "benchmark_score": 141
     },
     {
       "gpu_name": "HD 6350",
@@ -6275,23 +6339,19 @@
       "benchmark_score": 141
     },
     {
-      "gpu_name": "EG PARK",
-      "benchmark_score": 141
-    },
-    {
       "gpu_name": "HD 4290",
       "benchmark_score": 141
-    },
-    {
-      "gpu_name": "nForce 760i SLI",
-      "benchmark_score": 140
     },
     {
       "gpu_name": "HD 6290M",
       "benchmark_score": 140
     },
     {
-      "gpu_name": "6800 Ultra",
+      "gpu_name": "nForce 760i SLI",
+      "benchmark_score": 140
+    },
+    {
+      "gpu_name": "NVS 2100M",
       "benchmark_score": 139
     },
     {
@@ -6299,19 +6359,19 @@
       "benchmark_score": 139
     },
     {
-      "gpu_name": "NVS 2100M",
+      "gpu_name": "6800 Ultra",
       "benchmark_score": 139
-    },
-    {
-      "gpu_name": "Go 6800 Ultra",
-      "benchmark_score": 138
     },
     {
       "gpu_name": "HD 5450",
       "benchmark_score": 138
     },
     {
-      "gpu_name": "X1900 CrossFire Edition",
+      "gpu_name": "Go 6800 Ultra",
+      "benchmark_score": 138
+    },
+    {
+      "gpu_name": "6600 GT",
       "benchmark_score": 137
     },
     {
@@ -6319,7 +6379,7 @@
       "benchmark_score": 137
     },
     {
-      "gpu_name": "6600 GT",
+      "gpu_name": "X1900 CrossFire Edition",
       "benchmark_score": 137
     },
     {
@@ -6327,23 +6387,7 @@
       "benchmark_score": 136
     },
     {
-      "gpu_name": "R5 220",
-      "benchmark_score": 135
-    },
-    {
-      "gpu_name": "Mobility Radeon HD 4330",
-      "benchmark_score": 135
-    },
-    {
-      "gpu_name": "Mobility Radeon X1900",
-      "benchmark_score": 135
-    },
-    {
       "gpu_name": "Mobility Radeon HD 4570",
-      "benchmark_score": 135
-    },
-    {
-      "gpu_name": "9500 GT",
       "benchmark_score": 135
     },
     {
@@ -6351,11 +6395,23 @@
       "benchmark_score": 135
     },
     {
-      "gpu_name": "EAH5450",
-      "benchmark_score": 134
+      "gpu_name": "Mobility Radeon HD 4330",
+      "benchmark_score": 135
     },
     {
-      "gpu_name": "7650 GS",
+      "gpu_name": "9500 GT",
+      "benchmark_score": 135
+    },
+    {
+      "gpu_name": "R5 220",
+      "benchmark_score": 135
+    },
+    {
+      "gpu_name": "Mobility Radeon X1900",
+      "benchmark_score": 135
+    },
+    {
+      "gpu_name": "G102M",
       "benchmark_score": 134
     },
     {
@@ -6363,27 +6419,27 @@
       "benchmark_score": 134
     },
     {
-      "gpu_name": "G102M",
+      "gpu_name": "7650 GS",
       "benchmark_score": 134
     },
     {
-      "gpu_name": "9600M GT",
-      "benchmark_score": 132
+      "gpu_name": "EAH5450",
+      "benchmark_score": 134
     },
     {
       "gpu_name": "RadeonT",
       "benchmark_score": 132
     },
     {
-      "gpu_name": "HD 7310",
-      "benchmark_score": 130
+      "gpu_name": "9600M GT",
+      "benchmark_score": 132
     },
     {
       "gpu_name": "Mobility Radeon HD 3650",
       "benchmark_score": 130
     },
     {
-      "gpu_name": "MOBILITY RADEON X1800",
+      "gpu_name": "HD 7310",
       "benchmark_score": 130
     },
     {
@@ -6391,15 +6447,23 @@
       "benchmark_score": 130
     },
     {
+      "gpu_name": "MOBILITY RADEON X1800",
+      "benchmark_score": 130
+    },
+    {
       "gpu_name": "9300 / nForce 730i",
       "benchmark_score": 129
     },
     {
-      "gpu_name": "FireGL V7300",
+      "gpu_name": "Quadro NVS 320M",
       "benchmark_score": 128
     },
     {
       "gpu_name": "6800 XT",
+      "benchmark_score": 128
+    },
+    {
+      "gpu_name": "FireGL V7300",
       "benchmark_score": 128
     },
     {
@@ -6411,11 +6475,7 @@
       "benchmark_score": 128
     },
     {
-      "gpu_name": "Quadro NVS 320M",
-      "benchmark_score": 128
-    },
-    {
-      "gpu_name": "All in Wonder X1900",
+      "gpu_name": "HD 3300",
       "benchmark_score": 127
     },
     {
@@ -6423,7 +6483,7 @@
       "benchmark_score": 127
     },
     {
-      "gpu_name": "HD 3300",
+      "gpu_name": "All in Wonder X1900",
       "benchmark_score": 127
     },
     {
@@ -6435,14 +6495,6 @@
       "benchmark_score": 125
     },
     {
-      "gpu_name": "8700M GT",
-      "benchmark_score": 124
-    },
-    {
-      "gpu_name": "M76M",
-      "benchmark_score": 124
-    },
-    {
       "gpu_name": "Quadro FX 1400",
       "benchmark_score": 124
     },
@@ -6451,15 +6503,15 @@
       "benchmark_score": 124
     },
     {
-      "gpu_name": "HD 7290M",
-      "benchmark_score": 123
+      "gpu_name": "8700M GT",
+      "benchmark_score": 124
     },
     {
-      "gpu_name": "HD 4250",
-      "benchmark_score": 123
+      "gpu_name": "M76M",
+      "benchmark_score": 124
     },
     {
-      "gpu_name": "Matrox G200e WDDM 2.0",
+      "gpu_name": "HD 6310",
       "benchmark_score": 123
     },
     {
@@ -6467,11 +6519,19 @@
       "benchmark_score": 123
     },
     {
-      "gpu_name": "HD 6310",
+      "gpu_name": "HD 7290M",
       "benchmark_score": 123
     },
     {
-      "gpu_name": "310",
+      "gpu_name": "Matrox G200e WDDM 2.0",
+      "benchmark_score": 123
+    },
+    {
+      "gpu_name": "HD 4250",
+      "benchmark_score": 123
+    },
+    {
+      "gpu_name": "G210M",
       "benchmark_score": 122
     },
     {
@@ -6479,11 +6539,11 @@
       "benchmark_score": 122
     },
     {
-      "gpu_name": "G210M",
+      "gpu_name": "9500M G",
       "benchmark_score": 122
     },
     {
-      "gpu_name": "9500M G",
+      "gpu_name": "310",
       "benchmark_score": 122
     },
     {
@@ -6507,15 +6567,15 @@
       "benchmark_score": 120
     },
     {
-      "gpu_name": "RV530 PRO",
-      "benchmark_score": 119
-    },
-    {
       "gpu_name": "9600M GS",
       "benchmark_score": 119
     },
     {
       "gpu_name": "HD 2400 XT",
+      "benchmark_score": 119
+    },
+    {
+      "gpu_name": "RV530 PRO",
       "benchmark_score": 119
     },
     {
@@ -6527,7 +6587,7 @@
       "benchmark_score": 118
     },
     {
-      "gpu_name": "FireMV 2260",
+      "gpu_name": "Mobile Intel 45 Express Chipsatzfamilie",
       "benchmark_score": 117
     },
     {
@@ -6535,23 +6595,23 @@
       "benchmark_score": 117
     },
     {
-      "gpu_name": "X1700 Targa Edition",
-      "benchmark_score": 117
-    },
-    {
       "gpu_name": "8600 GT",
       "benchmark_score": 117
     },
     {
-      "gpu_name": "Mobile Intel 45 Express Chipsatzfamilie",
+      "gpu_name": "FireMV 2260",
       "benchmark_score": 117
     },
     {
-      "gpu_name": "X1600 XT",
-      "benchmark_score": 116
+      "gpu_name": "X1700 Targa Edition",
+      "benchmark_score": 117
     },
     {
       "gpu_name": "315M",
+      "benchmark_score": 116
+    },
+    {
+      "gpu_name": "X1600 XT",
       "benchmark_score": 116
     },
     {
@@ -6559,15 +6619,7 @@
       "benchmark_score": 116
     },
     {
-      "gpu_name": "FireGL V5200",
-      "benchmark_score": 115
-    },
-    {
       "gpu_name": "8500 GT",
-      "benchmark_score": 115
-    },
-    {
-      "gpu_name": "Go 7800",
       "benchmark_score": 115
     },
     {
@@ -6583,7 +6635,15 @@
       "benchmark_score": 115
     },
     {
-      "gpu_name": "NVS 300",
+      "gpu_name": "Go 7800",
+      "benchmark_score": 115
+    },
+    {
+      "gpu_name": "FireGL V5200",
+      "benchmark_score": 115
+    },
+    {
+      "gpu_name": "HD 2400 Pro",
       "benchmark_score": 114
     },
     {
@@ -6591,8 +6651,12 @@
       "benchmark_score": 114
     },
     {
-      "gpu_name": "HD 2400 Pro",
+      "gpu_name": "NVS 300",
       "benchmark_score": 114
+    },
+    {
+      "gpu_name": "Sapphire RADEON X800 GT",
+      "benchmark_score": 113
     },
     {
       "gpu_name": "X1950 Pro",
@@ -6607,11 +6671,7 @@
       "benchmark_score": 113
     },
     {
-      "gpu_name": "Sapphire RADEON X800 GT",
-      "benchmark_score": 113
-    },
-    {
-      "gpu_name": "HD Modded",
+      "gpu_name": "HD 4200",
       "benchmark_score": 112
     },
     {
@@ -6619,24 +6679,8 @@
       "benchmark_score": 112
     },
     {
-      "gpu_name": "HD 4200",
+      "gpu_name": "HD Modded",
       "benchmark_score": 112
-    },
-    {
-      "gpu_name": "FireGL V7350",
-      "benchmark_score": 111
-    },
-    {
-      "gpu_name": "310M",
-      "benchmark_score": 111
-    },
-    {
-      "gpu_name": "9200M GS",
-      "benchmark_score": 111
-    },
-    {
-      "gpu_name": "9300 GS",
-      "benchmark_score": 111
     },
     {
       "gpu_name": "Mobility Radeon HD 3400 Serisi",
@@ -6647,11 +6691,23 @@
       "benchmark_score": 111
     },
     {
-      "gpu_name": "VIA/S3G Chrome 645/640 GPU",
-      "benchmark_score": 110
+      "gpu_name": "FireGL V7350",
+      "benchmark_score": 111
     },
     {
-      "gpu_name": "XFX Radeon HD 4650 AGP",
+      "gpu_name": "9200M GS",
+      "benchmark_score": 111
+    },
+    {
+      "gpu_name": "310M",
+      "benchmark_score": 111
+    },
+    {
+      "gpu_name": "9300 GS",
+      "benchmark_score": 111
+    },
+    {
+      "gpu_name": "VIA/S3G Chrome 645/640 GPU",
       "benchmark_score": 110
     },
     {
@@ -6659,19 +6715,23 @@
       "benchmark_score": 110
     },
     {
-      "gpu_name": "6800 LE",
-      "benchmark_score": 110
-    },
-    {
       "gpu_name": "HD 2600 Pro AGP",
       "benchmark_score": 110
     },
     {
-      "gpu_name": "HD 6290",
-      "benchmark_score": 109
+      "gpu_name": "6800 LE",
+      "benchmark_score": 110
+    },
+    {
+      "gpu_name": "XFX Radeon HD 4650 AGP",
+      "benchmark_score": 110
     },
     {
       "gpu_name": "HD 4330",
+      "benchmark_score": 109
+    },
+    {
+      "gpu_name": "HD 6290",
       "benchmark_score": 109
     },
     {
@@ -6683,12 +6743,16 @@
       "benchmark_score": 108
     },
     {
+      "gpu_name": "Infoshock 3000",
+      "benchmark_score": 107
+    },
+    {
       "gpu_name": "GT 320M",
       "benchmark_score": 107
     },
     {
-      "gpu_name": "Infoshock 3000",
-      "benchmark_score": 107
+      "gpu_name": "X1950 GT",
+      "benchmark_score": 106
     },
     {
       "gpu_name": "Go 6800",
@@ -6699,15 +6763,7 @@
       "benchmark_score": 106
     },
     {
-      "gpu_name": "X1950 GT",
-      "benchmark_score": 106
-    },
-    {
       "gpu_name": "9400 GT",
-      "benchmark_score": 105
-    },
-    {
-      "gpu_name": "9450",
       "benchmark_score": 105
     },
     {
@@ -6715,15 +6771,11 @@
       "benchmark_score": 105
     },
     {
+      "gpu_name": "9450",
+      "benchmark_score": 105
+    },
+    {
       "gpu_name": "Quadro FX 3400/4400",
-      "benchmark_score": 104
-    },
-    {
-      "gpu_name": "M880G with Mobility Radeon HD 4250",
-      "benchmark_score": 104
-    },
-    {
-      "gpu_name": "9500M",
       "benchmark_score": 104
     },
     {
@@ -6731,15 +6783,15 @@
       "benchmark_score": 104
     },
     {
-      "gpu_name": "6800 GS/XT",
-      "benchmark_score": 103
+      "gpu_name": "9500M",
+      "benchmark_score": 104
+    },
+    {
+      "gpu_name": "M880G with Mobility Radeon HD 4250",
+      "benchmark_score": 104
     },
     {
       "gpu_name": "FireGL V3400",
-      "benchmark_score": 103
-    },
-    {
-      "gpu_name": "G210",
       "benchmark_score": 103
     },
     {
@@ -6751,7 +6803,15 @@
       "benchmark_score": 103
     },
     {
-      "gpu_name": "8300",
+      "gpu_name": "G210",
+      "benchmark_score": 103
+    },
+    {
+      "gpu_name": "6800 GS/XT",
+      "benchmark_score": 103
+    },
+    {
+      "gpu_name": "Quadro FX Go1400",
       "benchmark_score": 102
     },
     {
@@ -6759,7 +6819,7 @@
       "benchmark_score": 102
     },
     {
-      "gpu_name": "Quadro FX Go1400",
+      "gpu_name": "8300",
       "benchmark_score": 102
     },
     {
@@ -6767,23 +6827,23 @@
       "benchmark_score": 101
     },
     {
-      "gpu_name": "Media Accelerator HD",
-      "benchmark_score": 99
-    },
-    {
       "gpu_name": "X1600 Pro",
       "benchmark_score": 99
     },
     {
+      "gpu_name": "Media Accelerator HD",
+      "benchmark_score": 99
+    },
+    {
+      "gpu_name": "3000",
+      "benchmark_score": 98
+    },
+    {
+      "gpu_name": "ION LE",
+      "benchmark_score": 98
+    },
+    {
       "gpu_name": "8400M GS",
-      "benchmark_score": 98
-    },
-    {
-      "gpu_name": "X800 XT",
-      "benchmark_score": 98
-    },
-    {
-      "gpu_name": "Mobility Radeon HD 3430",
       "benchmark_score": 98
     },
     {
@@ -6795,11 +6855,11 @@
       "benchmark_score": 98
     },
     {
-      "gpu_name": "3000",
+      "gpu_name": "X800 XT",
       "benchmark_score": 98
     },
     {
-      "gpu_name": "ION LE",
+      "gpu_name": "Mobility Radeon HD 3430",
       "benchmark_score": 98
     },
     {
@@ -6815,11 +6875,11 @@
       "benchmark_score": 97
     },
     {
-      "gpu_name": "6700 XL",
+      "gpu_name": "MEDION RADEON X740XL",
       "benchmark_score": 95
     },
     {
-      "gpu_name": "MEDION RADEON X740XL",
+      "gpu_name": "6700 XL",
       "benchmark_score": 95
     },
     {
@@ -6835,19 +6895,11 @@
       "benchmark_score": 94
     },
     {
-      "gpu_name": "Quadro NVS 150M",
-      "benchmark_score": 93
-    },
-    {
-      "gpu_name": "Mobility Radeon HD 4270",
-      "benchmark_score": 93
-    },
-    {
       "gpu_name": "Quadro FX 370M",
       "benchmark_score": 93
     },
     {
-      "gpu_name": "M880G with Mobility Radeon HD 4200",
+      "gpu_name": "Quadro NVS 150M",
       "benchmark_score": 93
     },
     {
@@ -6859,19 +6911,15 @@
       "benchmark_score": 93
     },
     {
+      "gpu_name": "Mobility Radeon HD 4270",
+      "benchmark_score": 93
+    },
+    {
+      "gpu_name": "M880G with Mobility Radeon HD 4200",
+      "benchmark_score": 93
+    },
+    {
       "gpu_name": "G205M",
-      "benchmark_score": 92
-    },
-    {
-      "gpu_name": "9300M GS",
-      "benchmark_score": 92
-    },
-    {
-      "gpu_name": "Mobility Radeon X1600",
-      "benchmark_score": 92
-    },
-    {
-      "gpu_name": "8600 GS",
       "benchmark_score": 92
     },
     {
@@ -6879,31 +6927,43 @@
       "benchmark_score": 92
     },
     {
+      "gpu_name": "8600 GS",
+      "benchmark_score": 92
+    },
+    {
+      "gpu_name": "Mobility Radeon X1600",
+      "benchmark_score": 92
+    },
+    {
       "gpu_name": "nForce 780a SLI",
       "benchmark_score": 92
     },
     {
-      "gpu_name": "Mobility Radeon HD 3450",
-      "benchmark_score": 91
+      "gpu_name": "9300M GS",
+      "benchmark_score": 92
     },
     {
       "gpu_name": "Mobility Radeon HD 4200",
       "benchmark_score": 91
     },
     {
-      "gpu_name": "Mobility Radeon HD 2400",
-      "benchmark_score": 90
+      "gpu_name": "Mobility Radeon HD 3450",
+      "benchmark_score": 91
     },
     {
       "gpu_name": "HD 3470",
       "benchmark_score": 90
     },
     {
-      "gpu_name": "6610 XL",
-      "benchmark_score": 89
+      "gpu_name": "Mobility Radeon HD 2400",
+      "benchmark_score": 90
     },
     {
       "gpu_name": "8600M GT",
+      "benchmark_score": 89
+    },
+    {
+      "gpu_name": "6610 XL",
       "benchmark_score": 89
     },
     {
@@ -6911,11 +6971,11 @@
       "benchmark_score": 88
     },
     {
-      "gpu_name": "7500 LE",
+      "gpu_name": "Quadro FX 360M",
       "benchmark_score": 87
     },
     {
-      "gpu_name": "Quadro FX 360M",
+      "gpu_name": "7500 LE",
       "benchmark_score": 87
     },
     {
@@ -6923,11 +6983,11 @@
       "benchmark_score": 86
     },
     {
-      "gpu_name": "ION",
+      "gpu_name": "G33/G31 Express",
       "benchmark_score": 86
     },
     {
-      "gpu_name": "G33/G31 Express",
+      "gpu_name": "ION",
       "benchmark_score": 86
     },
     {
@@ -6943,19 +7003,11 @@
       "benchmark_score": 85
     },
     {
+      "gpu_name": "ALL IN WONDER X800 GT",
+      "benchmark_score": 84
+    },
+    {
       "gpu_name": "Quadro FX 370",
-      "benchmark_score": 84
-    },
-    {
-      "gpu_name": "X800 GT",
-      "benchmark_score": 84
-    },
-    {
-      "gpu_name": "X1300 PRO",
-      "benchmark_score": 84
-    },
-    {
-      "gpu_name": "9300 GE",
       "benchmark_score": 84
     },
     {
@@ -6963,19 +7015,39 @@
       "benchmark_score": 84
     },
     {
-      "gpu_name": "ALL IN WONDER X800 GT",
+      "gpu_name": "9300 GE",
       "benchmark_score": 84
     },
     {
-      "gpu_name": "G41 Express Chipset",
-      "benchmark_score": 83
+      "gpu_name": "X1300 PRO",
+      "benchmark_score": 84
+    },
+    {
+      "gpu_name": "X800 GT",
+      "benchmark_score": 84
     },
     {
       "gpu_name": "nForce 750a SLI",
       "benchmark_score": 83
     },
     {
-      "gpu_name": "nForce 980a/780a SLI",
+      "gpu_name": "G41 Express Chipset",
+      "benchmark_score": 83
+    },
+    {
+      "gpu_name": "9300 SE",
+      "benchmark_score": 82
+    },
+    {
+      "gpu_name": "MOBILITY FireGL V5000",
+      "benchmark_score": 82
+    },
+    {
+      "gpu_name": "9100",
+      "benchmark_score": 82
+    },
+    {
+      "gpu_name": "Mobility Radeon X2500",
       "benchmark_score": 82
     },
     {
@@ -6987,11 +7059,7 @@
       "benchmark_score": 82
     },
     {
-      "gpu_name": "Mobility Radeon X2500",
-      "benchmark_score": 82
-    },
-    {
-      "gpu_name": "MOBILITY FireGL V5000",
+      "gpu_name": "nForce 980a/780a SLI",
       "benchmark_score": 82
     },
     {
@@ -6999,23 +7067,7 @@
       "benchmark_score": 82
     },
     {
-      "gpu_name": "9300 SE",
-      "benchmark_score": 82
-    },
-    {
-      "gpu_name": "9100",
-      "benchmark_score": 82
-    },
-    {
       "gpu_name": "Mobility Radeon 4100",
-      "benchmark_score": 81
-    },
-    {
-      "gpu_name": "8400",
-      "benchmark_score": 81
-    },
-    {
-      "gpu_name": "X850 XT",
       "benchmark_score": 81
     },
     {
@@ -7024,6 +7076,14 @@
     },
     {
       "gpu_name": "X800 XT Platinum Edition",
+      "benchmark_score": 81
+    },
+    {
+      "gpu_name": "8400",
+      "benchmark_score": 81
+    },
+    {
+      "gpu_name": "X850 XT",
       "benchmark_score": 81
     },
     {
@@ -7047,20 +7107,12 @@
       "benchmark_score": 76
     },
     {
-      "gpu_name": "Quadro NVS 160M",
-      "benchmark_score": 76
-    },
-    {
       "gpu_name": "X700 PRO",
       "benchmark_score": 76
     },
     {
-      "gpu_name": "X1650 GTO",
-      "benchmark_score": 75
-    },
-    {
-      "gpu_name": "Quadro NVS 295",
-      "benchmark_score": 75
+      "gpu_name": "Quadro NVS 160M",
+      "benchmark_score": 76
     },
     {
       "gpu_name": "G45/G43 Express Chipset",
@@ -7071,8 +7123,12 @@
       "benchmark_score": 75
     },
     {
-      "gpu_name": "FireMV 2450",
-      "benchmark_score": 74
+      "gpu_name": "Quadro NVS 295",
+      "benchmark_score": 75
+    },
+    {
+      "gpu_name": "X1650 GTO",
+      "benchmark_score": 75
     },
     {
       "gpu_name": "3100",
@@ -7083,6 +7139,22 @@
       "benchmark_score": 74
     },
     {
+      "gpu_name": "FireMV 2450",
+      "benchmark_score": 74
+    },
+    {
+      "gpu_name": "8600M GS",
+      "benchmark_score": 73
+    },
+    {
+      "gpu_name": "X850 PRO",
+      "benchmark_score": 73
+    },
+    {
+      "gpu_name": "X800 PRO/GTO",
+      "benchmark_score": 73
+    },
+    {
       "gpu_name": "X700",
       "benchmark_score": 73
     },
@@ -7091,27 +7163,15 @@
       "benchmark_score": 73
     },
     {
-      "gpu_name": "8600M GS",
-      "benchmark_score": 73
-    },
-    {
-      "gpu_name": "X800 PRO/GTO",
-      "benchmark_score": 73
-    },
-    {
-      "gpu_name": "X850 PRO",
-      "benchmark_score": 73
-    },
-    {
-      "gpu_name": "MEDION RADEON 9800 XXL",
-      "benchmark_score": 72
-    },
-    {
       "gpu_name": "FireGL V7100",
       "benchmark_score": 72
     },
     {
       "gpu_name": "8200M G",
+      "benchmark_score": 72
+    },
+    {
+      "gpu_name": "MEDION RADEON 9800 XXL",
       "benchmark_score": 72
     },
     {
@@ -7123,6 +7183,10 @@
       "benchmark_score": 71
     },
     {
+      "gpu_name": "FireGL V3300",
+      "benchmark_score": 71
+    },
+    {
       "gpu_name": "X550XTX",
       "benchmark_score": 71
     },
@@ -7131,8 +7195,8 @@
       "benchmark_score": 71
     },
     {
-      "gpu_name": "FireGL V3300",
-      "benchmark_score": 71
+      "gpu_name": "Diamond X1300 PCIE 256MB",
+      "benchmark_score": 70
     },
     {
       "gpu_name": "9100M G",
@@ -7147,19 +7211,7 @@
       "benchmark_score": 70
     },
     {
-      "gpu_name": "Diamond X1300 PCIE 256MB",
-      "benchmark_score": 70
-    },
-    {
-      "gpu_name": "FireGL V3350",
-      "benchmark_score": 69
-    },
-    {
       "gpu_name": "Go 6600",
-      "benchmark_score": 69
-    },
-    {
-      "gpu_name": "Quadro FX 3000",
       "benchmark_score": 69
     },
     {
@@ -7167,15 +7219,19 @@
       "benchmark_score": 69
     },
     {
+      "gpu_name": "Quadro FX 3000",
+      "benchmark_score": 69
+    },
+    {
+      "gpu_name": "FireGL V3350",
+      "benchmark_score": 69
+    },
+    {
       "gpu_name": "X800 XL",
       "benchmark_score": 69
     },
     {
-      "gpu_name": "8400 SE",
-      "benchmark_score": 68
-    },
-    {
-      "gpu_name": "9400M G",
+      "gpu_name": "Matrox G200eR WDDM 2.0",
       "benchmark_score": 68
     },
     {
@@ -7183,23 +7239,23 @@
       "benchmark_score": 68
     },
     {
+      "gpu_name": "9400M G",
+      "benchmark_score": 68
+    },
+    {
       "gpu_name": "G45/G43/G41 Express Chipset",
       "benchmark_score": 68
     },
     {
-      "gpu_name": "Matrox G200eR WDDM 2.0",
+      "gpu_name": "8400 SE",
       "benchmark_score": 68
     },
     {
+      "gpu_name": "Quadro NVS 135M",
+      "benchmark_score": 67
+    },
+    {
       "gpu_name": "8300 GS",
-      "benchmark_score": 67
-    },
-    {
-      "gpu_name": "MOBILITY RADEON X700",
-      "benchmark_score": 67
-    },
-    {
-      "gpu_name": "X1550",
       "benchmark_score": 67
     },
     {
@@ -7207,7 +7263,11 @@
       "benchmark_score": 67
     },
     {
-      "gpu_name": "Quadro NVS 135M",
+      "gpu_name": "X1550",
+      "benchmark_score": 67
+    },
+    {
+      "gpu_name": "MOBILITY RADEON X700",
       "benchmark_score": 67
     },
     {
@@ -7231,7 +7291,7 @@
       "benchmark_score": 65
     },
     {
-      "gpu_name": "Quadro NVS 450",
+      "gpu_name": "M71 M",
       "benchmark_score": 64
     },
     {
@@ -7239,7 +7299,7 @@
       "benchmark_score": 64
     },
     {
-      "gpu_name": "M71 M",
+      "gpu_name": "Quadro NVS 450",
       "benchmark_score": 64
     },
     {
@@ -7247,51 +7307,39 @@
       "benchmark_score": 64
     },
     {
-      "gpu_name": "HD manual 15.28 1861",
-      "benchmark_score": 63
-    },
-    {
       "gpu_name": "Mobility Radeon HD 3410",
       "benchmark_score": 63
     },
     {
-      "gpu_name": "128 DDR Radeon 9800 Pro",
-      "benchmark_score": 62
+      "gpu_name": "HD manual 15.28 1861",
+      "benchmark_score": 63
     },
     {
       "gpu_name": "MOBILITY FireGL V3200",
       "benchmark_score": 62
     },
     {
-      "gpu_name": "G 103M",
-      "benchmark_score": 61
+      "gpu_name": "128 DDR Radeon 9800 Pro",
+      "benchmark_score": 62
     },
     {
       "gpu_name": "SAPPHIRE Radeon X1550",
       "benchmark_score": 61
     },
     {
-      "gpu_name": "MOBILITY RADEON X700 XL",
-      "benchmark_score": 60
+      "gpu_name": "G 103M",
+      "benchmark_score": 61
     },
     {
       "gpu_name": "2100",
       "benchmark_score": 60
     },
     {
-      "gpu_name": "8400M G",
-      "benchmark_score": 59
+      "gpu_name": "MOBILITY RADEON X700 XL",
+      "benchmark_score": 60
     },
     {
       "gpu_name": "Matrox G200e WDDM 1.2",
-      "benchmark_score": 59
-    },
-    {
-      "gpu_name": "FX 5950 Ultra",
-      "benchmark_score": 59
-    },
-    {
-      "gpu_name": "9800 PRO",
       "benchmark_score": 59
     },
     {
@@ -7299,19 +7347,23 @@
       "benchmark_score": 59
     },
     {
+      "gpu_name": "8400M G",
+      "benchmark_score": 59
+    },
+    {
       "gpu_name": "FireGL X1",
       "benchmark_score": 59
     },
     {
-      "gpu_name": "9800",
-      "benchmark_score": 58
+      "gpu_name": "9800 PRO",
+      "benchmark_score": 59
+    },
+    {
+      "gpu_name": "FX 5950 Ultra",
+      "benchmark_score": 59
     },
     {
       "gpu_name": "Mobile Intel 965 Express",
-      "benchmark_score": 58
-    },
-    {
-      "gpu_name": "X1300",
       "benchmark_score": 58
     },
     {
@@ -7319,11 +7371,15 @@
       "benchmark_score": 58
     },
     {
-      "gpu_name": "9800 XT",
-      "benchmark_score": 57
+      "gpu_name": "X1300",
+      "benchmark_score": 58
     },
     {
-      "gpu_name": "Q45/Q43 Express Chipsatz",
+      "gpu_name": "9800",
+      "benchmark_score": 58
+    },
+    {
+      "gpu_name": "Express Chipset G41",
       "benchmark_score": 57
     },
     {
@@ -7331,11 +7387,15 @@
       "benchmark_score": 57
     },
     {
-      "gpu_name": "Express Chipset G41",
+      "gpu_name": "Q45/Q43 Express Chipsatz",
       "benchmark_score": 57
     },
     {
       "gpu_name": "G41 Express Chipsatz",
+      "benchmark_score": 57
+    },
+    {
+      "gpu_name": "9800 XT",
       "benchmark_score": 57
     },
     {
@@ -7351,15 +7411,15 @@
       "benchmark_score": 53
     },
     {
-      "gpu_name": "Go 7300",
-      "benchmark_score": 52
-    },
-    {
       "gpu_name": "Matrox G200eh WDDM 1.2",
       "benchmark_score": 52
     },
     {
       "gpu_name": "7100 GS",
+      "benchmark_score": 52
+    },
+    {
+      "gpu_name": "Go 7300",
       "benchmark_score": 52
     },
     {
@@ -7373,11 +7433,7 @@
   ],
   "D": [
     {
-      "gpu_name": "6600 LE",
-      "benchmark_score": 51
-    },
-    {
-      "gpu_name": "Mobility Radeon HD 2300",
+      "gpu_name": "X550",
       "benchmark_score": 51
     },
     {
@@ -7385,27 +7441,39 @@
       "benchmark_score": 51
     },
     {
-      "gpu_name": "X550",
-      "benchmark_score": 51
-    },
-    {
       "gpu_name": "FX Go5700",
       "benchmark_score": 51
     },
     {
-      "gpu_name": "Matrox G200eW WDDM 1.2",
-      "benchmark_score": 50
+      "gpu_name": "Mobility Radeon HD 2300",
+      "benchmark_score": 51
+    },
+    {
+      "gpu_name": "6600 LE",
+      "benchmark_score": 51
     },
     {
       "gpu_name": "MOBILITY RADEON X600",
       "benchmark_score": 50
     },
     {
-      "gpu_name": "Mobility Radeon X2300 HD",
+      "gpu_name": "Matrox G200eW WDDM 1.2",
+      "benchmark_score": 50
+    },
+    {
+      "gpu_name": "MOBILITY RADEON X600 SE",
       "benchmark_score": 49
     },
     {
       "gpu_name": "Quadro NVS 140M",
+      "benchmark_score": 49
+    },
+    {
+      "gpu_name": "X1050",
+      "benchmark_score": 49
+    },
+    {
+      "gpu_name": "Mobility Radeon X2300 HD",
       "benchmark_score": 49
     },
     {
@@ -7417,19 +7485,11 @@
       "benchmark_score": 49
     },
     {
-      "gpu_name": "X1050",
-      "benchmark_score": 49
-    },
-    {
       "gpu_name": "7300 SE/7200 GS",
       "benchmark_score": 49
     },
     {
-      "gpu_name": "MOBILITY RADEON X600 SE",
-      "benchmark_score": 49
-    },
-    {
-      "gpu_name": "Quadro NVS 110M",
+      "gpu_name": "X1550 64 bit",
       "benchmark_score": 48
     },
     {
@@ -7437,7 +7497,7 @@
       "benchmark_score": 48
     },
     {
-      "gpu_name": "X1550 64 bit",
+      "gpu_name": "Quadro NVS 110M",
       "benchmark_score": 48
     },
     {
@@ -7449,10 +7509,6 @@
       "benchmark_score": 47
     },
     {
-      "gpu_name": "FireMV 2250",
-      "benchmark_score": 46
-    },
-    {
       "gpu_name": "6200 TurboCache",
       "benchmark_score": 46
     },
@@ -7461,12 +7517,8 @@
       "benchmark_score": 46
     },
     {
-      "gpu_name": "Matrox G200eR WDDM 1.2",
-      "benchmark_score": 45
-    },
-    {
-      "gpu_name": "Mobile Intel 4 Express Chipsatzfamilie",
-      "benchmark_score": 45
+      "gpu_name": "FireMV 2250",
+      "benchmark_score": 46
     },
     {
       "gpu_name": "Go 7200",
@@ -7474,10 +7526,6 @@
     },
     {
       "gpu_name": "Go 6600 TE/6200 TE",
-      "benchmark_score": 45
-    },
-    {
-      "gpu_name": "Mobile Intel serie 4 Express",
       "benchmark_score": 45
     },
     {
@@ -7489,6 +7537,18 @@
       "benchmark_score": 45
     },
     {
+      "gpu_name": "Mobile Intel serie 4 Express",
+      "benchmark_score": 45
+    },
+    {
+      "gpu_name": "Mobile Intel 4 Express Chipsatzfamilie",
+      "benchmark_score": 45
+    },
+    {
+      "gpu_name": "Matrox G200eR WDDM 1.2",
+      "benchmark_score": 45
+    },
+    {
       "gpu_name": "Matrox G200eh WDDM 2.0",
       "benchmark_score": 45
     },
@@ -7497,15 +7557,15 @@
       "benchmark_score": 44
     },
     {
-      "gpu_name": "Mobility Radeon X1400",
-      "benchmark_score": 43
-    },
-    {
       "gpu_name": "9600 PRO",
       "benchmark_score": 43
     },
     {
       "gpu_name": "Xpress 1250",
+      "benchmark_score": 43
+    },
+    {
+      "gpu_name": "Mobility Radeon X1400",
       "benchmark_score": 43
     },
     {
@@ -7521,15 +7581,11 @@
       "benchmark_score": 42
     },
     {
-      "gpu_name": "FX 5900 Ultra",
-      "benchmark_score": 41
-    },
-    {
       "gpu_name": "FX 5700",
       "benchmark_score": 41
     },
     {
-      "gpu_name": "MOBILITY FIREGL T2",
+      "gpu_name": "FX 5900 Ultra",
       "benchmark_score": 41
     },
     {
@@ -7541,19 +7597,15 @@
       "benchmark_score": 41
     },
     {
-      "gpu_name": "S3 Chrome 430 ULP",
-      "benchmark_score": 40
-    },
-    {
-      "gpu_name": "Mobility Radeon X1350",
-      "benchmark_score": 40
+      "gpu_name": "MOBILITY FIREGL T2",
+      "benchmark_score": 41
     },
     {
       "gpu_name": "Xpress 1300M",
       "benchmark_score": 40
     },
     {
-      "gpu_name": "FX 5900XT",
+      "gpu_name": "S3 Chrome 430 ULP",
       "benchmark_score": 40
     },
     {
@@ -7561,11 +7613,19 @@
       "benchmark_score": 40
     },
     {
+      "gpu_name": "Mobility Radeon X1350",
+      "benchmark_score": 40
+    },
+    {
       "gpu_name": "Matrox G200eW",
       "benchmark_score": 40
     },
     {
-      "gpu_name": "Mobile Intel famiglia Express Chipset 45",
+      "gpu_name": "FX 5900XT",
+      "benchmark_score": 40
+    },
+    {
+      "gpu_name": "7050 / nForce 620i",
       "benchmark_score": 39
     },
     {
@@ -7581,23 +7641,27 @@
       "benchmark_score": 39
     },
     {
+      "gpu_name": "Mobile Intel famiglia Express Chipset 45",
+      "benchmark_score": 39
+    },
+    {
       "gpu_name": "GIGABYTE RADEON 9600 PRO",
       "benchmark_score": 39
     },
     {
-      "gpu_name": "7050 / nForce 620i",
-      "benchmark_score": 39
+      "gpu_name": "Quadro NVS 285 128MB",
+      "benchmark_score": 38
     },
     {
       "gpu_name": "7050 / nForce 630i",
       "benchmark_score": 38
     },
     {
-      "gpu_name": "6500",
+      "gpu_name": "256MB DDR Radeon 9800 XT",
       "benchmark_score": 38
     },
     {
-      "gpu_name": "Quadro NVS 285 128MB",
+      "gpu_name": "6500",
       "benchmark_score": 38
     },
     {
@@ -7606,10 +7670,6 @@
     },
     {
       "gpu_name": "Quadro NVS 440",
-      "benchmark_score": 38
-    },
-    {
-      "gpu_name": "256MB DDR Radeon 9800 XT",
       "benchmark_score": 38
     },
     {
@@ -7625,11 +7685,15 @@
       "benchmark_score": 37
     },
     {
+      "gpu_name": "Xpress 1200",
+      "benchmark_score": 36
+    },
+    {
       "gpu_name": "FireMV 2200 PCIe",
       "benchmark_score": 36
     },
     {
-      "gpu_name": "Quadro FX 1100",
+      "gpu_name": "CONNECT 3D RADEON X300",
       "benchmark_score": 36
     },
     {
@@ -7641,19 +7705,11 @@
       "benchmark_score": 36
     },
     {
-      "gpu_name": "Xpress 1200",
+      "gpu_name": "Quadro FX 1100",
       "benchmark_score": 36
     },
     {
-      "gpu_name": "CONNECT 3D RADEON X300",
-      "benchmark_score": 36
-    },
-    {
-      "gpu_name": "PCX 5750",
-      "benchmark_score": 35
-    },
-    {
-      "gpu_name": "9550",
+      "gpu_name": "9600 XT",
       "benchmark_score": 35
     },
     {
@@ -7661,23 +7717,35 @@
       "benchmark_score": 35
     },
     {
-      "gpu_name": "6200",
-      "benchmark_score": 35
-    },
-    {
       "gpu_name": "7100 / nForce 630i",
       "benchmark_score": 35
     },
     {
-      "gpu_name": "9600 XT",
+      "gpu_name": "PCX 5750",
       "benchmark_score": 35
+    },
+    {
+      "gpu_name": "6200",
+      "benchmark_score": 35
+    },
+    {
+      "gpu_name": "9550",
+      "benchmark_score": 35
+    },
+    {
+      "gpu_name": "MOBILITY FIREGL T2/T2e",
+      "benchmark_score": 34
     },
     {
       "gpu_name": "MOBILITY RADEON X300",
       "benchmark_score": 34
     },
     {
-      "gpu_name": "MOBILITY FIREGL T2/T2e",
+      "gpu_name": "Quadro FX 1300",
+      "benchmark_score": 34
+    },
+    {
+      "gpu_name": "Quadro FX 1000",
       "benchmark_score": 34
     },
     {
@@ -7685,7 +7753,7 @@
       "benchmark_score": 34
     },
     {
-      "gpu_name": "Quadro FX 1300",
+      "gpu_name": "PCX 5900",
       "benchmark_score": 34
     },
     {
@@ -7697,23 +7765,11 @@
       "benchmark_score": 34
     },
     {
-      "gpu_name": "PCX 5900",
-      "benchmark_score": 34
-    },
-    {
-      "gpu_name": "Quadro FX 1000",
-      "benchmark_score": 34
+      "gpu_name": "X1200",
+      "benchmark_score": 33
     },
     {
       "gpu_name": "S3 Chrome S27 DDR3",
-      "benchmark_score": 33
-    },
-    {
-      "gpu_name": "FX 5900ZT",
-      "benchmark_score": 33
-    },
-    {
-      "gpu_name": "X1200",
       "benchmark_score": 33
     },
     {
@@ -7721,11 +7777,7 @@
       "benchmark_score": 33
     },
     {
-      "gpu_name": "7150 / nForce 630i",
-      "benchmark_score": 33
-    },
-    {
-      "gpu_name": "Media Accelerator",
+      "gpu_name": "FX 5900ZT",
       "benchmark_score": 33
     },
     {
@@ -7733,12 +7785,16 @@
       "benchmark_score": 33
     },
     {
+      "gpu_name": "Media Accelerator",
+      "benchmark_score": 33
+    },
+    {
       "gpu_name": "6150 LE",
       "benchmark_score": 33
     },
     {
-      "gpu_name": "Matrox M9148 LP PCIe x16",
-      "benchmark_score": 32
+      "gpu_name": "7150 / nForce 630i",
+      "benchmark_score": 33
     },
     {
       "gpu_name": "Red Hat QXL controller",
@@ -7749,19 +7805,11 @@
       "benchmark_score": 32
     },
     {
-      "gpu_name": "FireGL T2 128",
-      "benchmark_score": 31
+      "gpu_name": "Matrox M9148 LP PCIe x16",
+      "benchmark_score": 32
     },
     {
       "gpu_name": "6200 LE",
-      "benchmark_score": 31
-    },
-    {
-      "gpu_name": "7050 PV / nForce 630a",
-      "benchmark_score": 31
-    },
-    {
-      "gpu_name": "OpenXT Display Driver",
       "benchmark_score": 31
     },
     {
@@ -7769,19 +7817,31 @@
       "benchmark_score": 31
     },
     {
-      "gpu_name": "All in Wonder X1800XL",
-      "benchmark_score": 30
+      "gpu_name": "7050 PV / nForce 630a",
+      "benchmark_score": 31
+    },
+    {
+      "gpu_name": "FireGL T2 128",
+      "benchmark_score": 31
+    },
+    {
+      "gpu_name": "OpenXT Display Driver",
+      "benchmark_score": 31
     },
     {
       "gpu_name": "Xpress 1150",
       "benchmark_score": 30
     },
     {
-      "gpu_name": "MOBILITY RADEON 9550",
+      "gpu_name": "6150SE nForce 430",
       "benchmark_score": 30
     },
     {
-      "gpu_name": "6150SE nForce 430",
+      "gpu_name": "All in Wonder X1800XL",
+      "benchmark_score": 30
+    },
+    {
+      "gpu_name": "MOBILITY RADEON 9550",
       "benchmark_score": 30
     },
     {
@@ -7797,11 +7857,7 @@
       "benchmark_score": 29
     },
     {
-      "gpu_name": "6100",
-      "benchmark_score": 27
-    },
-    {
-      "gpu_name": "MOBILITY RADEON XPRESS 200",
+      "gpu_name": "9600SE",
       "benchmark_score": 27
     },
     {
@@ -7809,7 +7865,7 @@
       "benchmark_score": 27
     },
     {
-      "gpu_name": "Xpress 1270",
+      "gpu_name": "6100",
       "benchmark_score": 27
     },
     {
@@ -7821,15 +7877,15 @@
       "benchmark_score": 27
     },
     {
-      "gpu_name": "9600SE",
+      "gpu_name": "Xpress 1270",
       "benchmark_score": 27
     },
     {
-      "gpu_name": "PHDGD Sapphire GR for Mobile Intel 965",
-      "benchmark_score": 26
+      "gpu_name": "MOBILITY RADEON XPRESS 200",
+      "benchmark_score": 27
     },
     {
-      "gpu_name": "7100 / nForce 620i",
+      "gpu_name": "Matrox M9125 PCIe x16",
       "benchmark_score": 26
     },
     {
@@ -7837,8 +7893,20 @@
       "benchmark_score": 26
     },
     {
-      "gpu_name": "Matrox M9125 PCIe x16",
+      "gpu_name": "7100 / nForce 620i",
       "benchmark_score": 26
+    },
+    {
+      "gpu_name": "PHDGD Sapphire GR for Mobile Intel 965",
+      "benchmark_score": 26
+    },
+    {
+      "gpu_name": "6100 nForce 420",
+      "benchmark_score": 25
+    },
+    {
+      "gpu_name": "6100 nForce 405",
+      "benchmark_score": 25
     },
     {
       "gpu_name": "6100 nForce 400",
@@ -7849,15 +7917,7 @@
       "benchmark_score": 25
     },
     {
-      "gpu_name": "6150SE",
-      "benchmark_score": 25
-    },
-    {
-      "gpu_name": "6100 nForce 420",
-      "benchmark_score": 25
-    },
-    {
-      "gpu_name": "G965 Express",
+      "gpu_name": "MOBILITY RADEON 9600 PRO TURBO",
       "benchmark_score": 25
     },
     {
@@ -7865,19 +7925,15 @@
       "benchmark_score": 25
     },
     {
-      "gpu_name": "6100 nForce 405",
+      "gpu_name": "G965 Express",
       "benchmark_score": 25
     },
     {
-      "gpu_name": "MOBILITY RADEON 9600 PRO TURBO",
+      "gpu_name": "6150SE",
       "benchmark_score": 25
     },
     {
-      "gpu_name": "7050 / nForce 610i",
-      "benchmark_score": 24
-    },
-    {
-      "gpu_name": "9800 SE",
+      "gpu_name": "Quadro NVS 210S",
       "benchmark_score": 24
     },
     {
@@ -7885,11 +7941,15 @@
       "benchmark_score": 24
     },
     {
-      "gpu_name": "Quadro NVS 210S",
+      "gpu_name": "Go 6400",
       "benchmark_score": 24
     },
     {
-      "gpu_name": "Go 6400",
+      "gpu_name": "7050 / nForce 610i",
+      "benchmark_score": 24
+    },
+    {
+      "gpu_name": "9800 SE",
       "benchmark_score": 24
     },
     {
@@ -7945,19 +8005,7 @@
       "benchmark_score": 19
     },
     {
-      "gpu_name": "Go 6100",
-      "benchmark_score": 18
-    },
-    {
-      "gpu_name": "Quadro FX 2000",
-      "benchmark_score": 18
-    },
-    {
-      "gpu_name": "9600 TX Family",
-      "benchmark_score": 18
-    },
-    {
-      "gpu_name": "XPRESS 200 CROSSFIRE",
+      "gpu_name": "7150M / nForce 630M",
       "benchmark_score": 18
     },
     {
@@ -7965,15 +8013,27 @@
       "benchmark_score": 18
     },
     {
-      "gpu_name": "Mobile Intel965 Express",
-      "benchmark_score": 18
-    },
-    {
-      "gpu_name": "7150M / nForce 630M",
+      "gpu_name": "Quadro FX 2000",
       "benchmark_score": 18
     },
     {
       "gpu_name": "FX Go 5600",
+      "benchmark_score": 18
+    },
+    {
+      "gpu_name": "Go 6100",
+      "benchmark_score": 18
+    },
+    {
+      "gpu_name": "Mobile Intel965 Express",
+      "benchmark_score": 18
+    },
+    {
+      "gpu_name": "XPRESS 200 CROSSFIRE",
+      "benchmark_score": 18
+    },
+    {
+      "gpu_name": "9600 TX Family",
       "benchmark_score": 18
     },
     {
@@ -7993,6 +8053,10 @@
       "benchmark_score": 15
     },
     {
+      "gpu_name": "HD 2400 PCI",
+      "benchmark_score": 14
+    },
+    {
       "gpu_name": "Quadro FX 500/600 PCI",
       "benchmark_score": 14
     },
@@ -8001,15 +8065,7 @@
       "benchmark_score": 14
     },
     {
-      "gpu_name": "HD 2400 PCI",
-      "benchmark_score": 14
-    },
-    {
-      "gpu_name": "7000M / nForce 610M",
-      "benchmark_score": 13
-    },
-    {
-      "gpu_name": "FX 5600",
+      "gpu_name": "7000M",
       "benchmark_score": 13
     },
     {
@@ -8017,7 +8073,11 @@
       "benchmark_score": 13
     },
     {
-      "gpu_name": "7000M",
+      "gpu_name": "FX 5600",
+      "benchmark_score": 13
+    },
+    {
+      "gpu_name": "7000M / nForce 610M",
       "benchmark_score": 13
     },
     {
@@ -8029,7 +8089,7 @@
       "benchmark_score": 12
     },
     {
-      "gpu_name": "FireMV 2400 PCIe",
+      "gpu_name": "RGH Drivers v3",
       "benchmark_score": 11
     },
     {
@@ -8037,7 +8097,7 @@
       "benchmark_score": 11
     },
     {
-      "gpu_name": "RGH Drivers v3",
+      "gpu_name": "FireMV 2400 PCIe",
       "benchmark_score": 11
     },
     {
@@ -8045,24 +8105,12 @@
       "benchmark_score": 10
     },
     {
-      "gpu_name": "Familia Intel Q33 Express Chipset",
-      "benchmark_score": 10
-    },
-    {
       "gpu_name": "Master X3100 Driver",
       "benchmark_score": 10
     },
     {
-      "gpu_name": "GeCube RADEON 7000",
-      "benchmark_score": 9
-    },
-    {
-      "gpu_name": "FX 5600XT",
-      "benchmark_score": 9
-    },
-    {
-      "gpu_name": "ASUS A7000",
-      "benchmark_score": 9
+      "gpu_name": "Familia Intel Q33 Express Chipset",
+      "benchmark_score": 10
     },
     {
       "gpu_name": "VIA Chrome9 HD IGP",
@@ -8073,7 +8121,47 @@
       "benchmark_score": 9
     },
     {
+      "gpu_name": "ASUS A7000",
+      "benchmark_score": 9
+    },
+    {
+      "gpu_name": "GeCube RADEON 7000",
+      "benchmark_score": 9
+    },
+    {
+      "gpu_name": "FX 5600XT",
+      "benchmark_score": 9
+    },
+    {
+      "gpu_name": "Q35 Embedded",
+      "benchmark_score": 8
+    },
+    {
+      "gpu_name": "Mobile Intel 965 Express BR 0907 0461 v1839",
+      "benchmark_score": 8
+    },
+    {
       "gpu_name": "ASUS V9520 X V62.11",
+      "benchmark_score": 8
+    },
+    {
+      "gpu_name": "FX 5100",
+      "benchmark_score": 8
+    },
+    {
+      "gpu_name": "FX 5200",
+      "benchmark_score": 8
+    },
+    {
+      "gpu_name": "FX 5500",
+      "benchmark_score": 8
+    },
+    {
+      "gpu_name": "FX Go 5200",
+      "benchmark_score": 8
+    },
+    {
+      "gpu_name": "82945G Express Chipsatzfamilie",
       "benchmark_score": 8
     },
     {
@@ -8089,43 +8177,7 @@
       "benchmark_score": 8
     },
     {
-      "gpu_name": "Mobile Intel 965 Express BR 0907 0461 v1839",
-      "benchmark_score": 8
-    },
-    {
-      "gpu_name": "82945G Express Chipsatzfamilie",
-      "benchmark_score": 8
-    },
-    {
-      "gpu_name": "Q35 Embedded",
-      "benchmark_score": 8
-    },
-    {
-      "gpu_name": "FX Go 5200",
-      "benchmark_score": 8
-    },
-    {
-      "gpu_name": "FX 5500",
-      "benchmark_score": 8
-    },
-    {
-      "gpu_name": "FX 5200",
-      "benchmark_score": 8
-    },
-    {
-      "gpu_name": "FX 5100",
-      "benchmark_score": 8
-    },
-    {
-      "gpu_name": "Media Accelerator 600",
-      "benchmark_score": 7
-    },
-    {
-      "gpu_name": "Famille de jeu de puces Express Intel 946GZ",
-      "benchmark_score": 7
-    },
-    {
-      "gpu_name": "FX 5200LE",
+      "gpu_name": "GeForce4 Ti 4800 SE",
       "benchmark_score": 7
     },
     {
@@ -8133,7 +8185,7 @@
       "benchmark_score": 7
     },
     {
-      "gpu_name": "GeForce4 MX Integrated GPU",
+      "gpu_name": "Quadro4 380 XGL",
       "benchmark_score": 7
     },
     {
@@ -8141,11 +8193,7 @@
       "benchmark_score": 7
     },
     {
-      "gpu_name": "Quadro4 380 XGL",
-      "benchmark_score": 7
-    },
-    {
-      "gpu_name": "GeForce4 Ti 4800 SE",
+      "gpu_name": "GeForce4 MX Integrated GPU",
       "benchmark_score": 7
     },
     {
@@ -8153,11 +8201,43 @@
       "benchmark_score": 7
     },
     {
+      "gpu_name": "Famille de jeu de puces Express Intel 946GZ",
+      "benchmark_score": 7
+    },
+    {
+      "gpu_name": "Media Accelerator 600",
+      "benchmark_score": 7
+    },
+    {
       "gpu_name": "US15 Embedded Media and Controller",
       "benchmark_score": 7
     },
     {
+      "gpu_name": "FX 5200LE",
+      "benchmark_score": 7
+    },
+    {
+      "gpu_name": "PCX 5300",
+      "benchmark_score": 6
+    },
+    {
+      "gpu_name": "ALL IN WONDER RADEON 8500DV",
+      "benchmark_score": 6
+    },
+    {
+      "gpu_name": "64MB DDR GeForce3 Ti 200",
+      "benchmark_score": 6
+    },
+    {
       "gpu_name": "GeForce4 Ti 4800",
+      "benchmark_score": 6
+    },
+    {
+      "gpu_name": "GeForce4 Ti 4600",
+      "benchmark_score": 6
+    },
+    {
+      "gpu_name": "GeForce4 Ti 4200",
       "benchmark_score": 6
     },
     {
@@ -8173,31 +8253,7 @@
       "benchmark_score": 6
     },
     {
-      "gpu_name": "GeForce4 Ti 4600",
-      "benchmark_score": 6
-    },
-    {
-      "gpu_name": "82915G Express",
-      "benchmark_score": 6
-    },
-    {
-      "gpu_name": "Quadro 280 NVS PCIe",
-      "benchmark_score": 6
-    },
-    {
-      "gpu_name": "GeForce4 Ti 4200",
-      "benchmark_score": 6
-    },
-    {
-      "gpu_name": "PCX 5300",
-      "benchmark_score": 6
-    },
-    {
-      "gpu_name": "64MB DDR GeForce3 Ti 200",
-      "benchmark_score": 6
-    },
-    {
-      "gpu_name": "9100 Family",
+      "gpu_name": "V9560XT V62.11",
       "benchmark_score": 6
     },
     {
@@ -8205,27 +8261,15 @@
       "benchmark_score": 6
     },
     {
-      "gpu_name": "Matrox Parhelia APVe",
-      "benchmark_score": 6
-    },
-    {
-      "gpu_name": "ALL IN WONDER RADEON 8500DV",
-      "benchmark_score": 6
-    },
-    {
-      "gpu_name": "Mobile Intel 945GM Express",
-      "benchmark_score": 6
-    },
-    {
-      "gpu_name": "V9560XT V62.11",
-      "benchmark_score": 6
-    },
-    {
-      "gpu_name": "VIA/S3G UniChromeII",
+      "gpu_name": "9100 Family",
       "benchmark_score": 6
     },
     {
       "gpu_name": "Quadro NVS 55/280 PCI",
+      "benchmark_score": 6
+    },
+    {
+      "gpu_name": "Quadro 280 NVS PCIe",
       "benchmark_score": 6
     },
     {
@@ -8237,55 +8281,31 @@
       "benchmark_score": 6
     },
     {
-      "gpu_name": "9000",
+      "gpu_name": "Mobile Intel 945GM Express",
+      "benchmark_score": 6
+    },
+    {
+      "gpu_name": "Matrox Parhelia APVe",
+      "benchmark_score": 6
+    },
+    {
+      "gpu_name": "82915G Express",
+      "benchmark_score": 6
+    },
+    {
+      "gpu_name": "VIA/S3G UniChromeII",
+      "benchmark_score": 6
+    },
+    {
+      "gpu_name": "GeForce2 Ti",
       "benchmark_score": 5
     },
     {
-      "gpu_name": "Xabre",
+      "gpu_name": "256",
       "benchmark_score": 5
     },
     {
-      "gpu_name": "XGI Volari Family v1.13.23.D V",
-      "benchmark_score": 5
-    },
-    {
-      "gpu_name": "VIA/S3G UniChrome Pro IGP",
-      "benchmark_score": 5
-    },
-    {
-      "gpu_name": "SAPPHIRE RADEON 9000 ATLANTIS PRO",
-      "benchmark_score": 5
-    },
-    {
-      "gpu_name": "9100 IGP",
-      "benchmark_score": 5
-    },
-    {
-      "gpu_name": "7500 Family",
-      "benchmark_score": 5
-    },
-    {
-      "gpu_name": "945G Embedded Chipset Function 0",
-      "benchmark_score": 5
-    },
-    {
-      "gpu_name": "Quadro4 900 XGL",
-      "benchmark_score": 5
-    },
-    {
-      "gpu_name": "Quadro4 980 XGL",
-      "benchmark_score": 5
-    },
-    {
-      "gpu_name": "Matrox Millennium P650 PCIe 128",
-      "benchmark_score": 5
-    },
-    {
-      "gpu_name": "Q33 Express",
-      "benchmark_score": 5
-    },
-    {
-      "gpu_name": "Quadro2 MXR/EX",
+      "gpu_name": "ASUS AGP V3800PRO v31.40H",
       "benchmark_score": 5
     },
     {
@@ -8293,7 +8313,7 @@
       "benchmark_score": 5
     },
     {
-      "gpu_name": "Mobile Intel 945GM/GU Express",
+      "gpu_name": "GeForce2 MX with DVI D and TV out",
       "benchmark_score": 5
     },
     {
@@ -8301,19 +8321,11 @@
       "benchmark_score": 5
     },
     {
-      "gpu_name": "MOBILITY FIREGL 7800",
-      "benchmark_score": 5
-    },
-    {
-      "gpu_name": "GeForce4 440",
-      "benchmark_score": 5
-    },
-    {
       "gpu_name": "82865G Controller",
       "benchmark_score": 5
     },
     {
-      "gpu_name": "ASUS AGP V3800PRO v31.40H",
+      "gpu_name": "GeForce4 MX 440SE",
       "benchmark_score": 5
     },
     {
@@ -8333,27 +8345,11 @@
       "benchmark_score": 5
     },
     {
+      "gpu_name": "GeForce4 440",
+      "benchmark_score": 5
+    },
+    {
       "gpu_name": "GeForce4 420 Go 32M",
-      "benchmark_score": 5
-    },
-    {
-      "gpu_name": "GeForce2 MX with DVI D and TV out",
-      "benchmark_score": 5
-    },
-    {
-      "gpu_name": "WinFast A250 LE",
-      "benchmark_score": 5
-    },
-    {
-      "gpu_name": "GeForce2 Ti",
-      "benchmark_score": 5
-    },
-    {
-      "gpu_name": "GeForce4 MX 440SE",
-      "benchmark_score": 5
-    },
-    {
-      "gpu_name": "256",
       "benchmark_score": 5
     },
     {
@@ -8361,35 +8357,75 @@
       "benchmark_score": 5
     },
     {
-      "gpu_name": "915G,910G Express",
-      "benchmark_score": 4
+      "gpu_name": "Quadro2 MXR/EX",
+      "benchmark_score": 5
     },
     {
-      "gpu_name": "GeForce2 Go",
-      "benchmark_score": 4
+      "gpu_name": "MOBILITY FIREGL 7800",
+      "benchmark_score": 5
     },
     {
-      "gpu_name": "82915G/915GV/910GL",
-      "benchmark_score": 4
+      "gpu_name": "Mobile Intel 945GM/GU Express",
+      "benchmark_score": 5
     },
     {
-      "gpu_name": "VIA/S3G UniChrome IGP",
-      "benchmark_score": 4
+      "gpu_name": "Matrox Millennium P650 PCIe 128",
+      "benchmark_score": 5
     },
     {
-      "gpu_name": "ABIT Siluro T400",
+      "gpu_name": "Q33 Express",
+      "benchmark_score": 5
+    },
+    {
+      "gpu_name": "945G Embedded Chipset Function 0",
+      "benchmark_score": 5
+    },
+    {
+      "gpu_name": "Quadro4 900 XGL",
+      "benchmark_score": 5
+    },
+    {
+      "gpu_name": "Quadro4 980 XGL",
+      "benchmark_score": 5
+    },
+    {
+      "gpu_name": "Xabre",
+      "benchmark_score": 5
+    },
+    {
+      "gpu_name": "XGI Volari Family v1.13.23.D V",
+      "benchmark_score": 5
+    },
+    {
+      "gpu_name": "7500 Family",
+      "benchmark_score": 5
+    },
+    {
+      "gpu_name": "9000",
+      "benchmark_score": 5
+    },
+    {
+      "gpu_name": "9100 IGP",
+      "benchmark_score": 5
+    },
+    {
+      "gpu_name": "SAPPHIRE RADEON 9000 ATLANTIS PRO",
+      "benchmark_score": 5
+    },
+    {
+      "gpu_name": "VIA/S3G UniChrome Pro IGP",
+      "benchmark_score": 5
+    },
+    {
+      "gpu_name": "WinFast A250 LE",
+      "benchmark_score": 5
+    },
+    {
+      "gpu_name": "GeForce2 MX/MX 400",
       "benchmark_score": 4
     },
     {
       "gpu_name": "GeForce3 Ti 200",
-      "benchmark_score": 4
-    },
-    {
-      "gpu_name": "Dell 8200",
-      "benchmark_score": 4
-    },
-    {
-      "gpu_name": "GeForce2 Integrated GPU",
       "benchmark_score": 4
     },
     {
@@ -8405,11 +8441,7 @@
       "benchmark_score": 4
     },
     {
-      "gpu_name": "GeForce2 GTS/GeForce2 Pro",
-      "benchmark_score": 4
-    },
-    {
-      "gpu_name": "6200A",
+      "gpu_name": "82915G/915GV/910GL",
       "benchmark_score": 4
     },
     {
@@ -8417,7 +8449,7 @@
       "benchmark_score": 4
     },
     {
-      "gpu_name": "VIA/S3G KM400/KN400",
+      "gpu_name": "915G,910G Express",
       "benchmark_score": 4
     },
     {
@@ -8425,39 +8457,31 @@
       "benchmark_score": 4
     },
     {
-      "gpu_name": "VIA Chrome9 HC IGP Family",
-      "benchmark_score": 4
-    },
-    {
-      "gpu_name": "7000 / RADEON VE Family",
-      "benchmark_score": 4
-    },
-    {
-      "gpu_name": "9000 Family",
-      "benchmark_score": 4
-    },
-    {
-      "gpu_name": "IGP 320M",
-      "benchmark_score": 4
-    },
-    {
-      "gpu_name": "VIA Chrome9 HC IGP Family WDDM",
-      "benchmark_score": 4
-    },
-    {
-      "gpu_name": "GeForce2 MX/MX 400",
-      "benchmark_score": 4
-    },
-    {
       "gpu_name": "MOBILITY/RADEON 9000",
       "benchmark_score": 4
     },
     {
-      "gpu_name": "IGP 320",
+      "gpu_name": "ABIT Siluro T400",
       "benchmark_score": 4
     },
     {
-      "gpu_name": "RIVA TNT2 Model 64/Model 64 Pro",
+      "gpu_name": "Dell 8200",
+      "benchmark_score": 4
+    },
+    {
+      "gpu_name": "6200A",
+      "benchmark_score": 4
+    },
+    {
+      "gpu_name": "GeForce2 Go",
+      "benchmark_score": 4
+    },
+    {
+      "gpu_name": "GeForce2 GTS/GeForce2 Pro",
+      "benchmark_score": 4
+    },
+    {
+      "gpu_name": "GeForce2 Integrated GPU",
       "benchmark_score": 4
     },
     {
@@ -8465,67 +8489,43 @@
       "benchmark_score": 4
     },
     {
-      "gpu_name": "82915G/GV/910GL Advanced v3.5",
-      "benchmark_score": 3
+      "gpu_name": "RIVA TNT2 Model 64/Model 64 Pro",
+      "benchmark_score": 4
     },
     {
-      "gpu_name": "9200 LE Family",
-      "benchmark_score": 3
+      "gpu_name": "IGP 320M",
+      "benchmark_score": 4
     },
     {
-      "gpu_name": "Rage Fury Pro/Xpert 2000 Pro",
-      "benchmark_score": 3
+      "gpu_name": "IGP 320",
+      "benchmark_score": 4
     },
     {
-      "gpu_name": "7000 / Radeon VE",
-      "benchmark_score": 3
+      "gpu_name": "9000 Family",
+      "benchmark_score": 4
     },
     {
-      "gpu_name": "GMA 3150 Express",
-      "benchmark_score": 3
+      "gpu_name": "7000 / RADEON VE Family",
+      "benchmark_score": 4
     },
     {
-      "gpu_name": "MOBILITY RADEON 9200",
-      "benchmark_score": 3
+      "gpu_name": "VIA Chrome9 HC IGP Family WDDM",
+      "benchmark_score": 4
     },
     {
-      "gpu_name": "82915G/GV/910GL Express",
-      "benchmark_score": 3
+      "gpu_name": "VIA Chrome9 HC IGP Family",
+      "benchmark_score": 4
+    },
+    {
+      "gpu_name": "VIA/S3G UniChrome IGP",
+      "benchmark_score": 4
+    },
+    {
+      "gpu_name": "VIA/S3G KM400/KN400",
+      "benchmark_score": 4
     },
     {
       "gpu_name": "MOBILITY RADEON 9100 IGP",
-      "benchmark_score": 3
-    },
-    {
-      "gpu_name": "946GZ Express",
-      "benchmark_score": 3
-    },
-    {
-      "gpu_name": "Media Accelerator 3150",
-      "benchmark_score": 3
-    },
-    {
-      "gpu_name": "Media Accelerator 500",
-      "benchmark_score": 3
-    },
-    {
-      "gpu_name": "Matrox Parhelia 128MB",
-      "benchmark_score": 3
-    },
-    {
-      "gpu_name": "9200 SE",
-      "benchmark_score": 3
-    },
-    {
-      "gpu_name": "7500",
-      "benchmark_score": 3
-    },
-    {
-      "gpu_name": "946GZ Embedded Chipset Function 0",
-      "benchmark_score": 3
-    },
-    {
-      "gpu_name": "82845G/GL/GE/PE/GV Controller",
       "benchmark_score": 3
     },
     {
@@ -8533,39 +8533,47 @@
       "benchmark_score": 3
     },
     {
-      "gpu_name": "9200 PRO Family",
+      "gpu_name": "7000 / Radeon VE",
       "benchmark_score": 3
     },
     {
-      "gpu_name": "IGP 340M",
+      "gpu_name": "MOBILITY RADEON 9200",
       "benchmark_score": 3
     },
     {
-      "gpu_name": "RIVA TNT2/TNT2 Pro",
+      "gpu_name": "7500",
+      "benchmark_score": 3
+    },
+    {
+      "gpu_name": "7200",
+      "benchmark_score": 3
+    },
+    {
+      "gpu_name": "946GZ Express",
+      "benchmark_score": 3
+    },
+    {
+      "gpu_name": "946GZ Embedded Chipset Function 0",
+      "benchmark_score": 3
+    },
+    {
+      "gpu_name": "82915G/GV/910GL Express",
+      "benchmark_score": 3
+    },
+    {
+      "gpu_name": "82915G/GV/910GL Advanced v3.5",
+      "benchmark_score": 3
+    },
+    {
+      "gpu_name": "82845G/GL/GE/PE/GV Controller",
+      "benchmark_score": 3
+    },
+    {
+      "gpu_name": "82845G/GL Controller",
       "benchmark_score": 3
     },
     {
       "gpu_name": "GeForce4 420 Go",
-      "benchmark_score": 3
-    },
-    {
-      "gpu_name": "GeForce2 MX",
-      "benchmark_score": 3
-    },
-    {
-      "gpu_name": "AMIGAMERLIN 3.1 R1 For Voodoo 4 4500 PCI",
-      "benchmark_score": 3
-    },
-    {
-      "gpu_name": "Vanta/Vanta LT",
-      "benchmark_score": 3
-    },
-    {
-      "gpu_name": "64MB GeForce2 MX with TV Out",
-      "benchmark_score": 3
-    },
-    {
-      "gpu_name": "VIA Chrome9 HC IGP WDDM",
       "benchmark_score": 3
     },
     {
@@ -8577,27 +8585,31 @@
       "benchmark_score": 3
     },
     {
-      "gpu_name": "7200",
+      "gpu_name": "GeForce2 MX",
       "benchmark_score": 3
     },
     {
-      "gpu_name": "VIA Chrome9 HC3 IGP",
+      "gpu_name": "AMIGAMERLIN 3.1 R1 For Voodoo 4 4500 PCI",
       "benchmark_score": 3
     },
     {
-      "gpu_name": "VIA/S3G DeltaChrome IGP",
+      "gpu_name": "64MB GeForce2 MX with TV Out",
       "benchmark_score": 3
     },
     {
-      "gpu_name": "S3 Inc. Savage4",
+      "gpu_name": "Matrox Parhelia 128MB",
       "benchmark_score": 3
     },
     {
-      "gpu_name": "9250",
+      "gpu_name": "Media Accelerator 500",
       "benchmark_score": 3
     },
     {
-      "gpu_name": "82845G/GL Controller",
+      "gpu_name": "Media Accelerator 3150",
+      "benchmark_score": 3
+    },
+    {
+      "gpu_name": "GMA 3150 Express",
       "benchmark_score": 3
     },
     {
@@ -8605,40 +8617,56 @@
       "benchmark_score": 3
     },
     {
+      "gpu_name": "IGP 340M",
+      "benchmark_score": 3
+    },
+    {
+      "gpu_name": "9250",
+      "benchmark_score": 3
+    },
+    {
+      "gpu_name": "9200 SE",
+      "benchmark_score": 3
+    },
+    {
+      "gpu_name": "9200 PRO Family",
+      "benchmark_score": 3
+    },
+    {
+      "gpu_name": "9200 LE Family",
+      "benchmark_score": 3
+    },
+    {
+      "gpu_name": "RIVA TNT2/TNT2 Pro",
+      "benchmark_score": 3
+    },
+    {
+      "gpu_name": "Rage Fury Pro/Xpert 2000 Pro",
+      "benchmark_score": 3
+    },
+    {
+      "gpu_name": "VIA/S3G DeltaChrome IGP",
+      "benchmark_score": 3
+    },
+    {
+      "gpu_name": "VIA Chrome9 HC3 IGP",
+      "benchmark_score": 3
+    },
+    {
       "gpu_name": "VIA Chrome9 HC IGP WDDM 1.1",
       "benchmark_score": 3
     },
     {
-      "gpu_name": "IGP 34xM",
-      "benchmark_score": 2
+      "gpu_name": "VIA Chrome9 HC IGP WDDM",
+      "benchmark_score": 3
     },
     {
-      "gpu_name": "VisionTek Radeon 7000",
-      "benchmark_score": 2
+      "gpu_name": "Vanta/Vanta LT",
+      "benchmark_score": 3
     },
     {
-      "gpu_name": "Quadro NVS 280 SD",
-      "benchmark_score": 2
-    },
-    {
-      "gpu_name": "VIA Chrome9 HCM IGP",
-      "benchmark_score": 2
-    },
-    {
-      "gpu_name": "VIA Chrome9 HC IGP Prerelease WDDM 1.1",
-      "benchmark_score": 2
-    },
-    {
-      "gpu_name": "Mobile Intel 915GM/GMS/910GML Express",
-      "benchmark_score": 2
-    },
-    {
-      "gpu_name": "S3 SuperSavage/IXC 1014",
-      "benchmark_score": 2
-    },
-    {
-      "gpu_name": "Extreme Controller",
-      "benchmark_score": 2
+      "gpu_name": "S3 Inc. Savage4",
+      "benchmark_score": 3
     },
     {
       "gpu_name": "82845G Controller",
@@ -8649,7 +8677,39 @@
       "benchmark_score": 2
     },
     {
+      "gpu_name": "IGP 34xM",
+      "benchmark_score": 2
+    },
+    {
+      "gpu_name": "Quadro NVS 280 SD",
+      "benchmark_score": 2
+    },
+    {
       "gpu_name": "Mobile Intel 945 Express",
+      "benchmark_score": 2
+    },
+    {
+      "gpu_name": "Mobile Intel 915GM/GMS/910GML Express",
+      "benchmark_score": 2
+    },
+    {
+      "gpu_name": "Extreme Controller",
+      "benchmark_score": 2
+    },
+    {
+      "gpu_name": "S3 SuperSavage/IXC 1014",
+      "benchmark_score": 2
+    },
+    {
+      "gpu_name": "VIA Chrome9 HC IGP Prerelease WDDM 1.1",
+      "benchmark_score": 2
+    },
+    {
+      "gpu_name": "VIA Chrome9 HCM IGP",
+      "benchmark_score": 2
+    },
+    {
+      "gpu_name": "VisionTek Radeon 7000",
       "benchmark_score": 2
     },
     {

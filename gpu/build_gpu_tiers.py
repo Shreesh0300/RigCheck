@@ -62,8 +62,9 @@ def run_audit():
         if (GPU_DIR / "GPU_benchmarks_merged.csv").exists()
         else "GPU_benchmarks_v7.csv"
     )
+    all_gpus_path = GPU_DIR / "All_GPUs.csv" if (GPU_DIR / "All_GPUs.csv").exists() else GPU_DIR / "All_GPUs (1).csv"
     files_meta = [
-        (GPU_DIR / "All_GPUs.csv",                  "Name"),
+        (all_gpus_path,                             "Name"),
         (GPU_DIR / "All_GPUs (1).csv",              "Name"),
         (GPU_DIR / benchmark_file,                  "gpuName"),
         (GPU_DIR / "GPU_scores_graphicsAPIs.csv",   "Device"),
@@ -228,8 +229,9 @@ def clean_benchmarks() -> pd.DataFrame:
 
 
 def clean_all_gpus() -> pd.DataFrame:
+    src = GPU_DIR / "All_GPUs.csv" if (GPU_DIR / "All_GPUs.csv").exists() else GPU_DIR / "All_GPUs (1).csv"
     try:
-        df = pd.read_csv(GPU_DIR / "All_GPUs.csv", on_bad_lines="skip")
+        df = pd.read_csv(src, on_bad_lines="skip")
     except Exception:
         return pd.DataFrame()
 
