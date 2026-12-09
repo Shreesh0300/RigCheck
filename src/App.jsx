@@ -339,6 +339,7 @@ export default function App() {
           game={selectedGame}
           onClose={closeGameDetail}
           onOpenDiagnostic={openDiagnostic}
+          isLoggedIn={isLoggedIn}
         />
 
         {/* Profile Modal */}

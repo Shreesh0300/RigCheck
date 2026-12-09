@@ -150,3 +150,43 @@ export async function logAiInteraction(interaction) {
     // Non-blocking interaction telemetry
   }
 }
+
+/**
+ * Record an adaptive FYP feedback event (game_opened, recommendation_clicked, not_interested, etc.).
+ * @param {Object} payload - { appid: number, event_type: string, source?: string }
+ * @returns {Promise<Object|null>}
+ */
+export async function recordFeedback({ appid, event_type, source = "fyp" }) {
+  if (!appid || !event_type) return null;
+  const csrf = getCsrfToken();
+  try {
+    const res = await fetch("/api/feedback", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        ...(csrf ? { "X-CSRF-Token": csrf } : {}),
+      },
+      body: JSON.stringify({ appid, event_type, source }),
+    });
+    if (!res.ok) return null;
+    return await res.json();
+  } catch (e) {
+    // Non-blocking feedback telemetry
+    return null;
+  }
+}
+
+/**
+ * Fetch the authenticated user's learned preference summary.
+ * @returns {Promise<Object|null>}
+ */
+export async function fetchFeedbackProfile() {
+  try {
+    const res = await fetch("/api/feedback/profile");
+    if (!res.ok) return null;
+    const data = await res.json();
+    return data.profile || null;
+  } catch (e) {
+    return null;
+  }
+}

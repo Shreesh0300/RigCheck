@@ -25,6 +25,11 @@ from bson import ObjectId
 from auth import AuthenticatedUser
 from db import get_activity_collection
 from model.concept_engine import extract_game_concepts, extract_query_concepts
+from model.feedback_engine import (
+    get_feedback_profile,
+    record_feed_impressions,
+    score_candidate_with_feedback,
+)
 from model.steam_database import get_all_games, get_game_by_appid
 from user_activity import get_user_preferences, get_user_ai_history
 
@@ -98,8 +103,11 @@ async def generate_personalized_feed(
     cursor = activity_col.find({"user_id": user.id})
     activities = await cursor.to_list(length=1000)
 
-    # 3. Fetch user AI history
+    # 3. Fetch user AI history & adaptive feedback profile
     ai_history = await get_user_ai_history(user, limit=25)
+    feedback_profile = await get_feedback_profile(user)
+    dismissed_appids: set[int] = set(feedback_profile.get("dismissed_appids") or [])
+    recent_recommended_appids: set[int] = set(feedback_profile.get("recent_recommended_appids") or [])
 
     # Build user interest profile
     positive_genres: Counter[str] = Counter()
@@ -113,6 +121,7 @@ async def generate_personalized_feed(
     already_played_appids: set[int] = set()
 
     favourited_games: list[dict[str, Any]] = []
+    wishlisted_games: list[dict[str, Any]] = []
     played_games_records: list[dict[str, Any]] = []
     high_rated_games: list[tuple[int, dict[str, Any]]] = []
 
@@ -143,6 +152,7 @@ async def generate_personalized_feed(
 
         if wtp:
             want_to_play_appids.add(appid)
+            wishlisted_games.append(game)
             for g in g_genres:
                 positive_genres[g] += 2.0
             for c in g_concepts:
@@ -212,11 +222,16 @@ async def generate_personalized_feed(
                         positive_concepts[c] += w
 
     # Determine if user is in cold-start (no profile signals)
+    has_feedback_signals = bool(
+        (feedback_profile.get("total_positive_events") or 0) > 0
+        or (feedback_profile.get("total_negative_events") or 0) > 0
+    )
     is_cold_start = (
         len(positive_genres) == 0 and
         len(positive_concepts) == 0 and
         len(favourited_appids) == 0 and
-        len(already_played_appids) == 0
+        len(already_played_appids) == 0 and
+        not has_feedback_signals
     )
 
     all_catalog = get_all_games()
@@ -231,6 +246,10 @@ async def generate_personalized_feed(
 
         # Exclude favourited games from main recommendations so user discovers new games
         if appid in favourited_appids:
+            continue
+
+        # Exclude explicitly dismissed / not interested games
+        if appid in dismissed_appids:
             continue
 
         candidate_genres = [g.lower() for g in game.get("genres", [])]
@@ -272,6 +291,19 @@ async def generate_personalized_feed(
         # Want to play bonus (user already expressed interest in this specific game)
         wtp_bonus = 3.0 if appid in want_to_play_appids else 0.0
 
+        # Wishlist genre similarity check (for explanation & mild signal)
+        wishlist_similar = False
+        if wishlisted_games and appid not in want_to_play_appids:
+            for wg in wishlisted_games:
+                wg_genres = {g.lower() for g in wg.get("genres", [])}
+                if wg_genres.intersection(candidate_genres):
+                    wishlist_similar = True
+                    break
+
+        # Adaptive feedback scoring layer (bounded, respects hardware compatibility)
+        fb_signal = score_candidate_with_feedback(game, feedback_profile)
+        adaptive_score = fb_signal["adaptive_score"]
+
         # Baseline quality prior
         pop_prior = _compute_popularity_prior(game)
 
@@ -281,14 +313,17 @@ async def generate_personalized_feed(
             + (concept_score * 1.0)
             + similarity_bonus
             + wtp_bonus
+            + adaptive_score
             + pop_prior
             - (genre_penalty * 1.0)
             - (concept_penalty * 0.8)
         )
 
-        # Slight jitter if refresh is requested to provide varied discovery
+        # Refresh rotation: mildly penalize recently shown games & add small jitter for discovery
         if refresh:
-            score += random.uniform(-0.3, 0.3)
+            if appid in recent_recommended_appids:
+                score -= 1.8
+            score += random.uniform(-0.35, 0.35)
 
         # Determine explanation
         explanation = "Recommended for you"
@@ -302,6 +337,15 @@ async def generate_personalized_feed(
             r_num, hg = anchor_rating
             hg_title = hg.get("name") or "games you played"
             explanation = f"Because you enjoyed {hg_title} (Rated {r_num}/10)"
+            matched_tags.extend([g.title() for g in candidate_genres[:2]])
+        elif wishlist_similar and not (any(g in pref_genres for g in candidate_genres)):
+            explanation = "Similar to games you have added to your wishlist"
+            matched_tags.extend([g.title() for g in candidate_genres[:2]])
+        elif fb_signal.get("top_genre") and fb_signal["adaptive_score"] > 0.8:
+            explanation = f"Recommended because you frequently engage with {fb_signal['top_genre']} games"
+            matched_tags.append(fb_signal["top_genre"])
+        elif fb_signal.get("top_category") and fb_signal["adaptive_score"] > 0.6:
+            explanation = f"Matches your preferred {fb_signal['top_category']} experience"
             matched_tags.extend([g.title() for g in candidate_genres[:2]])
         elif any(g in pref_genres for g in candidate_genres):
             matched = [g.title() for g in candidate_genres if g in pref_genres]
@@ -419,6 +463,9 @@ async def generate_personalized_feed(
         hardware = {"rig_key": key, "sections": sections(scored_candidates, selected_recs, is_cold_start)}
         for item in already_played_section:
             item.update(rig_key=key, rig_fit=compatibility(rig, get_game_by_appid(item["appid"])))
+
+    await record_feed_impressions(user, [r["appid"] for r in cleaned_recs])
+
     return {
         **hardware,
         "success": True,
