@@ -10,6 +10,11 @@ from bson import ObjectId
 
 from model.rigcheck_engine import recommend_game
 from model.personalized_engine import generate_personalized_feed
+from model.feedback_engine import (
+    get_feedback_profile,
+    record_feedback_event,
+    summarize_profile,
+)
 from model.steam_database import get_all_games, get_game_by_appid, search_games, get_database_stats
 from db import init_db
 from hardware_profiles import active_profile, lookup_model, read_state, router as rig_router
@@ -662,3 +667,38 @@ async def get_personalized_recommendations_endpoint(
         return feed
     except Exception as exc:
         raise HTTPException(status_code=500, detail="Unable to load personalized recommendations") from exc
+
+
+# --- Adaptive FYP Feedback Endpoints (Day 26) ---
+
+class FeedbackEventRequest(BaseModel):
+    appid: int = Field(..., gt=0)
+    event_type: str = Field(..., min_length=1, max_length=40)
+    source: Optional[str] = Field("fyp", max_length=50)
+
+
+@app.post("/api/feedback", dependencies=[Depends(require_csrf)])
+async def record_feedback_endpoint(
+    body: FeedbackEventRequest,
+    user=Depends(require_authenticated_user),
+):
+    if get_game_by_appid(body.appid) is None:
+        raise HTTPException(status_code=404, detail="Game not found in catalog")
+    try:
+        res = await record_feedback_event(
+            user=user,
+            appid=body.appid,
+            event_type=body.event_type,
+            source=body.source or "fyp",
+        )
+        return res
+    except ValueError as e:
+        raise HTTPException(status_code=400, detail=str(e))
+
+
+@app.get("/api/feedback/profile")
+async def get_feedback_profile_endpoint(
+    user=Depends(require_authenticated_user),
+):
+    profile = await get_feedback_profile(user)
+    return {"success": True, "profile": summarize_profile(profile)}

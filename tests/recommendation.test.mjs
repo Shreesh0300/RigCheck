@@ -8,6 +8,8 @@ import {
   deleteAiHistoryItem,
   clearAllAiHistory,
   logAiInteraction,
+  recordFeedback,
+  fetchFeedbackProfile,
 } from "../src/services/recommendationService.js";
 
 function mockApi(t, handler) {
@@ -150,4 +152,27 @@ test("logAiInteraction sends interaction payload", async (t) => {
   assert.equal(payload.appid, 304430);
   assert.equal(payload.action, "click");
   assert.equal(payload.query_id, "q_123");
+});
+
+test("recordFeedback sends CSRF-protected POST and fetchFeedbackProfile reads profile", async (t) => {
+  globalThis.document = { cookie: "rigcheck_csrf=csrf-fb-token" };
+
+  const calls = mockApi(t, (url, options) => {
+    if (url === "/api/feedback" && options.method === "POST") {
+      return Response.json({ success: true, appid: 292030, event_type: "not_interested", weight_applied: -5 });
+    }
+    if (url === "/api/feedback/profile") {
+      return Response.json({ success: true, profile: { top_genres: [{ genre: "RPG", weight: 5 }], dismissed_count: 1 } });
+    }
+    return new Response(null, { status: 404 });
+  });
+
+  const res = await recordFeedback({ appid: 292030, event_type: "not_interested", source: "fyp" });
+  assert.equal(res.success, true);
+  assert.equal(res.weight_applied, -5);
+  assert.equal(calls[0].options.headers["X-CSRF-Token"], "csrf-fb-token");
+
+  const profile = await fetchFeedbackProfile();
+  assert.equal(profile.top_genres[0].genre, "RPG");
+  assert.equal(profile.dismissed_count, 1);
 });

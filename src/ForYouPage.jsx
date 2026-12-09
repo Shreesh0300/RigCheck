@@ -28,6 +28,7 @@ import {
   fetchAiHistory,
   deleteAiHistoryItem,
   clearAllAiHistory,
+  recordFeedback,
 } from "./services/recommendationService.js";
 
 const GENRE_OPTIONS = [
@@ -172,6 +173,28 @@ function ForYouPage({ onBack, onGameClick, isLoggedIn, onRequireLogin, currentUs
       setSavingPreferences(false);
     }
   };
+
+  // Adaptive FYP Feedback handlers
+  const handleDismissGame = useCallback((appid) => {
+    if (!isLoggedIn || !appid) return;
+    setRecommendations((prev) => prev.filter((g) => g.appid !== appid));
+    setSections((prev) =>
+      prev
+        .map((sec) => ({
+          ...sec,
+          games: (sec.games || []).filter((g) => g.appid !== appid),
+        }))
+        .filter((sec) => sec.games.length >= 2)
+    );
+    recordFeedback({ appid, event_type: "not_interested", source: "fyp" });
+  }, [isLoggedIn]);
+
+  const handleFypGameClick = useCallback((game) => {
+    if (isLoggedIn && game?.appid) {
+      recordFeedback({ appid: game.appid, event_type: "recommendation_clicked", source: "fyp" });
+    }
+    onGameClick?.(game);
+  }, [isLoggedIn, onGameClick]);
 
   // AI History handling
   const handleOpenAiHistory = async () => {
@@ -397,7 +420,8 @@ function ForYouPage({ onBack, onGameClick, isLoggedIn, onRequireLogin, currentUs
               <GameCard showRig
                 key={game.appid}
                 game={game}
-                onClick={() => onGameClick?.(game)}
+                onClick={() => handleFypGameClick(game)}
+                onDismiss={isLoggedIn ? handleDismissGame : null}
               />
             ))}
           </div>
@@ -407,7 +431,7 @@ function ForYouPage({ onBack, onGameClick, isLoggedIn, onRequireLogin, currentUs
         {!loading && !error && sections.map(section => <section key={section.title} className="mt-10">
           <h3 className="mb-4 text-xl font-black">{section.title}</h3>
           <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
-            {section.games.map(game => <GameCard showRig key={game.appid} game={game} onClick={() => onGameClick(game)} />)}
+            {section.games.map(game => <GameCard showRig key={game.appid} game={game} onClick={() => handleFypGameClick(game)} onDismiss={isLoggedIn ? handleDismissGame : null} />)}
           </div>
         </section>)}
         {!loading && !error && alreadyPlayed.length > 0 && (

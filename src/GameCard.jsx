@@ -1,7 +1,7 @@
 import RigCompatibility from "./RigCompatibility.jsx";
 import React, { useState, useEffect, useRef, memo } from "react";
 import { motion } from "framer-motion";
-import { Heart, Bookmark, CheckCircle2, Star, Sparkles, VolumeX } from "lucide-react";
+import { Heart, Bookmark, CheckCircle2, Star, Sparkles, VolumeX, EyeOff } from "lucide-react";
 import { useLibrary } from "./context/LibraryContext.jsx";
 import Hls from "hls.js";
 
@@ -31,7 +31,7 @@ const cardVariants = {
   },
 };
 
-function GameCard({ game, onGenreHover, onClick, showRig = false }) {
+function GameCard({ game, onGenreHover, onClick, showRig = false, onDismiss = null }) {
   let library = null;
   try {
     library = useLibrary();
@@ -275,6 +275,22 @@ function GameCard({ game, onGenreHover, onClick, showRig = false }) {
           >
             <CheckCircle2 className={`h-3.5 w-3.5 ${status.already_played ? "text-emerald-400 fill-emerald-500/20" : ""}`} />
           </button>
+
+          {/* Not Interested / Dismiss Button (FYP) */}
+          {onDismiss && (
+            <button
+              type="button"
+              title="Not Interested"
+              aria-label="Not Interested"
+              onClick={(e) => {
+                e.stopPropagation();
+                onDismiss(appid, game);
+              }}
+              className="grid h-6 w-6 place-items-center rounded-full text-slate-400 transition-all duration-200 hover:bg-rose-500/20 hover:text-rose-400"
+            >
+              <EyeOff className="h-3.5 w-3.5" />
+            </button>
+          )}
         </div>
 
         {/* Title overlay — bottom */}

@@ -1,7 +1,7 @@
 {
     "UNCHARTED\u2122: Legacy of Thieves Collection": [
-        "pirate game",
         "naval",
+        "pirate game",
         "western cowboy",
         "wild west"
     ],
@@ -10,10 +10,10 @@
         "city builder"
     ],
     "Forza Horizon 5": [
-        "realistic racing game",
-        "driving",
         "racing",
-        "open world racing"
+        "open world racing",
+        "realistic racing game",
+        "driving"
     ],
     "Slay the Spire": [
         "deckbuilder"
@@ -22,19 +22,19 @@
         "medieval RPG"
     ],
     "Grand Theft Auto V Legacy": [
-        "heist",
-        "crime"
+        "crime",
+        "heist"
     ],
     "Stardew Valley": [
         "space exploration"
     ],
     "Red Dead Redemption 2": [
-        "cowboy",
+        "western cowboy open world",
         "late 1800s",
-        "wild west",
-        "horseback adventure",
+        "cowboy",
         "western",
-        "western cowboy open world"
+        "wild west",
+        "horseback adventure"
     ],
     "ELDEN RING": [
         "stealth"
@@ -43,16 +43,16 @@
         "space exploration"
     ],
     "Left 4 Dead 2": [
-        "zombie survival",
-        "zombie co op survival",
         "survival horror game with zombies",
-        "horror"
+        "horror",
+        "zombie co op survival",
+        "zombie survival"
     ],
     "Sekiro\u2122: Shadows Die Twice - GOTY Edition": [
+        "feudal japan",
         "samurai stealth",
-        "stealth",
         "stealth ninja",
-        "feudal japan"
+        "stealth"
     ],
     "Battlefield\u2122 1": [
         "space exploration"
@@ -65,17 +65,17 @@
         "building"
     ],
     "The Forest": [
+        "mutants",
         "post apocalyptic",
-        "stealth",
-        "mutants"
+        "stealth"
     ],
     "Mount & Blade II: Bannerlord": [
         "medieval RPG"
     ],
     "No Man's Sky": [
+        "naval",
         "pirate game",
-        "space exploration",
-        "naval"
+        "space exploration"
     ],
     "Brawlhalla": [
         "space exploration"
@@ -84,16 +84,16 @@
         "stealth"
     ],
     "Factorio": [
-        "factory automation",
-        "base building"
+        "base building",
+        "factory automation"
     ],
     "Resident Evil 2": [
-        "zombie survival",
-        "horror"
+        "horror",
+        "zombie survival"
     ],
     "Unturned": [
-        "zombie survival",
-        "horror"
+        "horror",
+        "zombie survival"
     ],
     "DOOM": [
         "space exploration"
@@ -102,8 +102,8 @@
         "stealth"
     ],
     "Subnautica": [
-        "survival crafting",
-        "open world survival"
+        "open world survival",
+        "survival crafting"
     ],
     "The Elder Scrolls V: Skyrim Special Edition": [
         "space exploration"
@@ -137,15 +137,15 @@
         "space exploration"
     ],
     "RAGE 2": [
-        "post apocalyptic",
-        "mutants"
+        "mutants",
+        "post apocalyptic"
     ],
     "Mad Max": [
         "post apocalyptic survival"
     ],
     "The Walking Dead": [
-        "zombie survival",
-        "horror"
+        "horror",
+        "zombie survival"
     ],
     "Unravel Two": [
         "space exploration"
@@ -185,12 +185,12 @@
         "medieval RPG"
     ],
     "Golf With Your Friends": [
-        "pirate game",
-        "naval"
+        "naval",
+        "pirate game"
     ],
     "Nickelodeon All-Star Brawl": [
-        "post apocalyptic",
-        "mutants"
+        "mutants",
+        "post apocalyptic"
     ],
     "Judgment": [
         "racing"
@@ -205,8 +205,8 @@
         "stealth"
     ],
     "Crysis Remastered": [
-        "driving",
-        "racing"
+        "racing",
+        "driving"
     ],
     "Crysis 2 Remastered": [
         "stealth"
@@ -218,15 +218,15 @@
         "space exploration"
     ],
     "Pistol Whip": [
-        "driving",
-        "racing"
+        "racing",
+        "driving"
     ],
     "VTOL VR": [
         "stealth"
     ],
     "Pacific Drive": [
-        "driving",
-        "racing"
+        "racing",
+        "driving"
     ],
     "Manor Lords": [
         "medieval RPG",
@@ -252,8 +252,8 @@
         "WW2 submarine"
     ],
     "Crash Time 2": [
-        "driving",
-        "racing"
+        "racing",
+        "driving"
     ],
     "Second Sight": [
         "stealth"
@@ -262,16 +262,16 @@
         "space exploration"
     ],
     "Big Mutha Truckers": [
-        "driving",
-        "racing"
+        "racing",
+        "driving"
     ],
     "Port Royale 2": [
-        "pirate game",
-        "naval"
+        "naval",
+        "pirate game"
     ],
     "Sprint Cars Road to Knoxville": [
-        "driving",
-        "racing"
+        "racing",
+        "driving"
     ],
     "Midnight Outlaw: 6 Hours to SunUp": [
         "racing"
@@ -280,9 +280,9 @@
         "stealth"
     ],
     "Far Cry\u00ae": [
-        "stealth",
         "driving",
-        "racing"
+        "racing",
+        "stealth"
     ],
     "Prince of Persia: The Two Thrones\u2122": [
         "stealth"
@@ -333,8 +333,8 @@
         "wild west"
     ],
     "Insecticide Part 1": [
-        "post apocalyptic",
-        "mutants"
+        "mutants",
+        "post apocalyptic"
     ],
     "Velvet Assassin": [
         "stealth"
@@ -346,22 +346,22 @@
         "stealth"
     ],
     "S.T.A.L.K.E.R.: Shadow of Chernobyl": [
-        "post apocalyptic",
-        "mutants"
+        "mutants",
+        "post apocalyptic"
     ],
     "Dead Space (2008)": [
         "space exploration"
     ],
     "Call of Duty\u00ae: Black Ops": [
-        "zombie survival",
-        "horror"
+        "horror",
+        "zombie survival"
     ],
     "Sid Meier's Civilization\u00ae: Beyond Earth\u2122": [
         "space exploration"
     ],
     "Project Zomboid": [
-        "zombie survival",
-        "horror"
+        "horror",
+        "zombie survival"
     ],
     "Dishonored": [
         "stealth"
@@ -370,12 +370,12 @@
         "space exploration"
     ],
     "Hotline Miami": [
-        "driving",
-        "racing"
+        "racing",
+        "driving"
     ],
     "DayZ": [
-        "post apocalyptic survival",
-        "space exploration"
+        "space exploration",
+        "post apocalyptic survival"
     ],
     "DCS World Steam Edition": [
         "western cowboy",
@@ -388,51 +388,51 @@
         "stealth"
     ],
     "Thief": [
-        "heist",
-        "crime"
+        "crime",
+        "heist"
     ],
     "Wasteland 2: Director's Cut": [
         "post apocalyptic survival"
     ],
     "Watch_Dogs\u2122": [
-        "driving",
-        "racing"
+        "racing",
+        "driving"
     ],
     "BeamNG.drive": [
-        "driving",
-        "racing"
+        "racing",
+        "driving"
     ],
     "Metro: Last Light Redux": [
+        "mutants",
         "post apocalyptic survival",
         "post apocalyptic",
-        "stealth",
-        "mutants"
+        "stealth"
     ],
     "Call of Duty\u00ae: Infinite Warfare": [
-        "zombie survival",
         "space exploration",
-        "horror"
+        "horror",
+        "zombie survival"
     ],
     "Far Cry\u00ae 4": [
         "stealth"
     ],
     "The Long Dark": [
-        "zombie survival",
-        "horror"
+        "horror",
+        "zombie survival"
     ],
     "Call of Duty\u00ae: Black Ops III": [
-        "zombie survival",
-        "horror"
+        "horror",
+        "zombie survival"
     ],
     "Rain World": [
         "stealth"
     ],
     "Arizona Sunshine\u00ae VR Legacy": [
         "post apocalyptic survival",
-        "zombie survival",
         "western cowboy",
+        "wild west",
         "horror",
-        "wild west"
+        "zombie survival"
     ],
     "Firewatch": [
         "space exploration"
@@ -447,9 +447,9 @@
         "space exploration"
     ],
     "System Shock": [
-        "post apocalyptic",
+        "mutants",
         "space exploration",
-        "mutants"
+        "post apocalyptic"
     ],
     "The Turing Test": [
         "space exploration"
@@ -462,16 +462,16 @@
         "WW2 submarine"
     ],
     "My Summer Car": [
-        "building",
+        "racing",
         "factory automation",
-        "driving",
-        "racing"
+        "building",
+        "driving"
     ],
     "Train Sim World\u00ae 2020": [
-        "western cowboy",
-        "driving",
         "racing",
-        "wild west"
+        "western cowboy",
+        "wild west",
+        "driving"
     ],
     "Far Cry\u00ae 5": [
         "stealth"
@@ -486,12 +486,12 @@
         "medieval RPG"
     ],
     "They Are Billions": [
-        "zombie survival",
-        "horror"
+        "horror",
+        "zombie survival"
     ],
     "MudRunner": [
-        "driving",
-        "racing"
+        "racing",
+        "driving"
     ],
     "Guns'n'Stories: Bulletproof VR": [
         "western cowboy",
@@ -502,21 +502,21 @@
         "wild west"
     ],
     "DiRT Rally 2.0": [
-        "driving",
-        "racing"
+        "racing",
+        "driving"
     ],
     "World War Z": [
-        "zombie survival",
-        "horror"
+        "horror",
+        "zombie survival"
     ],
     "Ring of Elysium": [
         "stealth"
     ],
     "SCARLET NEXUS": [
-        "post apocalyptic",
-        "western cowboy",
         "mutants",
-        "wild west"
+        "western cowboy",
+        "wild west",
+        "post apocalyptic"
     ],
     "Untitled Goose Game": [
         "stealth"
@@ -531,12 +531,12 @@
         "space exploration"
     ],
     "Contractors": [
-        "zombie survival",
-        "horror"
+        "horror",
+        "zombie survival"
     ],
     "Saints Row\u00ae: The Third\u2122 Remastered": [
-        "pirate game",
-        "naval"
+        "naval",
+        "pirate game"
     ],
     "Must Dash Amigos": [
         "racing"
@@ -548,12 +548,12 @@
         "stealth"
     ],
     "Teardown": [
-        "heist",
-        "crime"
+        "crime",
+        "heist"
     ],
     "Sea of Thieves: 2026 Edition": [
-        "pirate game",
-        "naval"
+        "naval",
+        "pirate game"
     ],
     "Need for Speed\u2122 Heat": [
         "racing"
@@ -568,22 +568,22 @@
         "stealth"
     ],
     "The Greatest Penguin Heist of All Time": [
-        "zombie survival",
         "heist",
+        "crime",
         "stealth",
         "horror",
-        "crime"
+        "zombie survival"
     ],
     "THE KING OF FIGHTERS XV": [
-        "driving",
-        "racing"
+        "racing",
+        "driving"
     ],
     "VR Shark": [
         "space exploration"
     ],
     "Squad Of Dangerous": [
-        "zombie survival",
-        "horror"
+        "horror",
+        "zombie survival"
     ],
     "Need for Speed\u2122 Unbound": [
         "racing"
@@ -629,13 +629,1508 @@
         "space exploration"
     ],
     "No More Room in Hell": [
-        "zombie survival",
-        "horror"
+        "horror",
+        "zombie survival"
     ],
     "Robocraft": [
-        "building",
+        "racing",
         "factory automation",
-        "driving",
+        "building",
+        "driving"
+    ],
+    "World of Tanks": [
+        "stealth"
+    ],
+    "Grand Theft Auto V Enhanced": [
+        "racing",
+        "space exploration",
+        "crime",
+        "heist"
+    ],
+    "RaceRoom Racing Experience": [
         "racing"
+    ],
+    "Poppy Playtime": [
+        "factory automation",
+        "building"
+    ],
+    "Warhammer 40,000: Space Marine 2": [
+        "space exploration"
+    ],
+    "Chivalry: Medieval Warfare": [
+        "medieval RPG"
+    ],
+    "Albion Online": [
+        "medieval RPG"
+    ],
+    "METRO 2033 Redux": [
+        "mutants",
+        "post apocalyptic survival",
+        "post apocalyptic"
+    ],
+    "Infestation: The New Z": [
+        "horror",
+        "zombie survival"
+    ],
+    "Supermarket Together": [
+        "space exploration"
+    ],
+    "Rise of the Tomb Raider\u2122": [
+        "stealth",
+        "space exploration",
+        "horror",
+        "zombie survival"
+    ],
+    "Company of Heroes 2": [
+        "western cowboy",
+        "wild west"
+    ],
+    "Saints Row IV: Re-Elected": [
+        "space exploration"
+    ],
+    "Batman\u2122: Arkham Knight": [
+        "stealth"
+    ],
+    "Warhammer 40,000: Space Marine - Anniversary Edition": [
+        "space exploration"
+    ],
+    "Plague Inc: Evolved": [
+        "horror",
+        "zombie survival"
+    ],
+    "Kingdom Two Crowns": [
+        "medieval RPG"
+    ],
+    "Crusader Kings II": [
+        "medieval RPG"
+    ],
+    "Mirror 2: Project X": [
+        "post apocalyptic survival",
+        "horror",
+        "zombie survival"
+    ],
+    "Tom Clancy\u2019s The Division\u2122": [
+        "post apocalyptic survival"
+    ],
+    "Fallout 76": [
+        "western cowboy",
+        "wild west",
+        "stealth"
+    ],
+    "The Witcher: Enhanced Edition Director's Cut": [
+        "medieval RPG"
+    ],
+    "Assassin's Creed\u00ae Unity": [
+        "stealth"
+    ],
+    "Probably Stolen - Cyberpunk Shopkeeper Sim": [
+        "space exploration"
+    ],
+    "Stay Out": [
+        "mutants",
+        "post apocalyptic"
+    ],
+    "BLOCKADE 3D": [
+        "horror",
+        "zombie survival"
+    ],
+    "PAYDAY\u2122 The Heist": [
+        "crime",
+        "heist"
+    ],
+    "Codename CURE": [
+        "post apocalyptic survival",
+        "horror",
+        "zombie survival"
+    ],
+    "The Crew\u2122 2": [
+        "racing",
+        "driving"
+    ],
+    "Resident Evil 6": [
+        "horror",
+        "zombie survival"
+    ],
+    "Rising Storm 2: Vietnam": [
+        "western cowboy",
+        "wild west",
+        "stealth"
+    ],
+    "Red Orchestra 2: Heroes of Stalingrad with Rising Storm": [
+        "racing"
+    ],
+    "Bodycam": [
+        "horror",
+        "zombie survival"
+    ],
+    "STAR WARS\u2122 Battlefront\u2122 II": [
+        "space exploration"
+    ],
+    "Supermarket Simulator": [
+        "racing",
+        "space exploration",
+        "driving"
+    ],
+    "RISK: Global Domination": [
+        "space exploration",
+        "horror",
+        "zombie survival"
+    ],
+    "SPORE\u2122": [
+        "space exploration"
+    ],
+    "Borderlands: The Pre-Sequel": [
+        "space exploration"
+    ],
+    "State of Decay 2: Juggernaut Edition": [
+        "horror",
+        "zombie survival"
+    ],
+    "Fallout: A Post Nuclear Role Playing Game": [
+        "mutants",
+        "post apocalyptic survival",
+        "post apocalyptic"
+    ],
+    "Call of Juarez: Gunslinger": [
+        "western cowboy",
+        "wild west"
+    ],
+    "Resident Evil 4 (2005)": [
+        "horror",
+        "zombie survival"
+    ],
+    "Star Conflict": [
+        "naval",
+        "pirate game",
+        "space exploration"
+    ],
+    "CarX Drift Racing Online": [
+        "racing",
+        "driving"
+    ],
+    "UNO": [
+        "space exploration"
+    ],
+    "RuneScape \u00ae": [
+        "medieval RPG"
+    ],
+    "Men of War: Assault Squad 2": [
+        "stealth"
+    ],
+    "Dead Space\u2122 2": [
+        "space exploration"
+    ],
+    "Gorilla Tag": [
+        "racing"
+    ],
+    "Sniper Elite 3": [
+        "western cowboy",
+        "wild west",
+        "stealth"
+    ],
+    "One-armed robber": [
+        "heist",
+        "crime",
+        "stealth"
+    ],
+    "SIGNALIS": [
+        "space exploration"
+    ],
+    "TCG Card Shop Simulator": [
+        "space exploration"
+    ],
+    "Mewgenics": [
+        "racing",
+        "mutants",
+        "post apocalyptic"
+    ],
+    "BRAIN / OUT": [
+        "racing",
+        "driving"
+    ],
+    "Awesomenauts": [
+        "space exploration"
+    ],
+    "Assassin's Creed\u00ae Syndicate": [
+        "stealth"
+    ],
+    "Verdun": [
+        "western cowboy",
+        "wild west"
+    ],
+    "Microsoft Flight Simulator X: Steam Edition": [
+        "racing"
+    ],
+    "Draw & Guess": [
+        "space exploration"
+    ],
+    "Thief Simulator": [
+        "space exploration"
+    ],
+    "Borderlands Game of the Year": [
+        "horror",
+        "zombie survival"
+    ],
+    "Total War: ATTILA": [
+        "western cowboy",
+        "wild west"
+    ],
+    "Besiege": [
+        "racing",
+        "medieval RPG"
+    ],
+    "Car Mechanic Simulator 2021": [
+        "space exploration"
+    ],
+    "S.T.A.L.K.E.R.: Call of Pripyat": [
+        "mutants",
+        "post apocalyptic"
+    ],
+    "BIGFOOT": [
+        "stealth"
+    ],
+    "Need for Speed\u2122 Payback": [
+        "racing",
+        "heist",
+        "crime",
+        "driving"
+    ],
+    "Wreckfest": [
+        "racing",
+        "driving"
+    ],
+    "Paint the Town Red": [
+        "naval",
+        "pirate game",
+        "western cowboy",
+        "wild west"
+    ],
+    "Brick Rigs": [
+        "naval",
+        "WW2 submarine",
+        "racing"
+    ],
+    "Inside the Backrooms": [
+        "space exploration"
+    ],
+    "inZOI": [
+        "space exploration"
+    ],
+    "Pillars of Eternity": [
+        "stealth"
+    ],
+    "X4: Foundations": [
+        "space exploration"
+    ],
+    "Starship Troopers: Extermination": [
+        "space exploration"
+    ],
+    "Shadow Tactics: Blades of the Shogun": [
+        "stealth"
+    ],
+    "Mr. Sun's Hatbox": [
+        "crime",
+        "heist"
+    ],
+    "Total War: NAPOLEON \u2013 Definitive Edition": [
+        "stealth"
+    ],
+    "The Riftbreaker": [
+        "space exploration"
+    ],
+    "Stormworks: Build and Rescue": [
+        "space exploration"
+    ],
+    "Crysis": [
+        "racing",
+        "driving"
+    ],
+    "Stoneshard": [
+        "medieval RPG"
+    ],
+    "Wargame: Red Dragon": [
+        "western cowboy",
+        "wild west"
+    ],
+    "Love Is All Around": [
+        "factory automation",
+        "building"
+    ],
+    "Crime Scene Cleaner": [
+        "space exploration"
+    ],
+    "Cruelty Squad": [
+        "mutants",
+        "post apocalyptic"
+    ],
+    "Blackwake": [
+        "naval",
+        "pirate game"
+    ],
+    "Brutal Legend": [
+        "racing",
+        "driving"
+    ],
+    "Will To Live Online": [
+        "mutants",
+        "post apocalyptic survival",
+        "post apocalyptic"
+    ],
+    "Sun Haven": [
+        "medieval RPG"
+    ],
+    "Escape Simulator": [
+        "naval",
+        "pirate game",
+        "space exploration"
+    ],
+    "The Long Drive": [
+        "racing",
+        "driving"
+    ],
+    "GTFO": [
+        "stealth"
+    ],
+    "Town of Salem": [
+        "stealth"
+    ],
+    "Medieval Dynasty": [
+        "medieval RPG"
+    ],
+    "WorldBox - God Simulator": [
+        "horror",
+        "zombie survival"
+    ],
+    "Dead Island Definitive Edition": [
+        "horror",
+        "zombie survival"
+    ],
+    "How to Survive": [
+        "horror",
+        "zombie survival"
+    ],
+    "BATTLETECH": [
+        "space exploration"
+    ],
+    "ORION: Prelude": [
+        "stealth"
+    ],
+    "Battlefield 4\u2122": [
+        "stealth"
+    ],
+    "Depth": [
+        "stealth"
+    ],
+    "ENDLESS Space\u2122 2": [
+        "space exploration"
+    ],
+    "Volcano Princess": [
+        "medieval RPG"
+    ],
+    "Serious Sam II": [
+        "horror",
+        "zombie survival"
+    ],
+    "Viscera Cleanup Detail": [
+        "space exploration"
+    ],
+    "Wartales": [
+        "medieval RPG"
+    ],
+    "Borderlands Game of the Year Enhanced": [
+        "horror",
+        "zombie survival"
+    ],
+    "Timberborn": [
+        "space exploration"
+    ],
+    "METAL GEAR SOLID V: GROUND ZEROES": [
+        "stealth"
+    ],
+    "F.E.A.R.": [
+        "space exploration"
+    ],
+    "Learn to Fly 3": [
+        "space exploration"
+    ],
+    "Far Cry 3 - Blood Dragon": [
+        "mutants",
+        "post apocalyptic"
+    ],
+    "TerraTech": [
+        "stealth"
+    ],
+    "Potion Craft: Alchemist Simulator": [
+        "medieval RPG"
+    ],
+    "Streets of Rogue": [
+        "stealth"
+    ],
+    "Foundation": [
+        "medieval RPG"
+    ],
+    "Marvel's Spider-Man 2": [
+        "racing"
+    ],
+    "Infestation: The New Beginning": [
+        "horror",
+        "zombie survival"
+    ],
+    "Zombie Army Trilogy": [
+        "horror",
+        "zombie survival"
+    ],
+    "Sonic Adventure 2": [
+        "racing"
+    ],
+    "Darwin Project": [
+        "post apocalyptic survival"
+    ],
+    "Thronefall": [
+        "medieval RPG"
+    ],
+    "Wildermyth": [
+        "stealth"
+    ],
+    "Mindustry": [
+        "factory automation",
+        "building"
+    ],
+    "Forts": [
+        "naval",
+        "pirate game"
+    ],
+    "Tales of Berseria\u2122": [
+        "naval",
+        "pirate game"
+    ],
+    "Craftopia": [
+        "factory automation",
+        "building"
+    ],
+    "SILENT HILL 2": [
+        "racing"
+    ],
+    "Plants vs. Zombies\u2122 Garden Warfare 2: Deluxe Edition": [
+        "space exploration",
+        "horror",
+        "zombie survival"
+    ],
+    "Hardspace: Shipbreaker": [
+        "space exploration"
+    ],
+    "Fallout 2: A Post Nuclear Role Playing Game": [
+        "mutants",
+        "post apocalyptic"
+    ],
+    "Necesse": [
+        "naval",
+        "pirate game"
+    ],
+    "ONE PIECE: PIRATE WARRIORS 4": [
+        "naval",
+        "pirate game"
+    ],
+    "Dungeon Defenders": [
+        "stealth"
+    ],
+    "EVERSPACE\u2122 2": [
+        "space exploration"
+    ],
+    "Stronghold Crusader HD (2012)": [
+        "stealth"
+    ],
+    "Mass Effect\u2122: Andromeda Deluxe Edition": [
+        "space exploration"
+    ],
+    "Farthest Frontier": [
+        "medieval RPG"
+    ],
+    "Darkwood": [
+        "racing"
+    ],
+    "STAR WARS\u2122 Empire at War - Gold Pack": [
+        "space exploration"
+    ],
+    "Need for Speed\u2122 Most Wanted": [
+        "racing",
+        "driving"
+    ],
+    "Need for Speed\u2122": [
+        "racing"
+    ],
+    "Nuclear Throne": [
+        "mutants",
+        "post apocalyptic survival",
+        "post apocalyptic"
+    ],
+    "IXION": [
+        "space exploration"
+    ],
+    "City Car Driving": [
+        "racing",
+        "driving"
+    ],
+    "GreedFall": [
+        "stealth"
+    ],
+    "Gloomhaven": [
+        "medieval RPG"
+    ],
+    "Empyrion - Galactic Survival": [
+        "space exploration"
+    ],
+    "The Last Spell": [
+        "mutants",
+        "post apocalyptic"
+    ],
+    "Going Medieval": [
+        "medieval RPG"
+    ],
+    "Universe Sandbox": [
+        "space exploration"
+    ],
+    "Battlefield 3\u2122": [
+        "space exploration",
+        "stealth"
+    ],
+    "Terraformers": [
+        "space exploration"
+    ],
+    "Against the Storm": [
+        "racing"
+    ],
+    "FAR: Lone Sails": [
+        "horror",
+        "zombie survival"
+    ],
+    "Valiant Hearts: The Great War\u2122 / Soldats Inconnus : M\u00e9moires de la Grande Guerre\u2122": [
+        "western cowboy",
+        "wild west"
+    ],
+    "Magicraft": [
+        "space exploration"
+    ],
+    "Fallout 3": [
+        "mutants",
+        "post apocalyptic survival",
+        "post apocalyptic"
+    ],
+    "ZERO Sievert": [
+        "post apocalyptic survival"
+    ],
+    "Sniper Ghost Warrior Contracts 2": [
+        "stealth"
+    ],
+    "HUMANKIND\u2122": [
+        "medieval RPG"
+    ],
+    "Hello Neighbor": [
+        "stealth"
+    ],
+    "Tom Clancy's Ghost Recon\u00ae Breakpoint": [
+        "stealth"
+    ],
+    "Sniper Ghost Warrior 3": [
+        "stealth"
+    ],
+    "Wobbly Life": [
+        "space exploration"
+    ],
+    "A Hat in Time": [
+        "space exploration"
+    ],
+    "Sonic & All-Stars Racing Transformed Collection": [
+        "racing"
+    ],
+    "Plants vs. Zombies: Battle for Neighborville\u2122": [
+        "horror",
+        "zombie survival"
+    ],
+    "Dungeons 3": [
+        "horror",
+        "zombie survival"
+    ],
+    "WARNO": [
+        "western cowboy",
+        "wild west"
+    ],
+    "STAR WARS\u2122 Battlefront": [
+        "space exploration"
+    ],
+    "Dead Rising 3 Apocalypse Edition": [
+        "horror",
+        "zombie survival"
+    ],
+    "NIGHT-RUNNERS\u2122 PROLOGUE": [
+        "racing"
+    ],
+    "Avorion": [
+        "naval",
+        "pirate game",
+        "space exploration"
+    ],
+    "Wolfenstein: The Old Blood": [
+        "stealth"
+    ],
+    "Homeworld Remastered Collection": [
+        "space exploration"
+    ],
+    "MechWarrior 5: Mercenaries": [
+        "space exploration"
+    ],
+    "Amazing Frog?": [
+        "horror",
+        "zombie survival"
+    ],
+    "WRC 7 FIA World Rally Championship": [
+        "racing",
+        "driving"
+    ],
+    "A Date with Death": [
+        "space exploration"
+    ],
+    "Five Nights at Freddy's: Sister Location": [
+        "space exploration"
+    ],
+    "Roboquest": [
+        "stealth"
+    ],
+    "Automobilista 2": [
+        "racing",
+        "driving"
+    ],
+    "DOOM: The Dark Ages": [
+        "medieval RPG"
+    ],
+    "Train Simulator Classic": [
+        "western cowboy",
+        "wild west"
+    ],
+    "Tainted Grail: The Fall of Avalon": [
+        "stealth"
+    ],
+    "Gunpoint": [
+        "stealth"
+    ],
+    "Mirror's Edge\u2122 Catalyst": [
+        "space exploration"
+    ],
+    "Breathedge": [
+        "space exploration"
+    ],
+    "Chernobylite Complete Edition": [
+        "stealth"
+    ],
+    "Craft The World": [
+        "horror",
+        "zombie survival"
+    ],
+    "CarX Street": [
+        "racing"
+    ],
+    "NEKOPARA Vol. 2": [
+        "racing",
+        "driving"
+    ],
+    "Ratchet & Clank: Rift Apart": [
+        "space exploration"
+    ],
+    "The Forever Winter": [
+        "stealth"
+    ],
+    "Youtubers Life": [
+        "space exploration"
+    ],
+    "Impostor Factory": [
+        "factory automation",
+        "building"
+    ],
+    "CHRONO TRIGGER\u00ae": [
+        "medieval RPG",
+        "space exploration"
+    ],
+    "Desperados III": [
+        "stealth"
+    ],
+    "Yet Another Zombie Survivors": [
+        "horror",
+        "zombie survival"
+    ],
+    "Yes, Your Grace": [
+        "medieval RPG"
+    ],
+    "Mouthwashing": [
+        "space exploration"
+    ],
+    "The Plan": [
+        "space exploration"
+    ],
+    "UBOAT": [
+        "naval",
+        "WW2 submarine",
+        "WWII submarine simulator",
+        "naval combat"
+    ],
+    "Motorsport Manager": [
+        "racing",
+        "factory automation",
+        "building",
+        "driving"
+    ],
+    "The Texas Chain Saw Massacre": [
+        "stealth"
+    ],
+    "Liftoff\u00ae: FPV Drone Racing": [
+        "racing"
+    ],
+    "SpaceEngine": [
+        "space exploration"
+    ],
+    "Teenage Mutant Ninja Turtles: Shredder's Revenge": [
+        "mutants",
+        "post apocalyptic"
+    ],
+    "Tower Unite": [
+        "pirate game",
+        "naval",
+        "horror",
+        "racing",
+        "space exploration",
+        "zombie survival"
+    ],
+    "Miscreated": [
+        "racing",
+        "mutants",
+        "post apocalyptic survival",
+        "post apocalyptic"
+    ],
+    "shapez 2 - Factory": [
+        "factory automation",
+        "space exploration",
+        "building"
+    ],
+    "Partisans 1941": [
+        "stealth"
+    ],
+    "LISA: The Painful": [
+        "post apocalyptic survival"
+    ],
+    "Caves of Qud": [
+        "mutants",
+        "post apocalyptic"
+    ],
+    "Sunkenland": [
+        "post apocalyptic survival",
+        "pirate game",
+        "naval",
+        "mutants",
+        "post apocalyptic"
+    ],
+    "Tavern Master": [
+        "medieval RPG",
+        "space exploration"
+    ],
+    "Tails of Iron": [
+        "horror",
+        "zombie survival"
+    ],
+    "OCTOPATH TRAVELER II": [
+        "western cowboy",
+        "wild west"
+    ],
+    "shapez": [
+        "factory automation",
+        "building"
+    ],
+    "Rhythm Doctor": [
+        "space exploration"
+    ],
+    "High On Life": [
+        "space exploration"
+    ],
+    "The WereCleaner": [
+        "space exploration",
+        "stealth"
+    ],
+    "DPS: Desktop Pension Squad": [
+        "medieval RPG",
+        "space exploration"
+    ],
+    "Home Behind 2": [
+        "western cowboy",
+        "wild west"
+    ],
+    "No More Room in Hell 2": [
+        "horror",
+        "zombie survival"
+    ],
+    "ATRI -My Dear Moments-": [
+        "naval",
+        "WW2 submarine",
+        "space exploration"
+    ],
+    "Chaos": [
+        "space exploration"
+    ],
+    "Isonzo": [
+        "western cowboy",
+        "wild west"
+    ],
+    "ENDER MAGNOLIA: Bloom in the Mist": [
+        "post apocalyptic survival"
+    ],
+    "Donut County": [
+        "racing",
+        "driving"
+    ],
+    "Tokyo Xtreme Racer": [
+        "racing",
+        "driving"
+    ],
+    "NORCO": [
+        "naval",
+        "pirate game",
+        "racing",
+        "driving"
+    ],
+    "We Went Back": [
+        "space exploration"
+    ],
+    "MX Bikes": [
+        "racing"
+    ],
+    "Wobbledogs": [
+        "space exploration"
+    ],
+    "Battlefield\u2122 Hardline": [
+        "crime",
+        "heist"
+    ],
+    "Mon Bazou": [
+        "racing"
+    ],
+    "Indiana Jones and the Great Circle": [
+        "stealth"
+    ],
+    "ZED ZONE": [
+        "post apocalyptic survival",
+        "mutants",
+        "western cowboy",
+        "wild west",
+        "horror",
+        "post apocalyptic",
+        "zombie survival"
+    ],
+    "Warhammer Survivors": [
+        "space exploration"
+    ],
+    "Galactic Mining Corp": [
+        "space exploration"
+    ],
+    "OshiRabu: Waifus Over Husbandos": [
+        "space exploration"
+    ],
+    "Necromunda: Hired Gun": [
+        "mutants",
+        "post apocalyptic"
+    ],
+    "Dice Legacy": [
+        "medieval RPG"
+    ],
+    "Despot's Game: Dystopian Battle Simulator": [
+        "post apocalyptic survival"
+    ],
+    "G String": [
+        "space exploration"
+    ],
+    "Gestalt: Steam & Cinder": [
+        "mutants",
+        "post apocalyptic"
+    ],
+    "Trigon: Space Story": [
+        "space exploration"
+    ],
+    "Horizon's Gate": [
+        "naval",
+        "pirate game"
+    ],
+    "Infestation: Battle Royale": [
+        "horror",
+        "zombie survival"
+    ],
+    "Thrive: Heavy Lies The Crown": [
+        "medieval RPG"
+    ],
+    "Risen Kingdom": [
+        "medieval RPG"
+    ],
+    "MicroWorks": [
+        "racing"
+    ],
+    "Deity Driving": [
+        "racing",
+        "driving"
+    ],
+    "Hellpoint: The Thespian Feast": [
+        "space exploration"
+    ],
+    "Spirit Island": [
+        "racing",
+        "driving"
+    ],
+    "Professional Fishing 2": [
+        "space exploration"
+    ],
+    "Rebellion GODSOUL: Awakening": [
+        "space exploration"
+    ],
+    "Beach Buggy Racing 2: Island Adventure": [
+        "naval",
+        "pirate game",
+        "racing",
+        "driving"
+    ],
+    "Disgaea 4 Complete+": [
+        "naval",
+        "pirate game"
+    ],
+    "Into The Flames": [
+        "racing",
+        "driving"
+    ],
+    "The Book of Distance": [
+        "space exploration"
+    ],
+    "Tinker Racers": [
+        "racing"
+    ],
+    "Nimbatus - Drone Creator": [
+        "space exploration"
+    ],
+    "\u5b50\u591c\u4e4b\u7ae0:\u5386\u53f2\u7684\u7ec8\u5c40\uff5eMidNights of Desperado\uff5e": [
+        "space exploration",
+        "stealth"
+    ],
+    "Northfall": [
+        "horror",
+        "zombie survival"
+    ],
+    "Poly Squad": [
+        "racing"
+    ],
+    "Mechanica": [
+        "post apocalyptic survival"
+    ],
+    "Extremely Realistic Siege Warfare Simulator": [
+        "medieval RPG"
+    ],
+    "FlowState": [
+        "racing"
+    ],
+    "\u56de\u95e8 Way Back Home": [
+        "stealth"
+    ],
+    "Company of Crime": [
+        "space exploration"
+    ],
+    "When The Sun Dies": [
+        "mutants",
+        "post apocalyptic"
+    ],
+    "The Alchemist's House": [
+        "medieval RPG"
+    ],
+    "1428: Shadows over Silesia": [
+        "medieval RPG",
+        "stealth"
+    ],
+    "Lord of Undead": [
+        "horror",
+        "zombie survival"
+    ],
+    "Legacy of Sin: The Father Sacrifice": [
+        "medieval RPG"
+    ],
+    "Disc Room": [
+        "space exploration"
+    ],
+    "Drawquarium": [
+        "space exploration"
+    ],
+    "Sono": [
+        "space exploration"
+    ],
+    "Evil Democracy: 1932": [
+        "western cowboy",
+        "wild west"
+    ],
+    "Hypergalactic Psychic Table Tennis 3000": [
+        "space exploration"
+    ],
+    "King of Seas": [
+        "naval",
+        "pirate game"
+    ],
+    "TCM RACING 2": [
+        "racing"
+    ],
+    "Rosewater": [
+        "western cowboy",
+        "wild west"
+    ],
+    "Void Reaver": [
+        "space exploration"
+    ],
+    "Finding the Soul Orb": [
+        "medieval RPG"
+    ],
+    "Rum & Gun": [
+        "naval",
+        "pirate game",
+        "horror",
+        "zombie survival"
+    ],
+    "Gamer Shop Simulator": [
+        "space exploration"
+    ],
+    "JOHN GLEEP": [
+        "racing"
+    ],
+    "Offroad Mania": [
+        "racing",
+        "driving"
+    ],
+    "Oddventure": [
+        "medieval RPG"
+    ],
+    "Oboro no Ichi": [
+        "space exploration"
+    ],
+    "LUX SINE": [
+        "space exploration"
+    ],
+    "Never Sort By Color": [
+        "space exploration"
+    ],
+    "Warp to Sector One": [
+        "naval",
+        "pirate game",
+        "space exploration"
+    ],
+    "Apotheosis Engine": [
+        "space exploration"
+    ],
+    "FailRooms": [
+        "space exploration"
+    ],
+    "Youth Center Simulator": [
+        "space exploration"
+    ],
+    "Brick Buddies": [
+        "naval",
+        "pirate game",
+        "space exploration"
+    ],
+    "Pentasma": [
+        "space exploration"
+    ],
+    "HVOR": [
+        "mutants",
+        "horror",
+        "post apocalyptic",
+        "zombie survival"
+    ],
+    "Tony Stewart's Sprint Car Racing": [
+        "racing",
+        "driving"
+    ],
+    "StarFront: Lancers": [
+        "space exploration"
+    ],
+    "The Citadel Project": [
+        "stealth"
+    ],
+    "Dead Motherland: Zombie Co-op": [
+        "horror",
+        "zombie survival"
+    ],
+    "Choco Pixel 2": [
+        "racing"
+    ],
+    "StellarX": [
+        "space exploration"
+    ],
+    "Chuhou Joutai": [
+        "space exploration"
+    ],
+    "Astronaut: The Best": [
+        "naval",
+        "pirate game",
+        "space exploration"
+    ],
+    "Sol One": [
+        "space exploration"
+    ],
+    "Petal Crash": [
+        "racing"
+    ],
+    "AIR WARS": [
+        "racing"
+    ],
+    "Formula Retro Racing": [
+        "racing"
+    ],
+    "Crocotile 3D": [
+        "space exploration"
+    ],
+    "Hypernet Explorer": [
+        "racing",
+        "driving"
+    ],
+    "Kandagawa Jet Girls": [
+        "racing",
+        "driving"
+    ],
+    "Smash Dash: Demolition Run": [
+        "space exploration"
+    ],
+    "Formula Car Racing Simulator": [
+        "racing"
+    ],
+    "Verdant Village": [
+        "medieval RPG"
+    ],
+    "BATTLE BEARS GOLD": [
+        "naval",
+        "pirate game",
+        "space exploration"
+    ],
+    "Underpacked!": [
+        "space exploration"
+    ],
+    "Potion-making: Path of the Alchemist": [
+        "space exploration"
+    ],
+    "HoloCozy": [
+        "space exploration"
+    ],
+    "Close The Strait : Incremental RTS TD": [
+        "WW2 submarine",
+        "naval",
+        "pirate game"
+    ],
+    "Um Al-Saaf": [
+        "space exploration",
+        "stealth"
+    ],
+    "Cornerfall": [
+        "space exploration"
+    ],
+    "Flatspace": [
+        "naval",
+        "pirate game",
+        "space exploration"
+    ],
+    "Ever Forward": [
+        "stealth"
+    ],
+    "TRF - The Race Factory": [
+        "racing",
+        "factory automation",
+        "building"
+    ],
+    "The Cyclist: Tactics": [
+        "racing"
+    ],
+    "99Day Survival Guide": [
+        "mutants",
+        "horror",
+        "post apocalyptic",
+        "space exploration",
+        "zombie survival"
+    ],
+    "Takeover 2": [
+        "racing"
+    ],
+    "Simplode Suite": [
+        "space exploration"
+    ],
+    "Idle of the Dead": [
+        "horror",
+        "zombie survival"
+    ],
+    "Aldmark Calls for Aid": [
+        "medieval RPG"
+    ],
+    "Hold the Dawn": [
+        "post apocalyptic survival",
+        "horror",
+        "zombie survival"
+    ],
+    "Hellstorm Gunners": [
+        "factory automation",
+        "building",
+        "horror",
+        "zombie survival"
+    ],
+    "Nonet Ensemble: Magicwork Labyrinth": [
+        "space exploration"
+    ],
+    "Classic Card Game Hearts": [
+        "racing"
+    ],
+    "Cardalaxy": [
+        "naval",
+        "pirate game",
+        "space exploration"
+    ],
+    "Appulse": [
+        "space exploration"
+    ],
+    "Getaway Storm": [
+        "racing"
+    ],
+    "Radical Rabbit Stew": [
+        "space exploration"
+    ],
+    "The Parenting Simulator": [
+        "racing",
+        "driving"
+    ],
+    "Vida:Unslain": [
+        "space exploration"
+    ],
+    "MODERN CAPITAL": [
+        "factory automation",
+        "building"
+    ],
+    "Infinite Sudoku": [
+        "space exploration"
+    ],
+    "Race Condition": [
+        "racing",
+        "driving"
+    ],
+    "Tire Friend": [
+        "racing",
+        "space exploration",
+        "driving"
+    ],
+    "Onirike": [
+        "stealth"
+    ],
+    "Utopia Colony": [
+        "racing",
+        "space exploration",
+        "driving"
+    ],
+    "Rocket Shipment": [
+        "space exploration"
+    ],
+    "Pancake House": [
+        "horror",
+        "zombie survival"
+    ],
+    "Jaden Industries: Cozy Automation Puzzler": [
+        "factory automation",
+        "building"
+    ],
+    "Save the Forest": [
+        "racing"
+    ],
+    "Greedy": [
+        "stealth"
+    ],
+    "Topdeck Automat": [
+        "racing"
+    ],
+    "No One Leaves the Starter Village": [
+        "racing"
+    ],
+    "Pig King": [
+        "horror",
+        "zombie survival"
+    ],
+    "STEEL GULLET": [
+        "factory automation",
+        "space exploration",
+        "building"
+    ],
+    "\u8ff7\u5bb6 mygohome": [
+        "space exploration"
+    ],
+    "Catalyst Core": [
+        "deckbuilder"
+    ],
+    "Sir Loot-a-Lot": [
+        "medieval RPG"
+    ],
+    "Beyond The Mist: Beginnings": [
+        "space exploration"
+    ],
+    "Dragon Heist": [
+        "heist",
+        "crime",
+        "stealth"
+    ],
+    "MOMOKOO MERGE": [
+        "space exploration"
+    ],
+    "deer hunter II": [
+        "space exploration"
+    ],
+    "Kill The Santa": [
+        "space exploration"
+    ],
+    "Paper Pirates": [
+        "naval",
+        "pirate game"
+    ],
+    "Starters Orders Classic Horse Racing": [
+        "racing"
+    ],
+    "Reality Drift": [
+        "racing"
+    ],
+    "Lucky Scoop": [
+        "space exploration"
+    ],
+    "HitTube": [
+        "horror",
+        "zombie survival"
+    ],
+    "Ridiculous Space Battles": [
+        "factory automation",
+        "space exploration",
+        "building"
+    ],
+    "Delicious - Festival of Dreams": [
+        "space exploration"
+    ],
+    "Chrono Cards": [
+        "medieval RPG"
+    ],
+    "Prinny Party: Going Overboard!": [
+        "space exploration"
+    ],
+    "Elecade": [
+        "space exploration"
+    ],
+    "Coldwater County": [
+        "racing",
+        "driving"
+    ],
+    "KIT Three Kingdoms: Heroes at War": [
+        "space exploration"
+    ],
+    "Industry Unbound\uff1a\u65e0\u754c\u5de5\u4e1a": [
+        "factory automation",
+        "space exploration",
+        "building"
+    ],
+    "Black Hole Simulator": [
+        "space exploration"
+    ],
+    "Derelict Division, LLC": [
+        "space exploration"
+    ],
+    "Work to Travel": [
+        "space exploration"
+    ],
+    "Gunbrick: Reloaded": [
+        "mutants",
+        "post apocalyptic"
+    ],
+    "Candy Disaster - Tower Defense": [
+        "naval",
+        "pirate game",
+        "space exploration"
+    ],
+    "DREAMGATE": [
+        "horror",
+        "zombie survival"
+    ],
+    "Life of a Mercenary": [
+        "medieval RPG"
+    ],
+    "Vikings: Valhalla Saga": [
+        "naval",
+        "pirate game",
+        "medieval RPG"
+    ],
+    "RUN Gor I": [
+        "space exploration"
+    ],
+    "Extreme Forklifting 3": [
+        "racing",
+        "driving"
+    ],
+    "Sort It Together": [
+        "space exploration"
+    ],
+    "Clogwork": [
+        "factory automation",
+        "building"
+    ],
+    "Star Purr": [
+        "space exploration"
+    ],
+    "NebulArena": [
+        "space exploration"
+    ],
+    "Zombie Police: Midsummer Unhappy New Year": [
+        "horror",
+        "zombie survival"
+    ],
+    "Warlocks Nexus": [
+        "medieval RPG"
+    ],
+    "Shrike": [
+        "medieval RPG",
+        "deckbuilder"
+    ],
+    "Hell Wait": [
+        "deckbuilder"
+    ],
+    "Shroomy Garden": [
+        "space exploration"
+    ],
+    "Astro Industry Wars": [
+        "space exploration"
+    ],
+    "Badass Brigade": [
+        "space exploration"
+    ],
+    "Pro League Golf Simulator": [
+        "factory automation",
+        "building"
+    ],
+    "Against the Horde": [
+        "deckbuilder"
+    ],
+    "Zombie Hamsters": [
+        "stealth",
+        "mutants",
+        "horror",
+        "post apocalyptic",
+        "zombie survival"
+    ],
+    "Shades of Fear - North Loop": [
+        "racing",
+        "driving"
+    ],
+    "Broken Horror Anthology": [
+        "space exploration"
+    ],
+    "Bullet Meltdown": [
+        "horror",
+        "zombie survival"
+    ],
+    "Clean Memories": [
+        "space exploration"
+    ],
+    "Sol Protocol": [
+        "space exploration"
     ]
 }

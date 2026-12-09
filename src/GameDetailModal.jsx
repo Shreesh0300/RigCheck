@@ -19,6 +19,7 @@ import {
   Star,
 } from "lucide-react";
 import { loadGameDetails } from "./services/gameService.js";
+import { recordFeedback } from "./services/recommendationService.js";
 import { useLibrary } from "./context/LibraryContext.jsx";
 import ReviewSection from "./ReviewSection.jsx";
 import Hls from "hls.js";
@@ -121,7 +122,7 @@ function TrailerPlayer({ trailer }) {
   );
 }
 
-function GameDetailModal({ game, onClose, onOpenDiagnostic }) {
+function GameDetailModal({ game, onClose, onOpenDiagnostic, isLoggedIn = false }) {
   const { active } = useRigs();
   const key = rigKey(active);
   const [updatedFit, setUpdatedFit] = useState(null);
@@ -165,6 +166,13 @@ function GameDetailModal({ game, onClose, onOpenDiagnostic }) {
     },
     [library, appid, detailedGame, game]
   );
+
+  // Record adaptive feedback when user opens game details
+  useEffect(() => {
+    const targetAppid = game?.appid || game?.steamAppId;
+    if (!isLoggedIn || !targetAppid) return;
+    recordFeedback({ appid: targetAppid, event_type: "game_opened", source: "detail_modal" });
+  }, [isLoggedIn, game?.appid, game?.steamAppId]);
 
   // Fetch full game metadata dynamically on open
   useEffect(() => {

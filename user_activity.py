@@ -144,6 +144,20 @@ async def get_user_library(user: AuthenticatedUser, category: Optional[str] = No
     return results
 
 
+async def _sync_library_feedback(user: AuthenticatedUser, appid: int, fav: bool, wtp: bool, ply: bool) -> None:
+    """Sync positive/neutral library transitions into the adaptive feedback profile."""
+    try:
+        from model.feedback_engine import record_feedback_event
+        if fav:
+            await record_feedback_event(user, appid, "favourite_added", source="library")
+        if wtp:
+            await record_feedback_event(user, appid, "wishlist_added", source="library")
+        if ply:
+            await record_feedback_event(user, appid, "already_played", source="library")
+    except Exception:
+        pass
+
+
 async def update_library_state(
     user: AuthenticatedUser,
     appid: int,
@@ -175,12 +189,14 @@ async def update_library_state(
             "already_played": ply,
         }
         try:
-            return await collection.find_one_and_update(
+            res = await collection.find_one_and_update(
                 key,
                 {"$setOnInsert": insert_doc},
                 upsert=True,
                 return_document=ReturnDocument.AFTER,
             )
+            await _sync_library_feedback(user, appid, False, False, True)
+            return res
         except DuplicateKeyError:
             doc = await collection.find_one(key)
 
@@ -214,6 +230,13 @@ async def update_library_state(
         await get_database()["users"].update_one({"_id": user.id}, {"$inc": {"feed_revision": 1}})
     except Exception:
         pass
+    await _sync_library_feedback(
+        user,
+        appid,
+        bool(updates.get("is_favourite", False)),
+        bool(updates.get("want_to_play", False)),
+        bool(updates.get("already_played", False)),
+    )
     return result
 
 
@@ -288,12 +311,14 @@ async def submit_review(
             "is_hidden": False,
         }
         try:
-            return await collection.find_one_and_update(
+            res = await collection.find_one_and_update(
                 key,
                 {"$setOnInsert": insert_doc},
                 upsert=True,
                 return_document=ReturnDocument.AFTER,
             )
+            await _sync_library_feedback(user, appid, False, False, True)
+            return res
         except DuplicateKeyError:
             doc = await collection.find_one(key)
 
@@ -315,6 +340,13 @@ async def submit_review(
         await get_database()["users"].update_one({"_id": user.id}, {"$inc": {"feed_revision": 1}})
     except Exception:
         pass
+    await _sync_library_feedback(
+        user,
+        appid,
+        bool(updates.get("is_favourite", False)),
+        bool(updates.get("want_to_play", False)),
+        bool(updates.get("already_played", False)),
+    )
     return result
 
 
